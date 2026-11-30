@@ -49,6 +49,13 @@
     "marketCap": 0
   },
   {
+    "name": "Foodlink F&B",
+    "status": "listed",
+    "source_category": "recent",
+    "listingDate": "2026-12-03",
+    "marketCap": 1191.0
+  },
+  {
     "name": "Shree Siddhivinayak Greentech",
     "status": "listed",
     "source_category": "recent",
@@ -956,35 +963,35 @@
     "status": "listed",
     "source_category": "recent",
     "listingDate": "2026-09-01",
-    "marketCap": 2006.0
+    "marketCap": 0
   },
   {
     "name": "ABH Healthcare",
     "status": "listed",
     "source_category": "recent",
     "listingDate": "2026-09-01",
-    "marketCap": 117.0
+    "marketCap": 0
   },
   {
     "name": "Madhur Knit",
     "status": "listed",
     "source_category": "recent",
     "listingDate": "2026-09-01",
-    "marketCap": 190.0
+    "marketCap": 0
   },
   {
     "name": "Symbiotec Pharma",
     "status": "listed",
     "source_category": "recent",
     "listingDate": "2026-09-01",
-    "marketCap": 6348.0
+    "marketCap": 0
   },
   {
     "name": "Hy-Tech Engineer",
     "status": "listed",
     "source_category": "recent",
     "listingDate": "2026-09-01",
-    "marketCap": 503.0
+    "marketCap": 0
   },
   {
     "name": "Augmont Enterpri",
@@ -7042,11 +7049,11 @@
     "marketCap": 0
   },
   {
-    "name": "Rudra Gas",
+    "name": "Watrana Rentals",
     "status": "listed",
-    "source_category": "recent",
-    "listingDate": "2024-02-15",
-    "marketCap": 0
+    "source_category": "below_price",
+    "listingDate": "2026-11-27",
+    "marketCap": 400.0
   },
   {
     "name": "Mahanadi Coalfld",
@@ -7105,13 +7112,6 @@
     "marketCap": 192.0
   },
   {
-    "name": "Shellz India",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2026-10-23",
-    "marketCap": 216.0
-  },
-  {
     "name": "Ravita Engineering",
     "status": "listed",
     "source_category": "below_price",
@@ -7124,6 +7124,13 @@
     "source_category": "below_price",
     "listingDate": "2026-10-22",
     "marketCap": 4172.0
+  },
+  {
+    "name": "Vaibhav Vyapaar",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2026-10-21",
+    "marketCap": 152.0
   },
   {
     "name": "R.K. Fashion Accessories",
@@ -9485,6 +9492,13 @@
     "marketCap": 0
   },
   {
+    "name": "Transrail Light",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-12-27",
+    "marketCap": 0
+  },
+  {
     "name": "Newmalayalam St.",
     "status": "listed",
     "source_category": "below_price",
@@ -9717,6 +9731,13 @@
   },
   {
     "name": "Divyadhan Recy.",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-10-04",
+    "marketCap": 0
+  },
+  {
+    "name": "Forge Auto",
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2024-10-04",
@@ -10787,10 +10808,24 @@
     "marketCap": 0
   },
   {
-    "name": "Flair Writing",
+    "name": "Credo Brands",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-01",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Electro Force",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Muthoot Microfin",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-26",
     "marketCap": 0
   },
   {
@@ -10857,10 +10892,24 @@
     "marketCap": 0
   },
   {
-    "name": "Flair Writing",
+    "name": "Credo Brands",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-01",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Electro Force",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Muthoot Microfin",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-26",
     "marketCap": 0
   },
   {
@@ -10927,10 +10976,24 @@
     "marketCap": 0
   },
   {
-    "name": "Flair Writing",
+    "name": "Credo Brands",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-01",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Electro Force",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Muthoot Microfin",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-26",
     "marketCap": 0
   },
   {
@@ -10997,10 +11060,24 @@
     "marketCap": 0
   },
   {
-    "name": "Flair Writing",
+    "name": "Credo Brands",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-01",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Electro Force",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Muthoot Microfin",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-26",
     "marketCap": 0
   },
   {
@@ -11067,10 +11144,24 @@
     "marketCap": 0
   },
   {
-    "name": "Flair Writing",
+    "name": "Credo Brands",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-01",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Electro Force",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Muthoot Microfin",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-26",
     "marketCap": 0
   },
   {
@@ -11137,10 +11228,24 @@
     "marketCap": 0
   },
   {
-    "name": "Flair Writing",
+    "name": "Credo Brands",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-01",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Electro Force",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Muthoot Microfin",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-26",
     "marketCap": 0
   },
   {
@@ -11207,10 +11312,24 @@
     "marketCap": 0
   },
   {
-    "name": "Flair Writing",
+    "name": "Credo Brands",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-01",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Electro Force",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Muthoot Microfin",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-26",
     "marketCap": 0
   },
   {
@@ -11277,10 +11396,24 @@
     "marketCap": 0
   },
   {
-    "name": "Flair Writing",
+    "name": "Credo Brands",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-01",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Electro Force",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Muthoot Microfin",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-26",
     "marketCap": 0
   },
   {
@@ -11347,10 +11480,24 @@
     "marketCap": 0
   },
   {
-    "name": "Flair Writing",
+    "name": "Credo Brands",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-01",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Electro Force",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Muthoot Microfin",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-26",
     "marketCap": 0
   },
   {
@@ -11417,10 +11564,24 @@
     "marketCap": 0
   },
   {
-    "name": "Flair Writing",
+    "name": "Credo Brands",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-01",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Electro Force",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Muthoot Microfin",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-26",
     "marketCap": 0
   },
   {
@@ -11487,10 +11648,24 @@
     "marketCap": 0
   },
   {
-    "name": "Flair Writing",
+    "name": "Credo Brands",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-01",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Electro Force",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Muthoot Microfin",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-26",
     "marketCap": 0
   },
   {
@@ -11557,10 +11732,24 @@
     "marketCap": 0
   },
   {
-    "name": "Flair Writing",
+    "name": "Credo Brands",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-01",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Electro Force",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Muthoot Microfin",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-26",
     "marketCap": 0
   },
   {
@@ -11627,10 +11816,24 @@
     "marketCap": 0
   },
   {
-    "name": "Flair Writing",
+    "name": "Credo Brands",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-01",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Electro Force",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Muthoot Microfin",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-26",
     "marketCap": 0
   },
   {
@@ -11697,10 +11900,24 @@
     "marketCap": 0
   },
   {
-    "name": "Flair Writing",
+    "name": "Credo Brands",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-01",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Electro Force",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Muthoot Microfin",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-26",
     "marketCap": 0
   },
   {
@@ -11767,10 +11984,24 @@
     "marketCap": 0
   },
   {
-    "name": "Flair Writing",
+    "name": "Credo Brands",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-01",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Electro Force",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Muthoot Microfin",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-26",
     "marketCap": 0
   },
   {
@@ -11837,10 +12068,24 @@
     "marketCap": 0
   },
   {
-    "name": "Flair Writing",
+    "name": "Credo Brands",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-01",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Electro Force",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Muthoot Microfin",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-26",
     "marketCap": 0
   },
   {
@@ -11907,10 +12152,24 @@
     "marketCap": 0
   },
   {
-    "name": "Flair Writing",
+    "name": "Credo Brands",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-01",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Electro Force",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Muthoot Microfin",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-26",
     "marketCap": 0
   },
   {
@@ -11977,10 +12236,24 @@
     "marketCap": 0
   },
   {
-    "name": "Flair Writing",
+    "name": "Credo Brands",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-01",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Electro Force",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Muthoot Microfin",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-26",
     "marketCap": 0
   },
   {
@@ -12044,13 +12317,6 @@
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2023-12-05",
-    "marketCap": 0
-  },
-  {
-    "name": "Flair Writing",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-01",
     "marketCap": 0
   }
 ]
