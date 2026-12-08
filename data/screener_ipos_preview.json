@@ -1,26 +1,5 @@
 [
   {
-    "name": "Encube Ethicals",
-    "status": "upcoming",
-    "source_category": "upcoming",
-    "listingDate": "₹625–657",
-    "marketCap": 0
-  },
-  {
-    "name": "Vishwas Refoils & Consumer",
-    "status": "upcoming",
-    "source_category": "upcoming",
-    "listingDate": "₹85–90",
-    "marketCap": 0
-  },
-  {
-    "name": "Integris Medtech",
-    "status": "upcoming",
-    "source_category": "upcoming",
-    "listingDate": "₹450–473",
-    "marketCap": 0
-  },
-  {
     "name": "Travelstack Tech",
     "status": "upcoming",
     "source_category": "upcoming",
@@ -42,17 +21,24 @@
     "marketCap": 0
   },
   {
+    "name": "Integris Medtech",
+    "status": "upcoming",
+    "source_category": "upcoming",
+    "listingDate": "₹450–473",
+    "marketCap": 0
+  },
+  {
+    "name": "Shreyas",
+    "status": "upcoming",
+    "source_category": "upcoming",
+    "listingDate": "₹66–70",
+    "marketCap": 0
+  },
+  {
     "name": "Gujarat Victory Forgings",
     "status": "upcoming",
     "source_category": "upcoming",
     "listingDate": "₹142–152",
-    "marketCap": 0
-  },
-  {
-    "name": "Cloud Interiors",
-    "status": "upcoming",
-    "source_category": "upcoming",
-    "listingDate": "₹64–66",
     "marketCap": 0
   },
   {
@@ -63,10 +49,10 @@
     "marketCap": 0
   },
   {
-    "name": "Shreyas",
+    "name": "Cloud Interiors",
     "status": "upcoming",
     "source_category": "upcoming",
-    "listingDate": "₹66–70",
+    "listingDate": "₹64–66",
     "marketCap": 0
   },
   {
@@ -94,14 +80,21 @@
     "name": "Incred Holdings",
     "status": "upcoming",
     "source_category": "upcoming",
-    "listingDate": "-",
+    "listingDate": "₹123–130",
+    "marketCap": 0
+  },
+  {
+    "name": "Veritas Finance",
+    "status": "upcoming",
+    "source_category": "upcoming",
+    "listingDate": "₹333–351",
     "marketCap": 0
   },
   {
     "name": "Aditya Creative Ornaments",
     "status": "upcoming",
     "source_category": "upcoming",
-    "listingDate": "-",
+    "listingDate": "₹101–106",
     "marketCap": 0
   },
   {
@@ -112,11 +105,60 @@
     "marketCap": 0
   },
   {
-    "name": "Veritas Finance",
+    "name": "Social Worth",
     "status": "upcoming",
     "source_category": "upcoming",
     "listingDate": "-",
     "marketCap": 0
+  },
+  {
+    "name": "Lalbaba Engineering",
+    "status": "upcoming",
+    "source_category": "upcoming",
+    "listingDate": "-",
+    "marketCap": 0
+  },
+  {
+    "name": "Oravel Stays",
+    "status": "upcoming",
+    "source_category": "upcoming",
+    "listingDate": "-",
+    "marketCap": 0
+  },
+  {
+    "name": "Atomberg Tech",
+    "status": "upcoming",
+    "source_category": "upcoming",
+    "listingDate": "-",
+    "marketCap": 0
+  },
+  {
+    "name": "Integris Medtech",
+    "status": "listed",
+    "source_category": "recent",
+    "listingDate": "2026-12-11",
+    "marketCap": 5724.0
+  },
+  {
+    "name": "Travelstack Tech",
+    "status": "listed",
+    "source_category": "recent",
+    "listingDate": "2026-12-11",
+    "marketCap": 2755.0
+  },
+  {
+    "name": "Tmc Transformers India",
+    "status": "listed",
+    "source_category": "recent",
+    "listingDate": "2026-12-11",
+    "marketCap": 5099.0
+  },
+  {
+    "name": "Shree Balajee Tapes & Packaging",
+    "status": "listed",
+    "source_category": "recent",
+    "listingDate": "2026-12-11",
+    "marketCap": 62.0
   },
   {
     "name": "Vishwas Refoils & Consumer",
@@ -7091,39 +7133,18 @@
     "marketCap": 0
   },
   {
-    "name": "Zenith Drugs",
-    "status": "listed",
-    "source_category": "recent",
-    "listingDate": "2024-02-27",
-    "marketCap": 0
-  },
-  {
-    "name": "Deem Roll-Tech",
-    "status": "listed",
-    "source_category": "recent",
-    "listingDate": "2024-02-27",
-    "marketCap": 0
-  },
-  {
-    "name": "Atmastco Ltd",
-    "status": "listed",
-    "source_category": "recent",
-    "listingDate": "2024-02-23",
-    "marketCap": 0
-  },
-  {
-    "name": "Thaai",
-    "status": "listed",
-    "source_category": "recent",
-    "listingDate": "2024-02-23",
-    "marketCap": 0
-  },
-  {
     "name": "Airpro Technology India",
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2026-12-04",
     "marketCap": 124.0
+  },
+  {
+    "name": "Foodlink F&B",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2026-12-03",
+    "marketCap": 1191.0
   },
   {
     "name": "Shree Siddhivinayak Greentech",
@@ -7159,6 +7180,13 @@
     "source_category": "below_price",
     "listingDate": "2026-11-09",
     "marketCap": 189.0
+  },
+  {
+    "name": "Vectras Enprocon",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2026-11-06",
+    "marketCap": 200.0
   },
   {
     "name": "M. K. Sons Fine",
@@ -7770,6 +7798,13 @@
     "marketCap": 3004.0
   },
   {
+    "name": "Kratikal Tech",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2026-07-07",
+    "marketCap": 150.0
+  },
+  {
     "name": "Seemax Resources",
     "status": "listed",
     "source_category": "below_price",
@@ -7943,13 +7978,6 @@
     "source_category": "below_price",
     "listingDate": "2026-04-17",
     "marketCap": 599.0
-  },
-  {
-    "name": "Emiac Technologies",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2026-04-13",
-    "marketCap": 120.0
   },
   {
     "name": "Safety Controls",
@@ -8250,28 +8278,28 @@
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2025-12-08",
-    "marketCap": 89.0
+    "marketCap": 0
   },
   {
     "name": "Invicta Diagnos.",
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2025-12-08",
-    "marketCap": 107.0
+    "marketCap": 0
   },
   {
     "name": "Clear Secured",
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2025-12-08",
-    "marketCap": 317.0
+    "marketCap": 0
   },
   {
     "name": "Astron",
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2025-12-08",
-    "marketCap": 54.0
+    "marketCap": 0
   },
   {
     "name": "Logiciel Soluti.",
@@ -8313,13 +8341,6 @@
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2025-11-21",
-    "marketCap": 0
-  },
-  {
-    "name": "Curis Lifescien.",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2025-11-14",
     "marketCap": 0
   },
   {
@@ -8572,6 +8593,13 @@
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2025-10-01",
+    "marketCap": 0
+  },
+  {
+    "name": "BharatRohan Air.",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2025-09-30",
     "marketCap": 0
   },
   {
@@ -8891,6 +8919,13 @@
   },
   {
     "name": "BLT Logi.",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2025-08-11",
+    "marketCap": 0
+  },
+  {
+    "name": "Bhadora Indust.",
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2025-08-11",
@@ -9548,6 +9583,13 @@
     "marketCap": 0
   },
   {
+    "name": "Anya Polytech &",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2025-01-02",
+    "marketCap": 0
+  },
+  {
     "name": "Ventive Hospital",
     "status": "listed",
     "source_category": "below_price",
@@ -9846,6 +9888,13 @@
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2024-10-03",
+    "marketCap": 0
+  },
+  {
+    "name": "WOL 3D India",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-09-30",
     "marketCap": 0
   },
   {
@@ -10801,10 +10850,136 @@
     "marketCap": 0
   },
   {
-    "name": "HRH Next",
+    "name": "Aik Pipes & Poly",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2024-01-03",
+    "listingDate": "2024-01-02",
+    "marketCap": 0
+  },
+  {
+    "name": "Sameera Agro",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-01",
+    "marketCap": 0
+  },
+  {
+    "name": "Indifra Ltd",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-29",
+    "marketCap": 0
+  },
+  {
+    "name": "Shanti Spintex",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Credo Brands",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Electro Force",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Muthoot Microfin",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-26",
+    "marketCap": 0
+  },
+  {
+    "name": "Sahara Maritime",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-26",
+    "marketCap": 0
+  },
+  {
+    "name": "Suraj Estate",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-26",
+    "marketCap": 0
+  },
+  {
+    "name": "Siyaram Recycli.",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-21",
+    "marketCap": 0
+  },
+  {
+    "name": "Benchmark Comp.",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-21",
+    "marketCap": 0
+  },
+  {
+    "name": "Shree OSFM",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-21",
+    "marketCap": 0
+  },
+  {
+    "name": "Graphisads",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-13",
+    "marketCap": 0
+  },
+  {
+    "name": "Addictive Learn",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-30",
+    "marketCap": 0
+  },
+  {
+    "name": "Medi Assist Ser.",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-23",
+    "marketCap": 0
+  },
+  {
+    "name": "Maxposure",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-23",
+    "marketCap": 0
+  },
+  {
+    "name": "Shree Marutinandan Industries",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-19",
+    "marketCap": 0
+  },
+  {
+    "name": "New Swan",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-18",
+    "marketCap": 0
+  },
+  {
+    "name": "Kaushalya",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-08",
     "marketCap": 0
   },
   {
@@ -10899,17 +11074,45 @@
     "marketCap": 0
   },
   {
+    "name": "Addictive Learn",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-30",
+    "marketCap": 0
+  },
+  {
+    "name": "Medi Assist Ser.",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-23",
+    "marketCap": 0
+  },
+  {
+    "name": "Maxposure",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-23",
+    "marketCap": 0
+  },
+  {
+    "name": "Shree Marutinandan Industries",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-19",
+    "marketCap": 0
+  },
+  {
+    "name": "New Swan",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-18",
+    "marketCap": 0
+  },
+  {
     "name": "Kaushalya",
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2024-01-08",
-    "marketCap": 0
-  },
-  {
-    "name": "HRH Next",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-03",
     "marketCap": 0
   },
   {
@@ -11004,17 +11207,45 @@
     "marketCap": 0
   },
   {
+    "name": "Addictive Learn",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-30",
+    "marketCap": 0
+  },
+  {
+    "name": "Medi Assist Ser.",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-23",
+    "marketCap": 0
+  },
+  {
+    "name": "Maxposure",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-23",
+    "marketCap": 0
+  },
+  {
+    "name": "Shree Marutinandan Industries",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-19",
+    "marketCap": 0
+  },
+  {
+    "name": "New Swan",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-18",
+    "marketCap": 0
+  },
+  {
     "name": "Kaushalya",
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2024-01-08",
-    "marketCap": 0
-  },
-  {
-    "name": "HRH Next",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-03",
     "marketCap": 0
   },
   {
@@ -11109,17 +11340,45 @@
     "marketCap": 0
   },
   {
+    "name": "Addictive Learn",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-30",
+    "marketCap": 0
+  },
+  {
+    "name": "Medi Assist Ser.",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-23",
+    "marketCap": 0
+  },
+  {
+    "name": "Maxposure",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-23",
+    "marketCap": 0
+  },
+  {
+    "name": "Shree Marutinandan Industries",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-19",
+    "marketCap": 0
+  },
+  {
+    "name": "New Swan",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-18",
+    "marketCap": 0
+  },
+  {
     "name": "Kaushalya",
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2024-01-08",
-    "marketCap": 0
-  },
-  {
-    "name": "HRH Next",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-03",
     "marketCap": 0
   },
   {
@@ -11214,17 +11473,45 @@
     "marketCap": 0
   },
   {
+    "name": "Addictive Learn",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-30",
+    "marketCap": 0
+  },
+  {
+    "name": "Medi Assist Ser.",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-23",
+    "marketCap": 0
+  },
+  {
+    "name": "Maxposure",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-23",
+    "marketCap": 0
+  },
+  {
+    "name": "Shree Marutinandan Industries",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-19",
+    "marketCap": 0
+  },
+  {
+    "name": "New Swan",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-18",
+    "marketCap": 0
+  },
+  {
     "name": "Kaushalya",
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2024-01-08",
-    "marketCap": 0
-  },
-  {
-    "name": "HRH Next",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-03",
     "marketCap": 0
   },
   {
@@ -11319,17 +11606,45 @@
     "marketCap": 0
   },
   {
+    "name": "Addictive Learn",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-30",
+    "marketCap": 0
+  },
+  {
+    "name": "Medi Assist Ser.",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-23",
+    "marketCap": 0
+  },
+  {
+    "name": "Maxposure",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-23",
+    "marketCap": 0
+  },
+  {
+    "name": "Shree Marutinandan Industries",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-19",
+    "marketCap": 0
+  },
+  {
+    "name": "New Swan",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-18",
+    "marketCap": 0
+  },
+  {
     "name": "Kaushalya",
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2024-01-08",
-    "marketCap": 0
-  },
-  {
-    "name": "HRH Next",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-03",
     "marketCap": 0
   },
   {
@@ -11424,17 +11739,45 @@
     "marketCap": 0
   },
   {
+    "name": "Addictive Learn",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-30",
+    "marketCap": 0
+  },
+  {
+    "name": "Medi Assist Ser.",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-23",
+    "marketCap": 0
+  },
+  {
+    "name": "Maxposure",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-23",
+    "marketCap": 0
+  },
+  {
+    "name": "Shree Marutinandan Industries",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-19",
+    "marketCap": 0
+  },
+  {
+    "name": "New Swan",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-18",
+    "marketCap": 0
+  },
+  {
     "name": "Kaushalya",
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2024-01-08",
-    "marketCap": 0
-  },
-  {
-    "name": "HRH Next",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-03",
     "marketCap": 0
   },
   {
@@ -11529,17 +11872,45 @@
     "marketCap": 0
   },
   {
+    "name": "Addictive Learn",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-30",
+    "marketCap": 0
+  },
+  {
+    "name": "Medi Assist Ser.",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-23",
+    "marketCap": 0
+  },
+  {
+    "name": "Maxposure",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-23",
+    "marketCap": 0
+  },
+  {
+    "name": "Shree Marutinandan Industries",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-19",
+    "marketCap": 0
+  },
+  {
+    "name": "New Swan",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-18",
+    "marketCap": 0
+  },
+  {
     "name": "Kaushalya",
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2024-01-08",
-    "marketCap": 0
-  },
-  {
-    "name": "HRH Next",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-03",
     "marketCap": 0
   },
   {
@@ -11634,17 +12005,45 @@
     "marketCap": 0
   },
   {
+    "name": "Addictive Learn",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-30",
+    "marketCap": 0
+  },
+  {
+    "name": "Medi Assist Ser.",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-23",
+    "marketCap": 0
+  },
+  {
+    "name": "Maxposure",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-23",
+    "marketCap": 0
+  },
+  {
+    "name": "Shree Marutinandan Industries",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-19",
+    "marketCap": 0
+  },
+  {
+    "name": "New Swan",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-18",
+    "marketCap": 0
+  },
+  {
     "name": "Kaushalya",
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2024-01-08",
-    "marketCap": 0
-  },
-  {
-    "name": "HRH Next",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-03",
     "marketCap": 0
   },
   {
@@ -11739,17 +12138,45 @@
     "marketCap": 0
   },
   {
+    "name": "Addictive Learn",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-30",
+    "marketCap": 0
+  },
+  {
+    "name": "Medi Assist Ser.",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-23",
+    "marketCap": 0
+  },
+  {
+    "name": "Maxposure",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-23",
+    "marketCap": 0
+  },
+  {
+    "name": "Shree Marutinandan Industries",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-19",
+    "marketCap": 0
+  },
+  {
+    "name": "New Swan",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-18",
+    "marketCap": 0
+  },
+  {
     "name": "Kaushalya",
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2024-01-08",
-    "marketCap": 0
-  },
-  {
-    "name": "HRH Next",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-03",
     "marketCap": 0
   },
   {
@@ -11844,17 +12271,45 @@
     "marketCap": 0
   },
   {
+    "name": "Addictive Learn",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-30",
+    "marketCap": 0
+  },
+  {
+    "name": "Medi Assist Ser.",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-23",
+    "marketCap": 0
+  },
+  {
+    "name": "Maxposure",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-23",
+    "marketCap": 0
+  },
+  {
+    "name": "Shree Marutinandan Industries",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-19",
+    "marketCap": 0
+  },
+  {
+    "name": "New Swan",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-18",
+    "marketCap": 0
+  },
+  {
     "name": "Kaushalya",
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2024-01-08",
-    "marketCap": 0
-  },
-  {
-    "name": "HRH Next",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-03",
     "marketCap": 0
   },
   {
@@ -11949,17 +12404,45 @@
     "marketCap": 0
   },
   {
+    "name": "Addictive Learn",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-30",
+    "marketCap": 0
+  },
+  {
+    "name": "Medi Assist Ser.",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-23",
+    "marketCap": 0
+  },
+  {
+    "name": "Maxposure",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-23",
+    "marketCap": 0
+  },
+  {
+    "name": "Shree Marutinandan Industries",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-19",
+    "marketCap": 0
+  },
+  {
+    "name": "New Swan",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-18",
+    "marketCap": 0
+  },
+  {
     "name": "Kaushalya",
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2024-01-08",
-    "marketCap": 0
-  },
-  {
-    "name": "HRH Next",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-03",
     "marketCap": 0
   },
   {
@@ -12054,17 +12537,45 @@
     "marketCap": 0
   },
   {
+    "name": "Addictive Learn",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-30",
+    "marketCap": 0
+  },
+  {
+    "name": "Medi Assist Ser.",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-23",
+    "marketCap": 0
+  },
+  {
+    "name": "Maxposure",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-23",
+    "marketCap": 0
+  },
+  {
+    "name": "Shree Marutinandan Industries",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-19",
+    "marketCap": 0
+  },
+  {
+    "name": "New Swan",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-18",
+    "marketCap": 0
+  },
+  {
     "name": "Kaushalya",
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2024-01-08",
-    "marketCap": 0
-  },
-  {
-    "name": "HRH Next",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-03",
     "marketCap": 0
   },
   {
@@ -12159,17 +12670,45 @@
     "marketCap": 0
   },
   {
+    "name": "Addictive Learn",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-30",
+    "marketCap": 0
+  },
+  {
+    "name": "Medi Assist Ser.",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-23",
+    "marketCap": 0
+  },
+  {
+    "name": "Maxposure",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-23",
+    "marketCap": 0
+  },
+  {
+    "name": "Shree Marutinandan Industries",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-19",
+    "marketCap": 0
+  },
+  {
+    "name": "New Swan",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-18",
+    "marketCap": 0
+  },
+  {
     "name": "Kaushalya",
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2024-01-08",
-    "marketCap": 0
-  },
-  {
-    "name": "HRH Next",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-03",
     "marketCap": 0
   },
   {
@@ -12264,17 +12803,45 @@
     "marketCap": 0
   },
   {
+    "name": "Addictive Learn",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-30",
+    "marketCap": 0
+  },
+  {
+    "name": "Medi Assist Ser.",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-23",
+    "marketCap": 0
+  },
+  {
+    "name": "Maxposure",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-23",
+    "marketCap": 0
+  },
+  {
+    "name": "Shree Marutinandan Industries",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-19",
+    "marketCap": 0
+  },
+  {
+    "name": "New Swan",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-18",
+    "marketCap": 0
+  },
+  {
     "name": "Kaushalya",
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2024-01-08",
-    "marketCap": 0
-  },
-  {
-    "name": "HRH Next",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-03",
     "marketCap": 0
   },
   {
@@ -12369,17 +12936,45 @@
     "marketCap": 0
   },
   {
+    "name": "Addictive Learn",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-30",
+    "marketCap": 0
+  },
+  {
+    "name": "Medi Assist Ser.",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-23",
+    "marketCap": 0
+  },
+  {
+    "name": "Maxposure",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-23",
+    "marketCap": 0
+  },
+  {
+    "name": "Shree Marutinandan Industries",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-19",
+    "marketCap": 0
+  },
+  {
+    "name": "New Swan",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-18",
+    "marketCap": 0
+  },
+  {
     "name": "Kaushalya",
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2024-01-08",
-    "marketCap": 0
-  },
-  {
-    "name": "HRH Next",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-03",
     "marketCap": 0
   },
   {
@@ -12474,17 +13069,45 @@
     "marketCap": 0
   },
   {
+    "name": "Addictive Learn",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-30",
+    "marketCap": 0
+  },
+  {
+    "name": "Medi Assist Ser.",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-23",
+    "marketCap": 0
+  },
+  {
+    "name": "Maxposure",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-23",
+    "marketCap": 0
+  },
+  {
+    "name": "Shree Marutinandan Industries",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-19",
+    "marketCap": 0
+  },
+  {
+    "name": "New Swan",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-18",
+    "marketCap": 0
+  },
+  {
     "name": "Kaushalya",
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2024-01-08",
-    "marketCap": 0
-  },
-  {
-    "name": "HRH Next",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-03",
     "marketCap": 0
   },
   {
@@ -12579,108 +13202,38 @@
     "marketCap": 0
   },
   {
-    "name": "Kaushalya",
+    "name": "Addictive Learn",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2024-01-08",
+    "listingDate": "2024-01-30",
     "marketCap": 0
   },
   {
-    "name": "HRH Next",
+    "name": "Medi Assist Ser.",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2024-01-03",
+    "listingDate": "2024-01-23",
     "marketCap": 0
   },
   {
-    "name": "Aik Pipes & Poly",
+    "name": "Maxposure",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2024-01-02",
+    "listingDate": "2024-01-23",
     "marketCap": 0
   },
   {
-    "name": "Sameera Agro",
+    "name": "Shree Marutinandan Industries",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2024-01-01",
+    "listingDate": "2024-01-19",
     "marketCap": 0
   },
   {
-    "name": "Indifra Ltd",
+    "name": "New Swan",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-29",
-    "marketCap": 0
-  },
-  {
-    "name": "Shanti Spintex",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-27",
-    "marketCap": 0
-  },
-  {
-    "name": "Credo Brands",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-27",
-    "marketCap": 0
-  },
-  {
-    "name": "Electro Force",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-27",
-    "marketCap": 0
-  },
-  {
-    "name": "Muthoot Microfin",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
-    "marketCap": 0
-  },
-  {
-    "name": "Sahara Maritime",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
-    "marketCap": 0
-  },
-  {
-    "name": "Suraj Estate",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
-    "marketCap": 0
-  },
-  {
-    "name": "Siyaram Recycli.",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-21",
-    "marketCap": 0
-  },
-  {
-    "name": "Benchmark Comp.",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-21",
-    "marketCap": 0
-  },
-  {
-    "name": "Shree OSFM",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-21",
-    "marketCap": 0
-  },
-  {
-    "name": "Graphisads",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-13",
+    "listingDate": "2024-01-18",
     "marketCap": 0
   },
   {
@@ -12688,13 +13241,6 @@
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2024-01-08",
-    "marketCap": 0
-  },
-  {
-    "name": "HRH Next",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-03",
     "marketCap": 0
   },
   {
