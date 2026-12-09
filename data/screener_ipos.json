@@ -1,140 +1,8 @@
 {
-  "last_updated": "2026-12-08T14:08:48.927156+00:00",
+  "last_updated": "2026-12-09T16:17:09.664441+00:00",
   "source": "screener.in",
-  "count": 1905,
+  "count": 1942,
   "ipos": [
-    {
-      "id": "screener-upcoming-travelstack-tech",
-      "name": "Travelstack Tech",
-      "ticker": "",
-      "exchange": "NSE/BSE",
-      "sector": "mainboard",
-      "industry": "",
-      "country": "IN",
-      "status": "upcoming",
-      "openDate": "2026-12-04",
-      "closeDate": "2026-12-08",
-      "listingDate": "₹166–175",
-      "description": "Travelstack Tech - Upcoming IPO",
-      "about": "",
-      "priceBandHigh": 0,
-      "priceBandLow": 0,
-      "lotSize": 0,
-      "issueSize": "",
-      "marketCap": 0,
-      "gmp": 0,
-      "gmpPercent": 0,
-      "subscriptionStatus": "",
-      "currency": "INR",
-      "source": "screener.in",
-      "source_url": "https://www.screener.in/company/id/1286319/",
-      "source_category": "upcoming",
-      "fiscalMetrics": {
-        "pe": null,
-        "roce": "Institutional"
-      },
-      "currentPrice": 0,
-      "percentChange": 0
-    },
-    {
-      "id": "screener-upcoming-tmc-transformers-india",
-      "name": "Tmc Transformers India",
-      "ticker": "",
-      "exchange": "NSE/BSE",
-      "sector": "mainboard",
-      "industry": "",
-      "country": "IN",
-      "status": "upcoming",
-      "openDate": "2026-12-04",
-      "closeDate": "2026-12-08",
-      "listingDate": "₹611–642",
-      "description": "Tmc Transformers India - Upcoming IPO",
-      "about": "",
-      "priceBandHigh": 0,
-      "priceBandLow": 0,
-      "lotSize": 0,
-      "issueSize": "",
-      "marketCap": 0,
-      "gmp": 0,
-      "gmpPercent": 0,
-      "subscriptionStatus": "",
-      "currency": "INR",
-      "source": "screener.in",
-      "source_url": "https://www.screener.in/company/id/1286321/consolidated/",
-      "source_category": "upcoming",
-      "fiscalMetrics": {
-        "pe": null,
-        "roce": "Institutional"
-      },
-      "currentPrice": 0,
-      "percentChange": 0
-    },
-    {
-      "id": "screener-upcoming-shree-balajee-tapes-packaging",
-      "name": "Shree Balajee Tapes & Packaging",
-      "ticker": "",
-      "exchange": "NSE/BSE",
-      "sector": "mainboard",
-      "industry": "",
-      "country": "IN",
-      "status": "upcoming",
-      "openDate": "2026-12-04",
-      "closeDate": "2026-12-08",
-      "listingDate": "₹114",
-      "description": "Shree Balajee Tapes & Packaging - Upcoming IPO",
-      "about": "",
-      "priceBandHigh": 0,
-      "priceBandLow": 0,
-      "lotSize": 0,
-      "issueSize": "",
-      "marketCap": 0,
-      "gmp": 0,
-      "gmpPercent": 0,
-      "subscriptionStatus": "",
-      "currency": "INR",
-      "source": "screener.in",
-      "source_url": "https://www.screener.in/company/id/1286322/consolidated/",
-      "source_category": "upcoming",
-      "fiscalMetrics": {
-        "pe": null,
-        "roce": "Institutional"
-      },
-      "currentPrice": 0,
-      "percentChange": 0
-    },
-    {
-      "id": "screener-upcoming-integris-medtech",
-      "name": "Integris Medtech",
-      "ticker": "",
-      "exchange": "NSE/BSE",
-      "sector": "mainboard",
-      "industry": "",
-      "country": "IN",
-      "status": "upcoming",
-      "openDate": "2026-12-04",
-      "closeDate": "2026-12-08",
-      "listingDate": "₹450–473",
-      "description": "Integris Medtech - Upcoming IPO",
-      "about": "",
-      "priceBandHigh": 0,
-      "priceBandLow": 0,
-      "lotSize": 0,
-      "issueSize": "",
-      "marketCap": 0,
-      "gmp": 0,
-      "gmpPercent": 0,
-      "subscriptionStatus": "",
-      "currency": "INR",
-      "source": "screener.in",
-      "source_url": "https://www.screener.in/company/id/1286318/consolidated/",
-      "source_category": "upcoming",
-      "fiscalMetrics": {
-        "pe": null,
-        "roce": "Institutional"
-      },
-      "currentPrice": 0,
-      "percentChange": 0
-    },
     {
       "id": "screener-upcoming-shreyas",
       "name": "Shreyas",
@@ -394,40 +262,7 @@
       "source_category": "upcoming",
       "fiscalMetrics": {
         "pe": null,
-        "roce": "17.5"
-      },
-      "currentPrice": 0,
-      "percentChange": 0
-    },
-    {
-      "id": "screener-upcoming-veritas-finance",
-      "name": "Veritas Finance",
-      "ticker": "",
-      "exchange": "NSE/BSE",
-      "sector": "mainboard",
-      "industry": "",
-      "country": "IN",
-      "status": "upcoming",
-      "openDate": "2026-12-09",
-      "closeDate": "2026-12-11",
-      "listingDate": "₹333–351",
-      "description": "Veritas Finance - Upcoming IPO",
-      "about": "",
-      "priceBandHigh": 0,
-      "priceBandLow": 0,
-      "lotSize": 0,
-      "issueSize": "",
-      "marketCap": 0,
-      "gmp": 0,
-      "gmpPercent": 0,
-      "subscriptionStatus": "",
-      "currency": "INR",
-      "source": "screener.in",
-      "source_url": "https://www.screener.in/company/id/1286332/",
-      "source_category": "upcoming",
-      "fiscalMetrics": {
-        "pe": null,
-        "roce": "16.7"
+        "roce": "Institutional"
       },
       "currentPrice": 0,
       "percentChange": 0
@@ -460,7 +295,40 @@
       "source_category": "upcoming",
       "fiscalMetrics": {
         "pe": null,
-        "roce": "15.1"
+        "roce": "Institutional"
+      },
+      "currentPrice": 0,
+      "percentChange": 0
+    },
+    {
+      "id": "screener-upcoming-veritas-finance",
+      "name": "Veritas Finance",
+      "ticker": "",
+      "exchange": "NSE/BSE",
+      "sector": "mainboard",
+      "industry": "",
+      "country": "IN",
+      "status": "upcoming",
+      "openDate": "2026-12-09",
+      "closeDate": "2026-12-11",
+      "listingDate": "₹333–351",
+      "description": "Veritas Finance - Upcoming IPO",
+      "about": "",
+      "priceBandHigh": 0,
+      "priceBandLow": 0,
+      "lotSize": 0,
+      "issueSize": "",
+      "marketCap": 0,
+      "gmp": 0,
+      "gmpPercent": 0,
+      "subscriptionStatus": "",
+      "currency": "INR",
+      "source": "screener.in",
+      "source_url": "https://www.screener.in/company/id/1286332/",
+      "source_category": "upcoming",
+      "fiscalMetrics": {
+        "pe": null,
+        "roce": "Institutional"
       },
       "currentPrice": 0,
       "percentChange": 0
@@ -626,6 +494,183 @@
       "fiscalMetrics": {
         "pe": null,
         "roce": null
+      },
+      "currentPrice": 0,
+      "percentChange": 0
+    },
+    {
+      "id": "screener-upcoming-govindah-nutrition",
+      "name": "Govindah Nutrition",
+      "ticker": "",
+      "exchange": "NSE/BSE",
+      "sector": "mainboard",
+      "industry": "",
+      "country": "IN",
+      "status": "upcoming",
+      "openDate": "",
+      "closeDate": "",
+      "listingDate": "-",
+      "description": "Govindah Nutrition - Upcoming IPO",
+      "about": "",
+      "priceBandHigh": 0,
+      "priceBandLow": 0,
+      "lotSize": 0,
+      "issueSize": "",
+      "marketCap": 0,
+      "gmp": 0,
+      "gmpPercent": 0,
+      "subscriptionStatus": "",
+      "currency": "INR",
+      "source": "screener.in",
+      "source_url": "https://www.screener.in/company/id/1286338/",
+      "source_category": "upcoming",
+      "fiscalMetrics": {
+        "pe": null,
+        "roce": "22.3"
+      },
+      "currentPrice": 0,
+      "percentChange": 0
+    },
+    {
+      "id": "screener-recent-shreyas",
+      "name": "Shreyas",
+      "ticker": "",
+      "exchange": "NSE/BSE",
+      "sector": "mainboard",
+      "industry": "",
+      "country": "IN",
+      "status": "listed",
+      "openDate": "",
+      "closeDate": "",
+      "listingDate": "2026-12-14",
+      "description": "Shreyas - Listed on 2026-12-14",
+      "about": "",
+      "priceBandHigh": 0,
+      "priceBandLow": 0,
+      "lotSize": 0,
+      "issueSize": "",
+      "marketCap": 144.0,
+      "gmp": 0,
+      "gmpPercent": 0,
+      "subscriptionStatus": "",
+      "currency": "INR",
+      "source": "screener.in",
+      "source_url": "https://www.screener.in/company/id/1286320/consolidated/",
+      "source_category": "recent",
+      "fiscalMetrics": {
+        "ipoPrice": "",
+        "currentPrice": null,
+        "exDate": "",
+        "rightsRatio": "",
+        "rightsPrice": ""
+      },
+      "currentPrice": 0,
+      "percentChange": 0
+    },
+    {
+      "id": "screener-recent-gujarat-victory-forgings",
+      "name": "Gujarat Victory Forgings",
+      "ticker": "",
+      "exchange": "NSE/BSE",
+      "sector": "mainboard",
+      "industry": "",
+      "country": "IN",
+      "status": "listed",
+      "openDate": "",
+      "closeDate": "",
+      "listingDate": "2026-12-14",
+      "description": "Gujarat Victory Forgings - Listed on 2026-12-14",
+      "about": "",
+      "priceBandHigh": 0,
+      "priceBandLow": 0,
+      "lotSize": 0,
+      "issueSize": "",
+      "marketCap": 1124.0,
+      "gmp": 0,
+      "gmpPercent": 0,
+      "subscriptionStatus": "",
+      "currency": "INR",
+      "source": "screener.in",
+      "source_url": "https://www.screener.in/company/id/1286323/consolidated/",
+      "source_category": "recent",
+      "fiscalMetrics": {
+        "ipoPrice": "",
+        "currentPrice": null,
+        "exDate": "",
+        "rightsRatio": "",
+        "rightsPrice": ""
+      },
+      "currentPrice": 0,
+      "percentChange": 0
+    },
+    {
+      "id": "screener-recent-yogiraj-powertech",
+      "name": "Yogiraj Powertech",
+      "ticker": "",
+      "exchange": "NSE/BSE",
+      "sector": "mainboard",
+      "industry": "",
+      "country": "IN",
+      "status": "listed",
+      "openDate": "",
+      "closeDate": "",
+      "listingDate": "2026-12-14",
+      "description": "Yogiraj Powertech - Listed on 2026-12-14",
+      "about": "",
+      "priceBandHigh": 0,
+      "priceBandLow": 0,
+      "lotSize": 0,
+      "issueSize": "",
+      "marketCap": 179.0,
+      "gmp": 0,
+      "gmpPercent": 0,
+      "subscriptionStatus": "",
+      "currency": "INR",
+      "source": "screener.in",
+      "source_url": "https://www.screener.in/company/id/1286324/",
+      "source_category": "recent",
+      "fiscalMetrics": {
+        "ipoPrice": "",
+        "currentPrice": null,
+        "exDate": "",
+        "rightsRatio": "",
+        "rightsPrice": ""
+      },
+      "currentPrice": 0,
+      "percentChange": 0
+    },
+    {
+      "id": "screener-recent-cloud-interiors",
+      "name": "Cloud Interiors",
+      "ticker": "",
+      "exchange": "NSE/BSE",
+      "sector": "mainboard",
+      "industry": "",
+      "country": "IN",
+      "status": "listed",
+      "openDate": "",
+      "closeDate": "",
+      "listingDate": "2026-12-14",
+      "description": "Cloud Interiors - Listed on 2026-12-14",
+      "about": "",
+      "priceBandHigh": 0,
+      "priceBandLow": 0,
+      "lotSize": 0,
+      "issueSize": "",
+      "marketCap": 120.0,
+      "gmp": 0,
+      "gmpPercent": 0,
+      "subscriptionStatus": "",
+      "currency": "INR",
+      "source": "screener.in",
+      "source_url": "https://www.screener.in/company/id/1286325/",
+      "source_category": "recent",
+      "fiscalMetrics": {
+        "ipoPrice": "",
+        "currentPrice": null,
+        "exDate": "",
+        "rightsRatio": "",
+        "rightsPrice": ""
       },
       "currentPrice": 0,
       "percentChange": 0
@@ -860,8 +905,8 @@
       "listingDate": "2026-12-09",
       "description": "Monomark Eng - Listed on 2026-12-09",
       "about": "",
-      "priceBandHigh": 0,
-      "priceBandLow": 0,
+      "priceBandHigh": 65.0,
+      "priceBandLow": 65.0,
       "lotSize": 0,
       "issueSize": "",
       "marketCap": 624.0,
@@ -870,16 +915,16 @@
       "subscriptionStatus": "",
       "currency": "INR",
       "source": "screener.in",
-      "source_url": "https://www.screener.in/company/id/1286303/",
+      "source_url": "https://www.screener.in/company/MONOMARK/",
       "source_category": "recent",
       "fiscalMetrics": {
-        "ipoPrice": "",
-        "currentPrice": null,
+        "ipoPrice": "65",
+        "currentPrice": "80.85",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 0,
+      "currentPrice": 80.85,
       "percentChange": 0
     },
     {
@@ -896,8 +941,8 @@
       "listingDate": "2026-12-09",
       "description": "Swara Baby Produts - Listed on 2026-12-09",
       "about": "",
-      "priceBandHigh": 0,
-      "priceBandLow": 0,
+      "priceBandHigh": 113.0,
+      "priceBandLow": 113.0,
       "lotSize": 0,
       "issueSize": "",
       "marketCap": 3212.0,
@@ -906,16 +951,16 @@
       "subscriptionStatus": "",
       "currency": "INR",
       "source": "screener.in",
-      "source_url": "https://www.screener.in/company/id/1286314/consolidated/",
+      "source_url": "https://www.screener.in/company/SWARA/consolidated/",
       "source_category": "recent",
       "fiscalMetrics": {
-        "ipoPrice": "",
-        "currentPrice": null,
+        "ipoPrice": "113",
+        "currentPrice": "107.27",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 0,
+      "currentPrice": 107.27,
       "percentChange": 0
     },
     {
@@ -929,8 +974,8 @@
       "status": "listed",
       "openDate": "",
       "closeDate": "",
-      "listingDate": "2026-12-08",
-      "description": "A J Packaging - Listed on 2026-12-08",
+      "listingDate": "yesterday",
+      "description": "A J Packaging - Listed on yesterday",
       "about": "",
       "priceBandHigh": 180.0,
       "priceBandLow": 180.0,
@@ -946,12 +991,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "180",
-        "currentPrice": "210.00",
+        "currentPrice": "220.50",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 210.0,
+      "currentPrice": 220.5,
       "percentChange": 0
     },
     {
@@ -965,11 +1010,11 @@
       "status": "listed",
       "openDate": "",
       "closeDate": "",
-      "listingDate": "2026-12-08",
-      "description": "Matangi Rubber - Listed on 2026-12-08",
+      "listingDate": "yesterday",
+      "description": "Matangi Rubber - Listed on yesterday",
       "about": "",
-      "priceBandHigh": 172.0,
-      "priceBandLow": 172.0,
+      "priceBandHigh": 173.0,
+      "priceBandLow": 173.0,
       "lotSize": 0,
       "issueSize": "",
       "marketCap": 492.0,
@@ -981,13 +1026,13 @@
       "source_url": "https://www.screener.in/company/MATANGI/consolidated/",
       "source_category": "recent",
       "fiscalMetrics": {
-        "ipoPrice": "172",
-        "currentPrice": "180.60",
+        "ipoPrice": "173",
+        "currentPrice": "189.63",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 180.6,
+      "currentPrice": 189.63,
       "percentChange": 0
     },
     {
@@ -1018,12 +1063,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "99",
-        "currentPrice": "93.60",
+        "currentPrice": "95.20",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 93.6,
+      "currentPrice": 95.2,
       "percentChange": 0
     },
     {
@@ -1040,8 +1085,8 @@
       "listingDate": "2026-12-03",
       "description": "Foodlink F&B - Listed on 2026-12-03",
       "about": "",
-      "priceBandHigh": 191.0,
-      "priceBandLow": 191.0,
+      "priceBandHigh": 189.0,
+      "priceBandLow": 189.0,
       "lotSize": 0,
       "issueSize": "",
       "marketCap": 1191.0,
@@ -1053,13 +1098,13 @@
       "source_url": "https://www.screener.in/company/FOODLINK/consolidated/",
       "source_category": "recent",
       "fiscalMetrics": {
-        "ipoPrice": "191",
-        "currentPrice": "189.27",
+        "ipoPrice": "189",
+        "currentPrice": "191.54",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 189.27,
+      "currentPrice": 191.54,
       "percentChange": 0
     },
     {
@@ -1090,12 +1135,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "142",
-        "currentPrice": "109.25",
+        "currentPrice": "103.80",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 109.25,
+      "currentPrice": 103.8,
       "percentChange": 0
     },
     {
@@ -1126,12 +1171,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "245",
-        "currentPrice": "253.30",
+        "currentPrice": "249.35",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 253.3,
+      "currentPrice": 249.35,
       "percentChange": 0
     },
     {
@@ -1162,12 +1207,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "136",
-        "currentPrice": "135.95",
+        "currentPrice": "136.12",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 135.95,
+      "currentPrice": 136.12,
       "percentChange": 0
     },
     {
@@ -1198,12 +1243,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "272",
-        "currentPrice": "257.03",
+        "currentPrice": "251.94",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 257.03,
+      "currentPrice": 251.94,
       "percentChange": 0
     },
     {
@@ -1234,12 +1279,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "66",
-        "currentPrice": "28.55",
+        "currentPrice": "28.39",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 28.55,
+      "currentPrice": 28.39,
       "percentChange": 0
     },
     {
@@ -1270,12 +1315,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "94",
-        "currentPrice": "38.90",
+        "currentPrice": "40.80",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 38.9,
+      "currentPrice": 40.8,
       "percentChange": 0
     },
     {
@@ -1306,12 +1351,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "105",
-        "currentPrice": "104.00",
+        "currentPrice": "103.50",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 104.0,
+      "currentPrice": 103.5,
       "percentChange": 0
     },
     {
@@ -1342,12 +1387,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "158",
-        "currentPrice": "361.15",
+        "currentPrice": "374.45",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 361.15,
+      "currentPrice": 374.45,
       "percentChange": 0
     },
     {
@@ -1378,12 +1423,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "120",
-        "currentPrice": "166.15",
+        "currentPrice": "169.95",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 166.15,
+      "currentPrice": 169.95,
       "percentChange": 0
     },
     {
@@ -1414,12 +1459,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "200",
-        "currentPrice": "270.00",
+        "currentPrice": "262.75",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 270.0,
+      "currentPrice": 262.75,
       "percentChange": 0
     },
     {
@@ -1450,12 +1495,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "82",
-        "currentPrice": "82.37",
+        "currentPrice": "81.12",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 82.37,
+      "currentPrice": 81.12,
       "percentChange": 0
     },
     {
@@ -1486,12 +1531,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "80",
-        "currentPrice": "110.75",
+        "currentPrice": "110.00",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 110.75,
+      "currentPrice": 110.0,
       "percentChange": 0
     },
     {
@@ -1522,12 +1567,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "162",
-        "currentPrice": "156.33",
+        "currentPrice": "155.46",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 156.33,
+      "currentPrice": 155.46,
       "percentChange": 0
     },
     {
@@ -1558,12 +1603,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "203",
-        "currentPrice": "54.97",
+        "currentPrice": "52.51",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 54.97,
+      "currentPrice": 52.51,
       "percentChange": 0
     },
     {
@@ -1594,12 +1639,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "150",
-        "currentPrice": "312.85",
+        "currentPrice": "306.75",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 312.85,
+      "currentPrice": 306.75,
       "percentChange": 0
     },
     {
@@ -1630,12 +1675,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "331",
-        "currentPrice": "472.40",
+        "currentPrice": "444.85",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 472.4,
+      "currentPrice": 444.85,
       "percentChange": 0
     },
     {
@@ -1666,12 +1711,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "204",
-        "currentPrice": "226.00",
+        "currentPrice": "229.80",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 226.0,
+      "currentPrice": 229.8,
       "percentChange": 0
     },
     {
@@ -1688,8 +1733,8 @@
       "listingDate": "2026-11-02",
       "description": "EAAA India - Listed on 2026-11-02",
       "about": "",
-      "priceBandHigh": 1666.0,
-      "priceBandLow": 1666.0,
+      "priceBandHigh": 1663.0,
+      "priceBandLow": 1663.0,
       "lotSize": 0,
       "issueSize": "",
       "marketCap": 10765.0,
@@ -1701,13 +1746,13 @@
       "source_url": "https://www.screener.in/company/EDELALTS/consolidated/",
       "source_category": "recent",
       "fiscalMetrics": {
-        "ipoPrice": "1666",
-        "currentPrice": "1969.90",
+        "ipoPrice": "1663",
+        "currentPrice": "1902.00",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 1969.9,
+      "currentPrice": 1902.0,
       "percentChange": 0
     },
     {
@@ -1738,12 +1783,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "93",
-        "currentPrice": "71.00",
+        "currentPrice": "72.40",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 71.0,
+      "currentPrice": 72.4,
       "percentChange": 0
     },
     {
@@ -1774,12 +1819,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "1119",
-        "currentPrice": "1403.10",
+        "currentPrice": "1395.00",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 1403.1,
+      "currentPrice": 1395.0,
       "percentChange": 0
     },
     {
@@ -1796,8 +1841,8 @@
       "listingDate": "2026-10-28",
       "description": "Paras Healthcare - Listed on 2026-10-28",
       "about": "",
-      "priceBandHigh": 692.0,
-      "priceBandLow": 692.0,
+      "priceBandHigh": 693.0,
+      "priceBandLow": 693.0,
       "lotSize": 0,
       "issueSize": "",
       "marketCap": 7498.0,
@@ -1809,13 +1854,13 @@
       "source_url": "https://www.screener.in/company/PARASHLTH/consolidated/",
       "source_category": "recent",
       "fiscalMetrics": {
-        "ipoPrice": "692",
-        "currentPrice": "896.05",
+        "ipoPrice": "693",
+        "currentPrice": "898.00",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 896.05,
+      "currentPrice": 898.0,
       "percentChange": 0
     },
     {
@@ -1832,8 +1877,8 @@
       "listingDate": "2026-10-23",
       "description": "Tonbo Imaging - Listed on 2026-10-23",
       "about": "",
-      "priceBandHigh": 700.0,
-      "priceBandLow": 700.0,
+      "priceBandHigh": 699.0,
+      "priceBandLow": 699.0,
       "lotSize": 0,
       "issueSize": "",
       "marketCap": 4010.0,
@@ -1845,13 +1890,13 @@
       "source_url": "https://www.screener.in/company/TONBO/",
       "source_category": "recent",
       "fiscalMetrics": {
-        "ipoPrice": "700",
-        "currentPrice": "1493.00",
+        "ipoPrice": "699",
+        "currentPrice": "1546.20",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 1493.0,
+      "currentPrice": 1546.2,
       "percentChange": 0
     },
     {
@@ -1882,12 +1927,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "344",
-        "currentPrice": "529.75",
+        "currentPrice": "528.10",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 529.75,
+      "currentPrice": 528.1,
       "percentChange": 0
     },
     {
@@ -1918,12 +1963,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "151",
-        "currentPrice": "194.54",
+        "currentPrice": "196.24",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 194.54,
+      "currentPrice": 196.24,
       "percentChange": 0
     },
     {
@@ -1954,12 +1999,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "179",
-        "currentPrice": "213.55",
+        "currentPrice": "216.15",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 213.55,
+      "currentPrice": 216.15,
       "percentChange": 0
     },
     {
@@ -1976,8 +2021,8 @@
       "listingDate": "2026-10-23",
       "description": "Bonfiglioli Tran - Listed on 2026-10-23",
       "about": "",
-      "priceBandHigh": 586.0,
-      "priceBandLow": 586.0,
+      "priceBandHigh": 587.0,
+      "priceBandLow": 587.0,
       "lotSize": 0,
       "issueSize": "",
       "marketCap": 11017.0,
@@ -1989,13 +2034,13 @@
       "source_url": "https://www.screener.in/company/BONFIG/",
       "source_category": "recent",
       "fiscalMetrics": {
-        "ipoPrice": "586",
-        "currentPrice": "777.95",
+        "ipoPrice": "587",
+        "currentPrice": "774.15",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 777.95,
+      "currentPrice": 774.15,
       "percentChange": 0
     },
     {
@@ -2026,12 +2071,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "112",
-        "currentPrice": "105.20",
+        "currentPrice": "101.70",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 105.2,
+      "currentPrice": 101.7,
       "percentChange": 0
     },
     {
@@ -2048,8 +2093,8 @@
       "listingDate": "2026-10-22",
       "description": "Fusion CX Ltd - Listed on 2026-10-22",
       "about": "",
-      "priceBandHigh": 290.0,
-      "priceBandLow": 290.0,
+      "priceBandHigh": 289.0,
+      "priceBandLow": 289.0,
       "lotSize": 0,
       "issueSize": "",
       "marketCap": 4172.0,
@@ -2061,13 +2106,13 @@
       "source_url": "https://www.screener.in/company/FUSIONCX/consolidated/",
       "source_category": "recent",
       "fiscalMetrics": {
-        "ipoPrice": "290",
-        "currentPrice": "265.00",
+        "ipoPrice": "289",
+        "currentPrice": "256.55",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 265.0,
+      "currentPrice": 256.55,
       "percentChange": 0
     },
     {
@@ -2098,12 +2143,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "271",
-        "currentPrice": "325.35",
+        "currentPrice": "325.05",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 325.35,
+      "currentPrice": 325.05,
       "percentChange": 0
     },
     {
@@ -2134,12 +2179,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "54",
-        "currentPrice": "51.00",
+        "currentPrice": "50.00",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 51.0,
+      "currentPrice": 50.0,
       "percentChange": 0
     },
     {
@@ -2170,12 +2215,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "82",
-        "currentPrice": "52.30",
+        "currentPrice": "49.70",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 52.3,
+      "currentPrice": 49.7,
       "percentChange": 0
     },
     {
@@ -2206,12 +2251,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "127",
-        "currentPrice": "55.06",
+        "currentPrice": "55.32",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 55.06,
+      "currentPrice": 55.32,
       "percentChange": 0
     },
     {
@@ -2242,12 +2287,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "70",
-        "currentPrice": "45.26",
+        "currentPrice": "42.75",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 45.26,
+      "currentPrice": 42.75,
       "percentChange": 0
     },
     {
@@ -2278,12 +2323,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "196",
-        "currentPrice": "156.45",
+        "currentPrice": "149.65",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 156.45,
+      "currentPrice": 149.65,
       "percentChange": 0
     },
     {
@@ -2314,12 +2359,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "311",
-        "currentPrice": "349.50",
+        "currentPrice": "352.00",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 349.5,
+      "currentPrice": 352.0,
       "percentChange": 0
     },
     {
@@ -2350,12 +2395,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "85",
-        "currentPrice": "69.12",
+        "currentPrice": "67.83",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 69.12,
+      "currentPrice": 67.83,
       "percentChange": 0
     },
     {
@@ -2386,12 +2431,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "53",
-        "currentPrice": "47.20",
+        "currentPrice": "47.37",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 47.2,
+      "currentPrice": 47.37,
       "percentChange": 0
     },
     {
@@ -2422,12 +2467,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "110",
-        "currentPrice": "82.95",
+        "currentPrice": "80.50",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 82.95,
+      "currentPrice": 80.5,
       "percentChange": 0
     },
     {
@@ -2458,12 +2503,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "67",
-        "currentPrice": "94.00",
+        "currentPrice": "94.47",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 94.0,
+      "currentPrice": 94.47,
       "percentChange": 0
     },
     {
@@ -2494,12 +2539,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "55",
-        "currentPrice": "56.00",
+        "currentPrice": "57.95",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 56.0,
+      "currentPrice": 57.95,
       "percentChange": 0
     },
     {
@@ -2530,12 +2575,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "75",
-        "currentPrice": "63.31",
+        "currentPrice": "62.99",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 63.31,
+      "currentPrice": 62.99,
       "percentChange": 0
     },
     {
@@ -2566,12 +2611,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "118",
-        "currentPrice": "59.20",
+        "currentPrice": "58.95",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 59.2,
+      "currentPrice": 58.95,
       "percentChange": 0
     },
     {
@@ -2588,8 +2633,8 @@
       "listingDate": "2026-10-08",
       "description": "Vishal Nirmiti - Listed on 2026-10-08",
       "about": "",
-      "priceBandHigh": 221.0,
-      "priceBandLow": 221.0,
+      "priceBandHigh": 220.0,
+      "priceBandLow": 220.0,
       "lotSize": 0,
       "issueSize": "",
       "marketCap": 581.0,
@@ -2601,13 +2646,13 @@
       "source_url": "https://www.screener.in/company/VNL/",
       "source_category": "recent",
       "fiscalMetrics": {
-        "ipoPrice": "221",
-        "currentPrice": "112.43",
+        "ipoPrice": "220",
+        "currentPrice": "112.62",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 112.43,
+      "currentPrice": 112.62,
       "percentChange": 0
     },
     {
@@ -2638,12 +2683,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "89",
-        "currentPrice": "75.00",
+        "currentPrice": "74.00",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 75.0,
+      "currentPrice": 74.0,
       "percentChange": 0
     },
     {
@@ -2674,12 +2719,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "197",
-        "currentPrice": "115.70",
+        "currentPrice": "108.60",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 115.7,
+      "currentPrice": 108.6,
       "percentChange": 0
     },
     {
@@ -2710,12 +2755,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "72",
-        "currentPrice": "43.50",
+        "currentPrice": "41.95",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 43.5,
+      "currentPrice": 41.95,
       "percentChange": 0
     },
     {
@@ -2746,12 +2791,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "118",
-        "currentPrice": "680.20",
+        "currentPrice": "693.80",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 680.2,
+      "currentPrice": 693.8,
       "percentChange": 0
     },
     {
@@ -2782,12 +2827,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "99",
-        "currentPrice": "23.64",
+        "currentPrice": "23.55",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 23.64,
+      "currentPrice": 23.55,
       "percentChange": 0
     },
     {
@@ -2818,12 +2863,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "168",
-        "currentPrice": "132.91",
+        "currentPrice": "132.26",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 132.91,
+      "currentPrice": 132.26,
       "percentChange": 0
     },
     {
@@ -2854,12 +2899,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "130",
-        "currentPrice": "108.76",
+        "currentPrice": "105.95",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 108.76,
+      "currentPrice": 105.95,
       "percentChange": 0
     },
     {
@@ -2926,12 +2971,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "71",
-        "currentPrice": "103.82",
+        "currentPrice": "112.24",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 103.82,
+      "currentPrice": 112.24,
       "percentChange": 0
     },
     {
@@ -2962,12 +3007,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "113",
-        "currentPrice": "142.35",
+        "currentPrice": "135.25",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 142.35,
+      "currentPrice": 135.25,
       "percentChange": 0
     },
     {
@@ -2998,12 +3043,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "110",
-        "currentPrice": "176.50",
+        "currentPrice": "181.50",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 176.5,
+      "currentPrice": 181.5,
       "percentChange": 0
     },
     {
@@ -3034,12 +3079,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "103",
-        "currentPrice": "60.00",
+        "currentPrice": "62.55",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 60.0,
+      "currentPrice": 62.55,
       "percentChange": 0
     },
     {
@@ -3106,12 +3151,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "139",
-        "currentPrice": "107.87",
+        "currentPrice": "108.62",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 107.87,
+      "currentPrice": 108.62,
       "percentChange": 0
     },
     {
@@ -3128,8 +3173,8 @@
       "listingDate": "2026-10-05",
       "description": "Runwal Enterpri. - Listed on 2026-10-05",
       "about": "",
-      "priceBandHigh": 308.0,
-      "priceBandLow": 308.0,
+      "priceBandHigh": 306.0,
+      "priceBandLow": 306.0,
       "lotSize": 0,
       "issueSize": "",
       "marketCap": 4508.0,
@@ -3141,13 +3186,13 @@
       "source_url": "https://www.screener.in/company/RUNWALENTR/consolidated/",
       "source_category": "recent",
       "fiscalMetrics": {
-        "ipoPrice": "308",
-        "currentPrice": "252.93",
+        "ipoPrice": "306",
+        "currentPrice": "264.29",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 252.93,
+      "currentPrice": 264.29,
       "percentChange": 0
     },
     {
@@ -3178,12 +3223,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "32",
-        "currentPrice": "18.35",
+        "currentPrice": "18.33",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 18.35,
+      "currentPrice": 18.33,
       "percentChange": 0
     },
     {
@@ -3214,12 +3259,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "272",
-        "currentPrice": "354.85",
+        "currentPrice": "352.60",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 354.85,
+      "currentPrice": 352.6,
       "percentChange": 0
     },
     {
@@ -3236,8 +3281,8 @@
       "listingDate": "2026-10-01",
       "description": "A-One Steels - Listed on 2026-10-01",
       "about": "",
-      "priceBandHigh": 405.0,
-      "priceBandLow": 405.0,
+      "priceBandHigh": 406.0,
+      "priceBandLow": 406.0,
       "lotSize": 0,
       "issueSize": "",
       "marketCap": 3128.0,
@@ -3249,13 +3294,13 @@
       "source_url": "https://www.screener.in/company/AONESTEELS/consolidated/",
       "source_category": "recent",
       "fiscalMetrics": {
-        "ipoPrice": "405",
-        "currentPrice": "565.45",
+        "ipoPrice": "406",
+        "currentPrice": "557.25",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 565.45,
+      "currentPrice": 557.25,
       "percentChange": 0
     },
     {
@@ -3286,12 +3331,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "34",
-        "currentPrice": "52.59",
+        "currentPrice": "51.81",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 52.59,
+      "currentPrice": 51.81,
       "percentChange": 0
     },
     {
@@ -3322,12 +3367,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "101",
-        "currentPrice": "30.80",
+        "currentPrice": "30.30",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 30.8,
+      "currentPrice": 30.3,
       "percentChange": 0
     },
     {
@@ -3358,12 +3403,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "64",
-        "currentPrice": "112.70",
+        "currentPrice": "111.20",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 112.7,
+      "currentPrice": 111.2,
       "percentChange": 0
     },
     {
@@ -3416,8 +3461,8 @@
       "listingDate": "2026-09-30",
       "description": "Armee Infotech - Listed on 2026-09-30",
       "about": "",
-      "priceBandHigh": 375.0,
-      "priceBandLow": 375.0,
+      "priceBandHigh": 373.0,
+      "priceBandLow": 373.0,
       "lotSize": 0,
       "issueSize": "",
       "marketCap": 1190.0,
@@ -3429,13 +3474,13 @@
       "source_url": "https://www.screener.in/company/ARMEE/consolidated/",
       "source_category": "recent",
       "fiscalMetrics": {
-        "ipoPrice": "375",
-        "currentPrice": "311.20",
+        "ipoPrice": "373",
+        "currentPrice": "303.10",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 311.2,
+      "currentPrice": 303.1,
       "percentChange": 0
     },
     {
@@ -3466,12 +3511,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "54",
-        "currentPrice": "26.00",
+        "currentPrice": "27.00",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 26.0,
+      "currentPrice": 27.0,
       "percentChange": 0
     },
     {
@@ -3502,12 +3547,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "134",
-        "currentPrice": "168.78",
+        "currentPrice": "162.37",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 168.78,
+      "currentPrice": 162.37,
       "percentChange": 0
     },
     {
@@ -3538,12 +3583,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "185",
-        "currentPrice": "190.08",
+        "currentPrice": "187.08",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 190.08,
+      "currentPrice": 187.08,
       "percentChange": 0
     },
     {
@@ -3574,12 +3619,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "115",
-        "currentPrice": "117.00",
+        "currentPrice": "114.00",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 117.0,
+      "currentPrice": 114.0,
       "percentChange": 0
     },
     {
@@ -3610,12 +3655,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "362",
-        "currentPrice": "305.90",
+        "currentPrice": "303.30",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 305.9,
+      "currentPrice": 303.3,
       "percentChange": 0
     },
     {
@@ -3646,12 +3691,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "88",
-        "currentPrice": "94.00",
+        "currentPrice": "94.10",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 94.0,
+      "currentPrice": 94.1,
       "percentChange": 0
     },
     {
@@ -3682,12 +3727,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "78",
-        "currentPrice": "148.50",
+        "currentPrice": "151.40",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 148.5,
+      "currentPrice": 151.4,
       "percentChange": 0
     },
     {
@@ -3718,12 +3763,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "106",
-        "currentPrice": "145.95",
+        "currentPrice": "135.75",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 145.95,
+      "currentPrice": 135.75,
       "percentChange": 0
     },
     {
@@ -3754,12 +3799,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "72",
-        "currentPrice": "70.00",
+        "currentPrice": "69.50",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 70.0,
+      "currentPrice": 69.5,
       "percentChange": 0
     },
     {
@@ -3790,12 +3835,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "148",
-        "currentPrice": "131.84",
+        "currentPrice": "130.29",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 131.84,
+      "currentPrice": 130.29,
       "percentChange": 0
     },
     {
@@ -3826,12 +3871,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "116",
-        "currentPrice": "120.00",
+        "currentPrice": "120.50",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 120.0,
+      "currentPrice": 120.5,
       "percentChange": 0
     },
     {
@@ -3862,12 +3907,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "106",
-        "currentPrice": "168.20",
+        "currentPrice": "164.00",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 168.2,
+      "currentPrice": 164.0,
       "percentChange": 0
     },
     {
@@ -3898,12 +3943,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "37",
-        "currentPrice": "50.79",
+        "currentPrice": "53.06",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 50.79,
+      "currentPrice": 53.06,
       "percentChange": 0
     },
     {
@@ -3934,12 +3979,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "54",
-        "currentPrice": "41.70",
+        "currentPrice": "41.90",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 41.7,
+      "currentPrice": 41.9,
       "percentChange": 0
     },
     {
@@ -3970,12 +4015,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "99",
-        "currentPrice": "140.11",
+        "currentPrice": "142.31",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 140.11,
+      "currentPrice": 142.31,
       "percentChange": 0
     },
     {
@@ -4006,12 +4051,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "101",
-        "currentPrice": "94.05",
+        "currentPrice": "93.05",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 94.05,
+      "currentPrice": 93.05,
       "percentChange": 0
     },
     {
@@ -4042,12 +4087,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "118",
-        "currentPrice": "234.00",
+        "currentPrice": "277.75",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 234.0,
+      "currentPrice": 277.75,
       "percentChange": 0
     },
     {
@@ -4078,12 +4123,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "1785",
-        "currentPrice": "2355.30",
+        "currentPrice": "2394.80",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 2355.3,
+      "currentPrice": 2394.8,
       "percentChange": 0
     },
     {
@@ -4100,8 +4145,8 @@
       "listingDate": "2026-09-23",
       "description": "Jindal Supreme - Listed on 2026-09-23",
       "about": "",
-      "priceBandHigh": 92.0,
-      "priceBandLow": 92.0,
+      "priceBandHigh": 93.0,
+      "priceBandLow": 93.0,
       "lotSize": 0,
       "issueSize": "",
       "marketCap": 475.0,
@@ -4113,13 +4158,13 @@
       "source_url": "https://www.screener.in/company/JSIPL/",
       "source_category": "recent",
       "fiscalMetrics": {
-        "ipoPrice": "92",
-        "currentPrice": "161.20",
+        "ipoPrice": "93",
+        "currentPrice": "162.75",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 161.2,
+      "currentPrice": 162.75,
       "percentChange": 0
     },
     {
@@ -4150,12 +4195,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "83",
-        "currentPrice": "109.92",
+        "currentPrice": "109.09",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 109.92,
+      "currentPrice": 109.09,
       "percentChange": 0
     },
     {
@@ -4186,12 +4231,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "424",
-        "currentPrice": "650.35",
+        "currentPrice": "646.20",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 650.35,
+      "currentPrice": 646.2,
       "percentChange": 0
     },
     {
@@ -4222,12 +4267,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "67",
-        "currentPrice": "56.00",
+        "currentPrice": "53.49",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 56.0,
+      "currentPrice": 53.49,
       "percentChange": 0
     },
     {
@@ -4258,12 +4303,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "341",
-        "currentPrice": "76.21",
+        "currentPrice": "79.90",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 76.21,
+      "currentPrice": 79.9,
       "percentChange": 0
     },
     {
@@ -4294,12 +4339,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "59",
-        "currentPrice": "43.10",
+        "currentPrice": "42.85",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 43.1,
+      "currentPrice": 42.85,
       "percentChange": 0
     },
     {
@@ -4402,12 +4447,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "100",
-        "currentPrice": "99.18",
+        "currentPrice": "100.48",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 99.18,
+      "currentPrice": 100.48,
       "percentChange": 0
     },
     {
@@ -4424,8 +4469,8 @@
       "listingDate": "2026-09-18",
       "description": "Veegaland Developers - Listed on 2026-09-18",
       "about": "",
-      "priceBandHigh": 141.0,
-      "priceBandLow": 141.0,
+      "priceBandHigh": 140.0,
+      "priceBandLow": 140.0,
       "lotSize": 0,
       "issueSize": "",
       "marketCap": 682.0,
@@ -4437,13 +4482,13 @@
       "source_url": "https://www.screener.in/company/VEEGALAND/",
       "source_category": "recent",
       "fiscalMetrics": {
-        "ipoPrice": "141",
-        "currentPrice": "164.54",
+        "ipoPrice": "140",
+        "currentPrice": "161.04",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 164.54,
+      "currentPrice": 161.04,
       "percentChange": 0
     },
     {
@@ -4474,12 +4519,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "140",
-        "currentPrice": "50.50",
+        "currentPrice": "53.02",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 50.5,
+      "currentPrice": 53.02,
       "percentChange": 0
     },
     {
@@ -4510,12 +4555,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "186",
-        "currentPrice": "253.60",
+        "currentPrice": "254.00",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 253.6,
+      "currentPrice": 254.0,
       "percentChange": 0
     },
     {
@@ -4546,12 +4591,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "273",
-        "currentPrice": "167.45",
+        "currentPrice": "165.45",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 167.45,
+      "currentPrice": 165.45,
       "percentChange": 0
     },
     {
@@ -4582,12 +4627,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "90",
-        "currentPrice": "88.00",
+        "currentPrice": "88.20",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 88.0,
+      "currentPrice": 88.2,
       "percentChange": 0
     },
     {
@@ -4618,12 +4663,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "75",
-        "currentPrice": "64.09",
+        "currentPrice": "64.00",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 64.09,
+      "currentPrice": 64.0,
       "percentChange": 0
     },
     {
@@ -4654,12 +4699,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "139",
-        "currentPrice": "130.38",
+        "currentPrice": "133.03",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 130.38,
+      "currentPrice": 133.03,
       "percentChange": 0
     },
     {
@@ -4676,8 +4721,8 @@
       "listingDate": "2026-09-17",
       "description": "Manipal Payment - Listed on 2026-09-17",
       "about": "",
-      "priceBandHigh": 339.0,
-      "priceBandLow": 339.0,
+      "priceBandHigh": 338.0,
+      "priceBandLow": 338.0,
       "lotSize": 0,
       "issueSize": "",
       "marketCap": 7858.0,
@@ -4689,13 +4734,13 @@
       "source_url": "https://www.screener.in/company/MPIMANIPAL/consolidated/",
       "source_category": "recent",
       "fiscalMetrics": {
-        "ipoPrice": "339",
-        "currentPrice": "315.05",
+        "ipoPrice": "338",
+        "currentPrice": "305.05",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 315.05,
+      "currentPrice": 305.05,
       "percentChange": 0
     },
     {
@@ -4726,12 +4771,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "146",
-        "currentPrice": "120.33",
+        "currentPrice": "120.23",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 120.33,
+      "currentPrice": 120.23,
       "percentChange": 0
     },
     {
@@ -4748,8 +4793,8 @@
       "listingDate": "2026-09-17",
       "description": "Rentomojo - Listed on 2026-09-17",
       "about": "",
-      "priceBandHigh": 403.0,
-      "priceBandLow": 403.0,
+      "priceBandHigh": 404.0,
+      "priceBandLow": 404.0,
       "lotSize": 0,
       "issueSize": "",
       "marketCap": 4206.0,
@@ -4761,13 +4806,13 @@
       "source_url": "https://www.screener.in/company/RENTOMOJO/",
       "source_category": "recent",
       "fiscalMetrics": {
-        "ipoPrice": "403",
-        "currentPrice": "602.00",
+        "ipoPrice": "404",
+        "currentPrice": "593.45",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 602.0,
+      "currentPrice": 593.45,
       "percentChange": 0
     },
     {
@@ -4784,8 +4829,8 @@
       "listingDate": "2026-09-17",
       "description": "Karamtara Engg. - Listed on 2026-09-17",
       "about": "",
-      "priceBandHigh": 254.0,
-      "priceBandLow": 254.0,
+      "priceBandHigh": 255.0,
+      "priceBandLow": 255.0,
       "lotSize": 0,
       "issueSize": "",
       "marketCap": 8174.0,
@@ -4797,13 +4842,13 @@
       "source_url": "https://www.screener.in/company/KARAMTARA/consolidated/",
       "source_category": "recent",
       "fiscalMetrics": {
-        "ipoPrice": "254",
-        "currentPrice": "387.45",
+        "ipoPrice": "255",
+        "currentPrice": "378.55",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 387.45,
+      "currentPrice": 378.55,
       "percentChange": 0
     },
     {
@@ -4834,12 +4879,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "104",
-        "currentPrice": "153.50",
+        "currentPrice": "145.85",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 153.5,
+      "currentPrice": 145.85,
       "percentChange": 0
     },
     {
@@ -4870,12 +4915,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "81",
-        "currentPrice": "161.93",
+        "currentPrice": "161.91",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 161.93,
+      "currentPrice": 161.91,
       "percentChange": 0
     },
     {
@@ -4906,12 +4951,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "94",
-        "currentPrice": "23.15",
+        "currentPrice": "20.90",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 23.15,
+      "currentPrice": 20.9,
       "percentChange": 0
     },
     {
@@ -4928,8 +4973,8 @@
       "listingDate": "2026-09-16",
       "description": "Prasol Chemicals - Listed on 2026-09-16",
       "about": "",
-      "priceBandHigh": 676.0,
-      "priceBandLow": 676.0,
+      "priceBandHigh": 675.0,
+      "priceBandLow": 675.0,
       "lotSize": 0,
       "issueSize": "",
       "marketCap": 4001.0,
@@ -4941,13 +4986,13 @@
       "source_url": "https://www.screener.in/company/PRASOLCHEM/",
       "source_category": "recent",
       "fiscalMetrics": {
-        "ipoPrice": "676",
-        "currentPrice": "785.15",
+        "ipoPrice": "675",
+        "currentPrice": "785.20",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 785.15,
+      "currentPrice": 785.2,
       "percentChange": 0
     },
     {
@@ -4978,12 +5023,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "632",
-        "currentPrice": "1019.30",
+        "currentPrice": "1011.80",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 1019.3,
+      "currentPrice": 1011.8,
       "percentChange": 0
     },
     {
@@ -5014,12 +5059,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "182",
-        "currentPrice": "254.00",
+        "currentPrice": "256.45",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 254.0,
+      "currentPrice": 256.45,
       "percentChange": 0
     },
     {
@@ -5050,12 +5095,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "124",
-        "currentPrice": "83.83",
+        "currentPrice": "82.20",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 83.83,
+      "currentPrice": 82.2,
       "percentChange": 0
     },
     {
@@ -5086,12 +5131,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "60",
-        "currentPrice": "24.69",
+        "currentPrice": "24.37",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 24.69,
+      "currentPrice": 24.37,
       "percentChange": 0
     },
     {
@@ -5122,12 +5167,12 @@
       "source_category": "recent",
       "fiscalMetrics": {
         "ipoPrice": "127",
-        "currentPrice": "125.40",
+        "currentPrice": "119.65",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 125.4,
+      "currentPrice": 119.65,
       "percentChange": 0
     },
     {
@@ -36487,8 +36532,8 @@
       "percentChange": 0
     },
     {
-      "id": "screener-recent-owais-metal",
-      "name": "Owais Metal",
+      "id": "screener-below_price-swara-baby-produts",
+      "name": "Swara Baby Produts",
       "ticker": "",
       "exchange": "NSE/BSE",
       "sector": "mainboard",
@@ -36497,137 +36542,29 @@
       "status": "listed",
       "openDate": "",
       "closeDate": "",
-      "listingDate": "2024-03-04",
-      "description": "Owais Metal - Listed on 2024-03-04",
+      "listingDate": "2026-12-09",
+      "description": "Swara Baby Produts - Listed on 2026-12-09",
       "about": "",
-      "priceBandHigh": 0,
-      "priceBandLow": 0,
+      "priceBandHigh": 113.0,
+      "priceBandLow": 113.0,
       "lotSize": 0,
       "issueSize": "",
-      "marketCap": 0,
+      "marketCap": 3212.0,
       "gmp": 0,
       "gmpPercent": 0,
       "subscriptionStatus": "",
       "currency": "INR",
       "source": "screener.in",
-      "source_url": "https://www.screener.in/company/OWAIS/",
-      "source_category": "recent",
+      "source_url": "https://www.screener.in/company/SWARA/consolidated/",
+      "source_category": "below_price",
       "fiscalMetrics": {
-        "ipoPrice": "",
-        "currentPrice": null,
+        "ipoPrice": "113",
+        "currentPrice": "107.27",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 0,
-      "percentChange": 0
-    },
-    {
-      "id": "screener-recent-sadhav-shipping",
-      "name": "Sadhav Shipping",
-      "ticker": "",
-      "exchange": "NSE/BSE",
-      "sector": "mainboard",
-      "industry": "",
-      "country": "IN",
-      "status": "listed",
-      "openDate": "",
-      "closeDate": "",
-      "listingDate": "2024-03-01",
-      "description": "Sadhav Shipping - Listed on 2024-03-01",
-      "about": "",
-      "priceBandHigh": 0,
-      "priceBandLow": 0,
-      "lotSize": 0,
-      "issueSize": "",
-      "marketCap": 0,
-      "gmp": 0,
-      "gmpPercent": 0,
-      "subscriptionStatus": "",
-      "currency": "INR",
-      "source": "screener.in",
-      "source_url": "https://www.screener.in/company/SADHAV/",
-      "source_category": "recent",
-      "fiscalMetrics": {
-        "ipoPrice": "",
-        "currentPrice": null,
-        "exDate": "",
-        "rightsRatio": "",
-        "rightsPrice": ""
-      },
-      "currentPrice": 0,
-      "percentChange": 0
-    },
-    {
-      "id": "screener-recent-gpt-healthcare",
-      "name": "GPT Healthcare",
-      "ticker": "",
-      "exchange": "NSE/BSE",
-      "sector": "mainboard",
-      "industry": "",
-      "country": "IN",
-      "status": "listed",
-      "openDate": "",
-      "closeDate": "",
-      "listingDate": "2024-02-29",
-      "description": "GPT Healthcare - Listed on 2024-02-29",
-      "about": "",
-      "priceBandHigh": 0,
-      "priceBandLow": 0,
-      "lotSize": 0,
-      "issueSize": "",
-      "marketCap": 0,
-      "gmp": 0,
-      "gmpPercent": 0,
-      "subscriptionStatus": "",
-      "currency": "INR",
-      "source": "screener.in",
-      "source_url": "https://www.screener.in/company/GPTHEALTH/",
-      "source_category": "recent",
-      "fiscalMetrics": {
-        "ipoPrice": "",
-        "currentPrice": null,
-        "exDate": "",
-        "rightsRatio": "",
-        "rightsPrice": ""
-      },
-      "currentPrice": 0,
-      "percentChange": 0
-    },
-    {
-      "id": "screener-recent-juniper-hotels",
-      "name": "Juniper Hotels",
-      "ticker": "",
-      "exchange": "NSE/BSE",
-      "sector": "mainboard",
-      "industry": "",
-      "country": "IN",
-      "status": "listed",
-      "openDate": "",
-      "closeDate": "",
-      "listingDate": "2024-02-28",
-      "description": "Juniper Hotels - Listed on 2024-02-28",
-      "about": "",
-      "priceBandHigh": 0,
-      "priceBandLow": 0,
-      "lotSize": 0,
-      "issueSize": "",
-      "marketCap": 0,
-      "gmp": 0,
-      "gmpPercent": 0,
-      "subscriptionStatus": "",
-      "currency": "INR",
-      "source": "screener.in",
-      "source_url": "https://www.screener.in/company/JUNIPER/consolidated/",
-      "source_category": "recent",
-      "fiscalMetrics": {
-        "ipoPrice": "",
-        "currentPrice": null,
-        "exDate": "",
-        "rightsRatio": "",
-        "rightsPrice": ""
-      },
-      "currentPrice": 0,
+      "currentPrice": 107.27,
       "percentChange": 0
     },
     {
@@ -36658,48 +36595,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "99",
-        "currentPrice": "93.60",
+        "currentPrice": "95.20",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 93.6,
-      "percentChange": 0
-    },
-    {
-      "id": "screener-below_price-foodlink-f-b",
-      "name": "Foodlink F&B",
-      "ticker": "",
-      "exchange": "NSE/BSE",
-      "sector": "mainboard",
-      "industry": "",
-      "country": "IN",
-      "status": "listed",
-      "openDate": "",
-      "closeDate": "",
-      "listingDate": "2026-12-03",
-      "description": "Foodlink F&B - Listed on 2026-12-03",
-      "about": "",
-      "priceBandHigh": 191.0,
-      "priceBandLow": 191.0,
-      "lotSize": 0,
-      "issueSize": "",
-      "marketCap": 1191.0,
-      "gmp": 0,
-      "gmpPercent": 0,
-      "subscriptionStatus": "",
-      "currency": "INR",
-      "source": "screener.in",
-      "source_url": "https://www.screener.in/company/FOODLINK/consolidated/",
-      "source_category": "below_price",
-      "fiscalMetrics": {
-        "ipoPrice": "191",
-        "currentPrice": "189.27",
-        "exDate": "",
-        "rightsRatio": "",
-        "rightsPrice": ""
-      },
-      "currentPrice": 189.27,
+      "currentPrice": 95.2,
       "percentChange": 0
     },
     {
@@ -36730,48 +36631,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "142",
-        "currentPrice": "109.25",
+        "currentPrice": "103.80",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 109.25,
-      "percentChange": 0
-    },
-    {
-      "id": "screener-below_price-mahanadi-coalfld",
-      "name": "Mahanadi Coalfld",
-      "ticker": "",
-      "exchange": "NSE/BSE",
-      "sector": "mainboard",
-      "industry": "",
-      "country": "IN",
-      "status": "listed",
-      "openDate": "",
-      "closeDate": "",
-      "listingDate": "2026-11-27",
-      "description": "Mahanadi Coalfld - Listed on 2026-11-27",
-      "about": "",
-      "priceBandHigh": 136.0,
-      "priceBandLow": 136.0,
-      "lotSize": 0,
-      "issueSize": "",
-      "marketCap": 90010.0,
-      "gmp": 0,
-      "gmpPercent": 0,
-      "subscriptionStatus": "",
-      "currency": "INR",
-      "source": "screener.in",
-      "source_url": "https://www.screener.in/company/MAHACOAL/",
-      "source_category": "below_price",
-      "fiscalMetrics": {
-        "ipoPrice": "136",
-        "currentPrice": "135.95",
-        "exDate": "",
-        "rightsRatio": "",
-        "rightsPrice": ""
-      },
-      "currentPrice": 135.95,
+      "currentPrice": 103.8,
       "percentChange": 0
     },
     {
@@ -36802,12 +36667,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "272",
-        "currentPrice": "257.03",
+        "currentPrice": "251.94",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 257.03,
+      "currentPrice": 251.94,
       "percentChange": 0
     },
     {
@@ -36838,12 +36703,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "66",
-        "currentPrice": "28.55",
+        "currentPrice": "28.39",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 28.55,
+      "currentPrice": 28.39,
       "percentChange": 0
     },
     {
@@ -36874,12 +36739,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "94",
-        "currentPrice": "38.90",
+        "currentPrice": "40.80",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 38.9,
+      "currentPrice": 40.8,
       "percentChange": 0
     },
     {
@@ -36910,12 +36775,48 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "105",
-        "currentPrice": "104.00",
+        "currentPrice": "103.50",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 104.0,
+      "currentPrice": 103.5,
+      "percentChange": 0
+    },
+    {
+      "id": "screener-below_price-bombay-coated",
+      "name": "Bombay Coated",
+      "ticker": "",
+      "exchange": "NSE/BSE",
+      "sector": "mainboard",
+      "industry": "",
+      "country": "IN",
+      "status": "listed",
+      "openDate": "",
+      "closeDate": "",
+      "listingDate": "2026-11-05",
+      "description": "Bombay Coated - Listed on 2026-11-05",
+      "about": "",
+      "priceBandHigh": 82.0,
+      "priceBandLow": 82.0,
+      "lotSize": 0,
+      "issueSize": "",
+      "marketCap": 515.0,
+      "gmp": 0,
+      "gmpPercent": 0,
+      "subscriptionStatus": "",
+      "currency": "INR",
+      "source": "screener.in",
+      "source_url": "https://www.screener.in/company/BCSSL/",
+      "source_category": "below_price",
+      "fiscalMetrics": {
+        "ipoPrice": "82",
+        "currentPrice": "81.12",
+        "exDate": "",
+        "rightsRatio": "",
+        "rightsPrice": ""
+      },
+      "currentPrice": 81.12,
       "percentChange": 0
     },
     {
@@ -36946,12 +36847,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "162",
-        "currentPrice": "156.33",
+        "currentPrice": "155.46",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 156.33,
+      "currentPrice": 155.46,
       "percentChange": 0
     },
     {
@@ -36982,12 +36883,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "203",
-        "currentPrice": "54.97",
+        "currentPrice": "52.51",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 54.97,
+      "currentPrice": 52.51,
       "percentChange": 0
     },
     {
@@ -37018,12 +36919,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "93",
-        "currentPrice": "71.00",
+        "currentPrice": "72.40",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 71.0,
+      "currentPrice": 72.4,
       "percentChange": 0
     },
     {
@@ -37054,12 +36955,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "112",
-        "currentPrice": "105.20",
+        "currentPrice": "101.70",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 105.2,
+      "currentPrice": 101.7,
       "percentChange": 0
     },
     {
@@ -37076,8 +36977,8 @@
       "listingDate": "2026-10-22",
       "description": "Fusion CX Ltd - Listed on 2026-10-22",
       "about": "",
-      "priceBandHigh": 290.0,
-      "priceBandLow": 290.0,
+      "priceBandHigh": 289.0,
+      "priceBandLow": 289.0,
       "lotSize": 0,
       "issueSize": "",
       "marketCap": 4172.0,
@@ -37089,13 +36990,13 @@
       "source_url": "https://www.screener.in/company/FUSIONCX/consolidated/",
       "source_category": "below_price",
       "fiscalMetrics": {
-        "ipoPrice": "290",
-        "currentPrice": "265.00",
+        "ipoPrice": "289",
+        "currentPrice": "256.55",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 265.0,
+      "currentPrice": 256.55,
       "percentChange": 0
     },
     {
@@ -37126,12 +37027,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "54",
-        "currentPrice": "51.00",
+        "currentPrice": "50.00",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 51.0,
+      "currentPrice": 50.0,
       "percentChange": 0
     },
     {
@@ -37162,12 +37063,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "82",
-        "currentPrice": "52.30",
+        "currentPrice": "49.70",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 52.3,
+      "currentPrice": 49.7,
       "percentChange": 0
     },
     {
@@ -37198,12 +37099,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "127",
-        "currentPrice": "55.06",
+        "currentPrice": "55.32",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 55.06,
+      "currentPrice": 55.32,
       "percentChange": 0
     },
     {
@@ -37234,12 +37135,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "70",
-        "currentPrice": "45.26",
+        "currentPrice": "42.75",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 45.26,
+      "currentPrice": 42.75,
       "percentChange": 0
     },
     {
@@ -37270,12 +37171,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "196",
-        "currentPrice": "156.45",
+        "currentPrice": "149.65",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 156.45,
+      "currentPrice": 149.65,
       "percentChange": 0
     },
     {
@@ -37306,12 +37207,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "85",
-        "currentPrice": "69.12",
+        "currentPrice": "67.83",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 69.12,
+      "currentPrice": 67.83,
       "percentChange": 0
     },
     {
@@ -37342,12 +37243,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "53",
-        "currentPrice": "47.20",
+        "currentPrice": "47.37",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 47.2,
+      "currentPrice": 47.37,
       "percentChange": 0
     },
     {
@@ -37378,12 +37279,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "110",
-        "currentPrice": "82.95",
+        "currentPrice": "80.50",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 82.95,
+      "currentPrice": 80.5,
       "percentChange": 0
     },
     {
@@ -37414,12 +37315,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "75",
-        "currentPrice": "63.31",
+        "currentPrice": "62.99",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 63.31,
+      "currentPrice": 62.99,
       "percentChange": 0
     },
     {
@@ -37450,12 +37351,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "118",
-        "currentPrice": "59.20",
+        "currentPrice": "58.95",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 59.2,
+      "currentPrice": 58.95,
       "percentChange": 0
     },
     {
@@ -37472,8 +37373,8 @@
       "listingDate": "2026-10-08",
       "description": "Vishal Nirmiti - Listed on 2026-10-08",
       "about": "",
-      "priceBandHigh": 221.0,
-      "priceBandLow": 221.0,
+      "priceBandHigh": 220.0,
+      "priceBandLow": 220.0,
       "lotSize": 0,
       "issueSize": "",
       "marketCap": 581.0,
@@ -37485,13 +37386,13 @@
       "source_url": "https://www.screener.in/company/VNL/",
       "source_category": "below_price",
       "fiscalMetrics": {
-        "ipoPrice": "221",
-        "currentPrice": "112.43",
+        "ipoPrice": "220",
+        "currentPrice": "112.62",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 112.43,
+      "currentPrice": 112.62,
       "percentChange": 0
     },
     {
@@ -37522,12 +37423,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "89",
-        "currentPrice": "75.00",
+        "currentPrice": "74.00",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 75.0,
+      "currentPrice": 74.0,
       "percentChange": 0
     },
     {
@@ -37558,12 +37459,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "197",
-        "currentPrice": "115.70",
+        "currentPrice": "108.60",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 115.7,
+      "currentPrice": 108.6,
       "percentChange": 0
     },
     {
@@ -37594,12 +37495,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "72",
-        "currentPrice": "43.50",
+        "currentPrice": "41.95",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 43.5,
+      "currentPrice": 41.95,
       "percentChange": 0
     },
     {
@@ -37630,12 +37531,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "99",
-        "currentPrice": "23.64",
+        "currentPrice": "23.55",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 23.64,
+      "currentPrice": 23.55,
       "percentChange": 0
     },
     {
@@ -37666,12 +37567,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "168",
-        "currentPrice": "132.91",
+        "currentPrice": "132.26",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 132.91,
+      "currentPrice": 132.26,
       "percentChange": 0
     },
     {
@@ -37702,12 +37603,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "130",
-        "currentPrice": "108.76",
+        "currentPrice": "105.95",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 108.76,
+      "currentPrice": 105.95,
       "percentChange": 0
     },
     {
@@ -37774,12 +37675,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "103",
-        "currentPrice": "60.00",
+        "currentPrice": "62.55",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 60.0,
+      "currentPrice": 62.55,
       "percentChange": 0
     },
     {
@@ -37846,12 +37747,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "139",
-        "currentPrice": "107.87",
+        "currentPrice": "108.62",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 107.87,
+      "currentPrice": 108.62,
       "percentChange": 0
     },
     {
@@ -37868,8 +37769,8 @@
       "listingDate": "2026-10-05",
       "description": "Runwal Enterpri. - Listed on 2026-10-05",
       "about": "",
-      "priceBandHigh": 308.0,
-      "priceBandLow": 308.0,
+      "priceBandHigh": 306.0,
+      "priceBandLow": 306.0,
       "lotSize": 0,
       "issueSize": "",
       "marketCap": 4508.0,
@@ -37881,13 +37782,13 @@
       "source_url": "https://www.screener.in/company/RUNWALENTR/consolidated/",
       "source_category": "below_price",
       "fiscalMetrics": {
-        "ipoPrice": "308",
-        "currentPrice": "252.93",
+        "ipoPrice": "306",
+        "currentPrice": "264.29",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 252.93,
+      "currentPrice": 264.29,
       "percentChange": 0
     },
     {
@@ -37918,12 +37819,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "32",
-        "currentPrice": "18.35",
+        "currentPrice": "18.33",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 18.35,
+      "currentPrice": 18.33,
       "percentChange": 0
     },
     {
@@ -37954,12 +37855,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "101",
-        "currentPrice": "30.80",
+        "currentPrice": "30.30",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 30.8,
+      "currentPrice": 30.3,
       "percentChange": 0
     },
     {
@@ -38012,8 +37913,8 @@
       "listingDate": "2026-09-30",
       "description": "Armee Infotech - Listed on 2026-09-30",
       "about": "",
-      "priceBandHigh": 375.0,
-      "priceBandLow": 375.0,
+      "priceBandHigh": 373.0,
+      "priceBandLow": 373.0,
       "lotSize": 0,
       "issueSize": "",
       "marketCap": 1190.0,
@@ -38025,13 +37926,13 @@
       "source_url": "https://www.screener.in/company/ARMEE/consolidated/",
       "source_category": "below_price",
       "fiscalMetrics": {
-        "ipoPrice": "375",
-        "currentPrice": "311.20",
+        "ipoPrice": "373",
+        "currentPrice": "303.10",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 311.2,
+      "currentPrice": 303.1,
       "percentChange": 0
     },
     {
@@ -38062,12 +37963,48 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "54",
-        "currentPrice": "26.00",
+        "currentPrice": "27.00",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 26.0,
+      "currentPrice": 27.0,
+      "percentChange": 0
+    },
+    {
+      "id": "screener-below_price-pooja-logistics",
+      "name": "Pooja Logistics",
+      "ticker": "",
+      "exchange": "NSE/BSE",
+      "sector": "mainboard",
+      "industry": "",
+      "country": "IN",
+      "status": "listed",
+      "openDate": "",
+      "closeDate": "",
+      "listingDate": "2026-09-30",
+      "description": "Pooja Logistics - Listed on 2026-09-30",
+      "about": "",
+      "priceBandHigh": 115.0,
+      "priceBandLow": 115.0,
+      "lotSize": 0,
+      "issueSize": "",
+      "marketCap": 164.0,
+      "gmp": 0,
+      "gmpPercent": 0,
+      "subscriptionStatus": "",
+      "currency": "INR",
+      "source": "screener.in",
+      "source_url": "https://www.screener.in/company/POOJALOGIS/",
+      "source_category": "below_price",
+      "fiscalMetrics": {
+        "ipoPrice": "115",
+        "currentPrice": "114.00",
+        "exDate": "",
+        "rightsRatio": "",
+        "rightsPrice": ""
+      },
+      "currentPrice": 114.0,
       "percentChange": 0
     },
     {
@@ -38098,12 +38035,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "362",
-        "currentPrice": "305.90",
+        "currentPrice": "303.30",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 305.9,
+      "currentPrice": 303.3,
       "percentChange": 0
     },
     {
@@ -38134,12 +38071,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "72",
-        "currentPrice": "70.00",
+        "currentPrice": "69.50",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 70.0,
+      "currentPrice": 69.5,
       "percentChange": 0
     },
     {
@@ -38170,12 +38107,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "148",
-        "currentPrice": "131.84",
+        "currentPrice": "130.29",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 131.84,
+      "currentPrice": 130.29,
       "percentChange": 0
     },
     {
@@ -38206,12 +38143,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "54",
-        "currentPrice": "41.70",
+        "currentPrice": "41.90",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 41.7,
+      "currentPrice": 41.9,
       "percentChange": 0
     },
     {
@@ -38242,12 +38179,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "101",
-        "currentPrice": "94.05",
+        "currentPrice": "93.05",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 94.05,
+      "currentPrice": 93.05,
       "percentChange": 0
     },
     {
@@ -38278,12 +38215,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "67",
-        "currentPrice": "56.00",
+        "currentPrice": "53.49",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 56.0,
+      "currentPrice": 53.49,
       "percentChange": 0
     },
     {
@@ -38314,12 +38251,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "341",
-        "currentPrice": "76.21",
+        "currentPrice": "79.90",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 76.21,
+      "currentPrice": 79.9,
       "percentChange": 0
     },
     {
@@ -38350,12 +38287,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "59",
-        "currentPrice": "43.10",
+        "currentPrice": "42.85",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 43.1,
+      "currentPrice": 42.85,
       "percentChange": 0
     },
     {
@@ -38395,42 +38332,6 @@
       "percentChange": 0
     },
     {
-      "id": "screener-below_price-injecto-polymers",
-      "name": "Injecto Polymers",
-      "ticker": "",
-      "exchange": "NSE/BSE",
-      "sector": "mainboard",
-      "industry": "",
-      "country": "IN",
-      "status": "listed",
-      "openDate": "",
-      "closeDate": "",
-      "listingDate": "2026-09-21",
-      "description": "Injecto Polymers - Listed on 2026-09-21",
-      "about": "",
-      "priceBandHigh": 100.0,
-      "priceBandLow": 100.0,
-      "lotSize": 0,
-      "issueSize": "",
-      "marketCap": 208.0,
-      "gmp": 0,
-      "gmpPercent": 0,
-      "subscriptionStatus": "",
-      "currency": "INR",
-      "source": "screener.in",
-      "source_url": "https://www.screener.in/company/544930/",
-      "source_category": "below_price",
-      "fiscalMetrics": {
-        "ipoPrice": "100",
-        "currentPrice": "99.18",
-        "exDate": "",
-        "rightsRatio": "",
-        "rightsPrice": ""
-      },
-      "currentPrice": 99.18,
-      "percentChange": 0
-    },
-    {
       "id": "screener-below_price-panchatv-bharat",
       "name": "Panchatv Bharat",
       "ticker": "",
@@ -38458,12 +38359,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "140",
-        "currentPrice": "50.50",
+        "currentPrice": "53.02",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 50.5,
+      "currentPrice": 53.02,
       "percentChange": 0
     },
     {
@@ -38494,12 +38395,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "273",
-        "currentPrice": "167.45",
+        "currentPrice": "165.45",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 167.45,
+      "currentPrice": 165.45,
       "percentChange": 0
     },
     {
@@ -38530,12 +38431,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "90",
-        "currentPrice": "88.00",
+        "currentPrice": "88.20",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 88.0,
+      "currentPrice": 88.2,
       "percentChange": 0
     },
     {
@@ -38566,12 +38467,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "75",
-        "currentPrice": "64.09",
+        "currentPrice": "64.00",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 64.09,
+      "currentPrice": 64.0,
       "percentChange": 0
     },
     {
@@ -38602,12 +38503,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "139",
-        "currentPrice": "130.38",
+        "currentPrice": "133.03",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 130.38,
+      "currentPrice": 133.03,
       "percentChange": 0
     },
     {
@@ -38624,8 +38525,8 @@
       "listingDate": "2026-09-17",
       "description": "Manipal Payment - Listed on 2026-09-17",
       "about": "",
-      "priceBandHigh": 339.0,
-      "priceBandLow": 339.0,
+      "priceBandHigh": 338.0,
+      "priceBandLow": 338.0,
       "lotSize": 0,
       "issueSize": "",
       "marketCap": 7858.0,
@@ -38637,13 +38538,13 @@
       "source_url": "https://www.screener.in/company/MPIMANIPAL/consolidated/",
       "source_category": "below_price",
       "fiscalMetrics": {
-        "ipoPrice": "339",
-        "currentPrice": "315.05",
+        "ipoPrice": "338",
+        "currentPrice": "305.05",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 315.05,
+      "currentPrice": 305.05,
       "percentChange": 0
     },
     {
@@ -38674,12 +38575,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "146",
-        "currentPrice": "120.33",
+        "currentPrice": "120.23",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 120.33,
+      "currentPrice": 120.23,
       "percentChange": 0
     },
     {
@@ -38710,12 +38611,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "94",
-        "currentPrice": "23.15",
+        "currentPrice": "20.90",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 23.15,
+      "currentPrice": 20.9,
       "percentChange": 0
     },
     {
@@ -38746,12 +38647,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "124",
-        "currentPrice": "83.83",
+        "currentPrice": "82.20",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 83.83,
+      "currentPrice": 82.2,
       "percentChange": 0
     },
     {
@@ -38782,12 +38683,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "60",
-        "currentPrice": "24.69",
+        "currentPrice": "24.37",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 24.69,
+      "currentPrice": 24.37,
       "percentChange": 0
     },
     {
@@ -38818,12 +38719,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "127",
-        "currentPrice": "125.40",
+        "currentPrice": "119.65",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 125.4,
+      "currentPrice": 119.65,
       "percentChange": 0
     },
     {
@@ -38854,12 +38755,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "59",
-        "currentPrice": "39.00",
+        "currentPrice": "39.01",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 39.0,
+      "currentPrice": 39.01,
       "percentChange": 0
     },
     {
@@ -38926,12 +38827,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "54",
-        "currentPrice": "35.00",
+        "currentPrice": "34.00",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 35.0,
+      "currentPrice": 34.0,
       "percentChange": 0
     },
     {
@@ -38948,8 +38849,8 @@
       "listingDate": "2026-09-07",
       "description": "Purple Style - Listed on 2026-09-07",
       "about": "",
-      "priceBandHigh": 572.0,
-      "priceBandLow": 572.0,
+      "priceBandHigh": 576.0,
+      "priceBandLow": 576.0,
       "lotSize": 0,
       "issueSize": "",
       "marketCap": 4604.0,
@@ -38961,13 +38862,13 @@
       "source_url": "https://www.screener.in/company/PERNIASPOP/consolidated/",
       "source_category": "below_price",
       "fiscalMetrics": {
-        "ipoPrice": "572",
-        "currentPrice": "537.10",
+        "ipoPrice": "576",
+        "currentPrice": "558.90",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 537.1,
+      "currentPrice": 558.9,
       "percentChange": 0
     },
     {
@@ -38998,12 +38899,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "48",
-        "currentPrice": "34.11",
+        "currentPrice": "34.45",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 34.11,
+      "currentPrice": 34.45,
       "percentChange": 0
     },
     {
@@ -39034,12 +38935,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "99",
-        "currentPrice": "39.80",
+        "currentPrice": "39.41",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 39.8,
+      "currentPrice": 39.41,
       "percentChange": 0
     },
     {
@@ -39070,12 +38971,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "138",
-        "currentPrice": "119.70",
+        "currentPrice": "118.01",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 119.7,
+      "currentPrice": 118.01,
       "percentChange": 0
     },
     {
@@ -39106,12 +39007,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "102",
-        "currentPrice": "31.05",
+        "currentPrice": "31.30",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 31.05,
+      "currentPrice": 31.3,
       "percentChange": 0
     },
     {
@@ -39142,12 +39043,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "100",
-        "currentPrice": "83.40",
+        "currentPrice": "84.55",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 83.4,
+      "currentPrice": 84.55,
       "percentChange": 0
     },
     {
@@ -39178,12 +39079,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "99",
-        "currentPrice": "31.55",
+        "currentPrice": "33.16",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 31.55,
+      "currentPrice": 33.16,
       "percentChange": 0
     },
     {
@@ -39214,12 +39115,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "138",
-        "currentPrice": "26.60",
+        "currentPrice": "26.46",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 26.6,
+      "currentPrice": 26.46,
       "percentChange": 0
     },
     {
@@ -39250,12 +39151,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "160",
-        "currentPrice": "125.47",
+        "currentPrice": "129.03",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 125.47,
+      "currentPrice": 129.03,
       "percentChange": 0
     },
     {
@@ -39286,12 +39187,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "93",
-        "currentPrice": "75.09",
+        "currentPrice": "76.11",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 75.09,
+      "currentPrice": 76.11,
       "percentChange": 0
     },
     {
@@ -39322,12 +39223,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "151",
-        "currentPrice": "146.20",
+        "currentPrice": "143.00",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 146.2,
+      "currentPrice": 143.0,
       "percentChange": 0
     },
     {
@@ -39358,12 +39259,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "60",
-        "currentPrice": "47.97",
+        "currentPrice": "46.85",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 47.97,
+      "currentPrice": 46.85,
       "percentChange": 0
     },
     {
@@ -39394,12 +39295,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "77",
-        "currentPrice": "23.60",
+        "currentPrice": "22.85",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 23.6,
+      "currentPrice": 22.85,
       "percentChange": 0
     },
     {
@@ -39430,12 +39331,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "118",
-        "currentPrice": "105.00",
+        "currentPrice": "101.70",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 105.0,
+      "currentPrice": 101.7,
       "percentChange": 0
     },
     {
@@ -39466,12 +39367,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "115",
-        "currentPrice": "39.05",
+        "currentPrice": "37.95",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 39.05,
+      "currentPrice": 37.95,
       "percentChange": 0
     },
     {
@@ -39502,12 +39403,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "130",
-        "currentPrice": "78.50",
+        "currentPrice": "78.00",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 78.5,
+      "currentPrice": 78.0,
       "percentChange": 0
     },
     {
@@ -39538,12 +39439,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "175",
-        "currentPrice": "152.25",
+        "currentPrice": "155.60",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 152.25,
+      "currentPrice": 155.6,
       "percentChange": 0
     },
     {
@@ -39574,12 +39475,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "159",
-        "currentPrice": "149.78",
+        "currentPrice": "147.93",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 149.78,
+      "currentPrice": 147.93,
       "percentChange": 0
     },
     {
@@ -39610,12 +39511,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "130",
-        "currentPrice": "88.00",
+        "currentPrice": "88.80",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 88.0,
+      "currentPrice": 88.8,
       "percentChange": 0
     },
     {
@@ -39646,12 +39547,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "53",
-        "currentPrice": "39.18",
+        "currentPrice": "39.28",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 39.18,
+      "currentPrice": 39.28,
       "percentChange": 0
     },
     {
@@ -39754,12 +39655,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "95",
-        "currentPrice": "72.54",
+        "currentPrice": "72.25",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 72.54,
+      "currentPrice": 72.25,
       "percentChange": 0
     },
     {
@@ -39790,12 +39691,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "69",
-        "currentPrice": "66.50",
+        "currentPrice": "65.50",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 66.5,
+      "currentPrice": 65.5,
       "percentChange": 0
     },
     {
@@ -39826,12 +39727,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "133",
-        "currentPrice": "117.10",
+        "currentPrice": "113.90",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 117.1,
+      "currentPrice": 113.9,
       "percentChange": 0
     },
     {
@@ -39862,12 +39763,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "70",
-        "currentPrice": "44.43",
+        "currentPrice": "43.00",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 44.43,
+      "currentPrice": 43.0,
       "percentChange": 0
     },
     {
@@ -39898,12 +39799,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "100",
-        "currentPrice": "32.97",
+        "currentPrice": "31.35",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 32.97,
+      "currentPrice": 31.35,
       "percentChange": 0
     },
     {
@@ -39934,12 +39835,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "105",
-        "currentPrice": "39.07",
+        "currentPrice": "39.04",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 39.07,
+      "currentPrice": 39.04,
       "percentChange": 0
     },
     {
@@ -39956,8 +39857,8 @@
       "listingDate": "2026-07-21",
       "description": "SBI Funds Mgt. - Listed on 2026-07-21",
       "about": "",
-      "priceBandHigh": 574.0,
-      "priceBandLow": 574.0,
+      "priceBandHigh": 572.0,
+      "priceBandLow": 572.0,
       "lotSize": 0,
       "issueSize": "",
       "marketCap": 116914.0,
@@ -39969,13 +39870,13 @@
       "source_url": "https://www.screener.in/company/SBIFUNDS/consolidated/",
       "source_category": "below_price",
       "fiscalMetrics": {
-        "ipoPrice": "574",
-        "currentPrice": "513.00",
+        "ipoPrice": "572",
+        "currentPrice": "515.40",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 513.0,
+      "currentPrice": 515.4,
       "percentChange": 0
     },
     {
@@ -40006,12 +39907,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "66",
-        "currentPrice": "63.20",
+        "currentPrice": "61.05",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 63.2,
+      "currentPrice": 61.05,
       "percentChange": 0
     },
     {
@@ -40028,8 +39929,8 @@
       "listingDate": "2026-07-16",
       "description": "Laser Power - Listed on 2026-07-16",
       "about": "",
-      "priceBandHigh": 215.0,
-      "priceBandLow": 215.0,
+      "priceBandHigh": 213.0,
+      "priceBandLow": 213.0,
       "lotSize": 0,
       "issueSize": "",
       "marketCap": 3004.0,
@@ -40041,49 +39942,13 @@
       "source_url": "https://www.screener.in/company/LASERPOWER/consolidated/",
       "source_category": "below_price",
       "fiscalMetrics": {
-        "ipoPrice": "215",
-        "currentPrice": "207.19",
+        "ipoPrice": "213",
+        "currentPrice": "203.55",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 207.19,
-      "percentChange": 0
-    },
-    {
-      "id": "screener-below_price-kratikal-tech",
-      "name": "Kratikal Tech",
-      "ticker": "",
-      "exchange": "NSE/BSE",
-      "sector": "mainboard",
-      "industry": "",
-      "country": "IN",
-      "status": "listed",
-      "openDate": "",
-      "closeDate": "",
-      "listingDate": "2026-07-07",
-      "description": "Kratikal Tech - Listed on 2026-07-07",
-      "about": "",
-      "priceBandHigh": 135.0,
-      "priceBandLow": 135.0,
-      "lotSize": 0,
-      "issueSize": "",
-      "marketCap": 150.0,
-      "gmp": 0,
-      "gmpPercent": 0,
-      "subscriptionStatus": "",
-      "currency": "INR",
-      "source": "screener.in",
-      "source_url": "https://www.screener.in/company/544811/consolidated/",
-      "source_category": "below_price",
-      "fiscalMetrics": {
-        "ipoPrice": "135",
-        "currentPrice": "134.90",
-        "exDate": "",
-        "rightsRatio": "",
-        "rightsPrice": ""
-      },
-      "currentPrice": 134.9,
+      "currentPrice": 203.55,
       "percentChange": 0
     },
     {
@@ -40150,12 +40015,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "158",
-        "currentPrice": "60.50",
+        "currentPrice": "60.20",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 60.5,
+      "currentPrice": 60.2,
       "percentChange": 0
     },
     {
@@ -40186,12 +40051,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "220",
-        "currentPrice": "208.15",
+        "currentPrice": "209.50",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 208.15,
+      "currentPrice": 209.5,
       "percentChange": 0
     },
     {
@@ -40208,8 +40073,8 @@
       "listingDate": "2026-07-06",
       "description": "Aastha Spintex - Listed on 2026-07-06",
       "about": "",
-      "priceBandHigh": 69.0,
-      "priceBandLow": 69.0,
+      "priceBandHigh": 68.0,
+      "priceBandLow": 68.0,
       "lotSize": 0,
       "issueSize": "",
       "marketCap": 600.0,
@@ -40221,13 +40086,13 @@
       "source_url": "https://www.screener.in/company/AASTHA/",
       "source_category": "below_price",
       "fiscalMetrics": {
-        "ipoPrice": "69",
-        "currentPrice": "22.85",
+        "ipoPrice": "68",
+        "currentPrice": "22.89",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 22.85,
+      "currentPrice": 22.89,
       "percentChange": 0
     },
     {
@@ -40258,12 +40123,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "113",
-        "currentPrice": "77.98",
+        "currentPrice": "77.47",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 77.98,
+      "currentPrice": 77.47,
       "percentChange": 0
     },
     {
@@ -40294,12 +40159,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "196",
-        "currentPrice": "65.00",
+        "currentPrice": "63.75",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 65.0,
+      "currentPrice": 63.75,
       "percentChange": 0
     },
     {
@@ -40352,8 +40217,8 @@
       "listingDate": "2026-06-29",
       "description": "Turtlemint Fintech - Listed on 2026-06-29",
       "about": "",
-      "priceBandHigh": 151.0,
-      "priceBandLow": 151.0,
+      "priceBandHigh": 152.0,
+      "priceBandLow": 152.0,
       "lotSize": 0,
       "issueSize": "",
       "marketCap": 4476.0,
@@ -40365,13 +40230,13 @@
       "source_url": "https://www.screener.in/company/TURTLEMINT/consolidated/",
       "source_category": "below_price",
       "fiscalMetrics": {
-        "ipoPrice": "151",
-        "currentPrice": "63.62",
+        "ipoPrice": "152",
+        "currentPrice": "62.68",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 63.62,
+      "currentPrice": 62.68,
       "percentChange": 0
     },
     {
@@ -40438,12 +40303,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "321",
-        "currentPrice": "101.40",
+        "currentPrice": "108.00",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 101.4,
+      "currentPrice": 108.0,
       "percentChange": 0
     },
     {
@@ -40474,12 +40339,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "203",
-        "currentPrice": "164.40",
+        "currentPrice": "163.10",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 164.4,
+      "currentPrice": 163.1,
       "percentChange": 0
     },
     {
@@ -40510,12 +40375,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "66",
-        "currentPrice": "44.05",
+        "currentPrice": "43.00",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 44.05,
+      "currentPrice": 43.0,
       "percentChange": 0
     },
     {
@@ -40546,12 +40411,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "116",
-        "currentPrice": "77.35",
+        "currentPrice": "77.10",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 77.35,
+      "currentPrice": 77.1,
       "percentChange": 0
     },
     {
@@ -40582,12 +40447,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "60",
-        "currentPrice": "45.00",
+        "currentPrice": "46.50",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 45.0,
+      "currentPrice": 46.5,
       "percentChange": 0
     },
     {
@@ -40654,12 +40519,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "128",
-        "currentPrice": "77.98",
+        "currentPrice": "71.95",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 77.98,
+      "currentPrice": 71.95,
       "percentChange": 0
     },
     {
@@ -40690,12 +40555,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "70",
-        "currentPrice": "47.55",
+        "currentPrice": "46.00",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 47.55,
+      "currentPrice": 46.0,
       "percentChange": 0
     },
     {
@@ -40762,12 +40627,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "91",
-        "currentPrice": "60.00",
+        "currentPrice": "58.35",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 60.0,
+      "currentPrice": 58.35,
       "percentChange": 0
     },
     {
@@ -40870,12 +40735,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "43",
-        "currentPrice": "30.30",
+        "currentPrice": "30.50",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 30.3,
+      "currentPrice": 30.5,
       "percentChange": 0
     },
     {
@@ -40906,12 +40771,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "98",
-        "currentPrice": "96.00",
+        "currentPrice": "95.05",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 96.0,
+      "currentPrice": 95.05,
       "percentChange": 0
     },
     {
@@ -40942,12 +40807,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "135",
-        "currentPrice": "98.35",
+        "currentPrice": "100.00",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 98.35,
+      "currentPrice": 100.0,
       "percentChange": 0
     },
     {
@@ -40978,12 +40843,48 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "175",
-        "currentPrice": "137.15",
+        "currentPrice": "146.67",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 137.15,
+      "currentPrice": 146.67,
+      "percentChange": 0
+    },
+    {
+      "id": "screener-below_price-emiac-technologies",
+      "name": "Emiac Technologies",
+      "ticker": "",
+      "exchange": "NSE/BSE",
+      "sector": "mainboard",
+      "industry": "",
+      "country": "IN",
+      "status": "listed",
+      "openDate": "",
+      "closeDate": "",
+      "listingDate": "2026-04-13",
+      "description": "Emiac Technologies - Listed on 2026-04-13",
+      "about": "",
+      "priceBandHigh": 98.0,
+      "priceBandLow": 98.0,
+      "lotSize": 0,
+      "issueSize": "",
+      "marketCap": 120.0,
+      "gmp": 0,
+      "gmpPercent": 0,
+      "subscriptionStatus": "",
+      "currency": "INR",
+      "source": "screener.in",
+      "source_url": "https://www.screener.in/company/544747/",
+      "source_category": "below_price",
+      "fiscalMetrics": {
+        "ipoPrice": "98",
+        "currentPrice": "97.51",
+        "exDate": "",
+        "rightsRatio": "",
+        "rightsPrice": ""
+      },
+      "currentPrice": 97.51,
       "percentChange": 0
     },
     {
@@ -41014,12 +40915,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "80",
-        "currentPrice": "66.90",
+        "currentPrice": "66.00",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 66.9,
+      "currentPrice": 66.0,
       "percentChange": 0
     },
     {
@@ -41036,8 +40937,8 @@
       "listingDate": "2026-03-23",
       "description": "Innovision - Listed on 2026-03-23",
       "about": "",
-      "priceBandHigh": 513.0,
-      "priceBandLow": 513.0,
+      "priceBandHigh": 519.0,
+      "priceBandLow": 519.0,
       "lotSize": 0,
       "issueSize": "",
       "marketCap": 1236.0,
@@ -41049,13 +40950,13 @@
       "source_url": "https://www.screener.in/company/INNOVISION/consolidated/",
       "source_category": "below_price",
       "fiscalMetrics": {
-        "ipoPrice": "513",
-        "currentPrice": "220.05",
+        "ipoPrice": "519",
+        "currentPrice": "223.40",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 220.05,
+      "currentPrice": 223.4,
       "percentChange": 0
     },
     {
@@ -41086,12 +40987,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "72",
-        "currentPrice": "57.35",
+        "currentPrice": "57.15",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 57.35,
+      "currentPrice": 57.15,
       "percentChange": 0
     },
     {
@@ -41122,12 +41023,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "145",
-        "currentPrice": "74.50",
+        "currentPrice": "74.90",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 74.5,
+      "currentPrice": 74.9,
       "percentChange": 0
     },
     {
@@ -41144,8 +41045,8 @@
       "listingDate": "2026-03-02",
       "description": "Shree Ram Twist. - Listed on 2026-03-02",
       "about": "",
-      "priceBandHigh": 105.0,
-      "priceBandLow": 105.0,
+      "priceBandHigh": 104.0,
+      "priceBandLow": 104.0,
       "lotSize": 0,
       "issueSize": "",
       "marketCap": 416.0,
@@ -41157,13 +41058,13 @@
       "source_url": "https://www.screener.in/company/SRTL/",
       "source_category": "below_price",
       "fiscalMetrics": {
-        "ipoPrice": "105",
-        "currentPrice": "35.57",
+        "ipoPrice": "104",
+        "currentPrice": "35.44",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 35.57,
+      "currentPrice": 35.44,
       "percentChange": 0
     },
     {
@@ -41194,12 +41095,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "127",
-        "currentPrice": "53.85",
+        "currentPrice": "54.09",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 53.85,
+      "currentPrice": 54.09,
       "percentChange": 0
     },
     {
@@ -41230,12 +41131,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "69",
-        "currentPrice": "35.80",
+        "currentPrice": "34.50",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 35.8,
+      "currentPrice": 34.5,
       "percentChange": 0
     },
     {
@@ -41302,12 +41203,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "216",
-        "currentPrice": "195.00",
+        "currentPrice": "200.15",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 195.0,
+      "currentPrice": 200.15,
       "percentChange": 0
     },
     {
@@ -41324,8 +41225,8 @@
       "listingDate": "2026-02-16",
       "description": "Fractal Analyt. - Listed on 2026-02-16",
       "about": "",
-      "priceBandHigh": 989.0,
-      "priceBandLow": 989.0,
+      "priceBandHigh": 990.0,
+      "priceBandLow": 990.0,
       "lotSize": 0,
       "issueSize": "",
       "marketCap": 17287.0,
@@ -41337,13 +41238,13 @@
       "source_url": "https://www.screener.in/company/FRACTAL/consolidated/",
       "source_category": "below_price",
       "fiscalMetrics": {
-        "ipoPrice": "989",
-        "currentPrice": "847.20",
+        "ipoPrice": "990",
+        "currentPrice": "845.50",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 847.2,
+      "currentPrice": 845.5,
       "percentChange": 0
     },
     {
@@ -41374,12 +41275,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "141",
-        "currentPrice": "128.59",
+        "currentPrice": "127.07",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 128.59,
+      "currentPrice": 127.07,
       "percentChange": 0
     },
     {
@@ -41482,12 +41383,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "176",
-        "currentPrice": "139.00",
+        "currentPrice": "140.10",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 139.0,
+      "currentPrice": 140.1,
       "percentChange": 0
     },
     {
@@ -41554,12 +41455,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "64",
-        "currentPrice": "51.45",
+        "currentPrice": "50.00",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 51.45,
+      "currentPrice": 50.0,
       "percentChange": 0
     },
     {
@@ -41590,12 +41491,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "47",
-        "currentPrice": "12.50",
+        "currentPrice": "12.35",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 12.5,
+      "currentPrice": 12.35,
       "percentChange": 0
     },
     {
@@ -41698,12 +41599,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "41",
-        "currentPrice": "12.50",
+        "currentPrice": "13.10",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 12.5,
+      "currentPrice": 13.1,
       "percentChange": 0
     },
     {
@@ -41734,12 +41635,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "174",
-        "currentPrice": "49.50",
+        "currentPrice": "51.59",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 49.5,
+      "currentPrice": 51.59,
       "percentChange": 0
     },
     {
@@ -41770,12 +41671,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "90",
-        "currentPrice": "52.53",
+        "currentPrice": "51.00",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 52.53,
+      "currentPrice": 51.0,
       "percentChange": 0
     },
     {
@@ -41806,12 +41707,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "130",
-        "currentPrice": "73.00",
+        "currentPrice": "71.57",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 73.0,
+      "currentPrice": 71.57,
       "percentChange": 0
     },
     {
@@ -41842,12 +41743,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "69",
-        "currentPrice": "51.50",
+        "currentPrice": "53.00",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 51.5,
+      "currentPrice": 53.0,
       "percentChange": 0
     },
     {
@@ -41914,12 +41815,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "86",
-        "currentPrice": "30.80",
+        "currentPrice": "31.50",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 30.8,
+      "currentPrice": 31.5,
       "percentChange": 0
     },
     {
@@ -41959,6 +41860,42 @@
       "percentChange": 0
     },
     {
+      "id": "screener-below_price-ashwini-contain",
+      "name": "Ashwini Contain.",
+      "ticker": "",
+      "exchange": "NSE/BSE",
+      "sector": "mainboard",
+      "industry": "",
+      "country": "IN",
+      "status": "listed",
+      "openDate": "",
+      "closeDate": "",
+      "listingDate": "2025-12-19",
+      "description": "Ashwini Contain. - Listed on 2025-12-19",
+      "about": "",
+      "priceBandHigh": 142.0,
+      "priceBandLow": 142.0,
+      "lotSize": 0,
+      "issueSize": "",
+      "marketCap": 213.0,
+      "gmp": 0,
+      "gmpPercent": 0,
+      "subscriptionStatus": "",
+      "currency": "INR",
+      "source": "screener.in",
+      "source_url": "https://www.screener.in/company/ASHWINI/",
+      "source_category": "below_price",
+      "fiscalMetrics": {
+        "ipoPrice": "142",
+        "currentPrice": "140.05",
+        "exDate": "",
+        "rightsRatio": "",
+        "rightsPrice": ""
+      },
+      "currentPrice": 140.05,
+      "percentChange": 0
+    },
+    {
       "id": "screener-below_price-exim-routes",
       "name": "Exim Routes",
       "ticker": "",
@@ -41986,12 +41923,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "88",
-        "currentPrice": "75.00",
+        "currentPrice": "75.60",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 75.0,
+      "currentPrice": 75.6,
       "percentChange": 0
     },
     {
@@ -42022,12 +41959,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "30",
-        "currentPrice": "19.40",
+        "currentPrice": "20.36",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 19.4,
+      "currentPrice": 20.36,
       "percentChange": 0
     },
     {
@@ -42058,12 +41995,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "12",
-        "currentPrice": "2.94",
+        "currentPrice": "2.99",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 2.94,
+      "currentPrice": 2.99,
       "percentChange": 0
     },
     {
@@ -42130,12 +42067,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "100",
-        "currentPrice": "24.50",
+        "currentPrice": "23.00",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 24.5,
+      "currentPrice": 23.0,
       "percentChange": 0
     },
     {
@@ -42152,8 +42089,8 @@
       "listingDate": "2025-12-15",
       "description": "Wakefit Innovati - Listed on 2025-12-15",
       "about": "",
-      "priceBandHigh": 193.0,
-      "priceBandLow": 193.0,
+      "priceBandHigh": 191.0,
+      "priceBandLow": 191.0,
       "lotSize": 0,
       "issueSize": "",
       "marketCap": 6373.0,
@@ -42165,13 +42102,13 @@
       "source_url": "https://www.screener.in/company/WAKEFIT/",
       "source_category": "below_price",
       "fiscalMetrics": {
-        "ipoPrice": "193",
-        "currentPrice": "138.54",
+        "ipoPrice": "191",
+        "currentPrice": "138.05",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 138.54,
+      "currentPrice": 138.05,
       "percentChange": 0
     },
     {
@@ -42202,48 +42139,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "239",
-        "currentPrice": "219.10",
+        "currentPrice": "211.10",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 219.1,
-      "percentChange": 0
-    },
-    {
-      "id": "screener-below_price-prodocs-solution",
-      "name": "Prodocs Solution",
-      "ticker": "",
-      "exchange": "NSE/BSE",
-      "sector": "mainboard",
-      "industry": "",
-      "country": "IN",
-      "status": "listed",
-      "openDate": "",
-      "closeDate": "",
-      "listingDate": "2025-12-15",
-      "description": "Prodocs Solution - Listed on 2025-12-15",
-      "about": "",
-      "priceBandHigh": 138.0,
-      "priceBandLow": 138.0,
-      "lotSize": 0,
-      "issueSize": "",
-      "marketCap": 97.0,
-      "gmp": 0,
-      "gmpPercent": 0,
-      "subscriptionStatus": "",
-      "currency": "INR",
-      "source": "screener.in",
-      "source_url": "https://www.screener.in/company/544643/consolidated/",
-      "source_category": "below_price",
-      "fiscalMetrics": {
-        "ipoPrice": "138",
-        "currentPrice": "136.00",
-        "exDate": "",
-        "rightsRatio": "",
-        "rightsPrice": ""
-      },
-      "currentPrice": 136.0,
+      "currentPrice": 211.1,
       "percentChange": 0
     },
     {
@@ -42274,12 +42175,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "194",
-        "currentPrice": "62.84",
+        "currentPrice": "61.53",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 62.84,
+      "currentPrice": 61.53,
       "percentChange": 0
     },
     {
@@ -42310,12 +42211,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "191",
-        "currentPrice": "160.75",
+        "currentPrice": "152.75",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 160.75,
+      "currentPrice": 152.75,
       "percentChange": 0
     },
     {
@@ -42346,12 +42247,12 @@
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "82",
-        "currentPrice": "63.45",
+        "currentPrice": "63.30",
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 63.45,
+      "currentPrice": 63.3,
       "percentChange": 0
     },
     {
@@ -42440,11 +42341,11 @@
       "listingDate": "2025-12-09",
       "description": "Neochem Bio - Listed on 2025-12-09",
       "about": "",
-      "priceBandHigh": 98.0,
-      "priceBandLow": 98.0,
+      "priceBandHigh": 0,
+      "priceBandLow": 0,
       "lotSize": 0,
       "issueSize": "",
-      "marketCap": 168.0,
+      "marketCap": 0,
       "gmp": 0,
       "gmpPercent": 0,
       "subscriptionStatus": "",
@@ -42453,13 +42354,13 @@
       "source_url": "https://www.screener.in/company/NEOCHEM/",
       "source_category": "below_price",
       "fiscalMetrics": {
-        "ipoPrice": "98",
-        "currentPrice": "90.00",
+        "ipoPrice": "",
+        "currentPrice": null,
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 90.0,
+      "currentPrice": 0,
       "percentChange": 0
     },
     {
@@ -42476,11 +42377,11 @@
       "listingDate": "2025-12-09",
       "description": "Helloji Holidays - Listed on 2025-12-09",
       "about": "",
-      "priceBandHigh": 118.0,
-      "priceBandLow": 118.0,
+      "priceBandHigh": 0,
+      "priceBandLow": 0,
       "lotSize": 0,
       "issueSize": "",
-      "marketCap": 40.0,
+      "marketCap": 0,
       "gmp": 0,
       "gmpPercent": 0,
       "subscriptionStatus": "",
@@ -42489,13 +42390,13 @@
       "source_url": "https://www.screener.in/company/544630/",
       "source_category": "below_price",
       "fiscalMetrics": {
-        "ipoPrice": "118",
-        "currentPrice": "115.00",
+        "ipoPrice": "",
+        "currentPrice": null,
         "exDate": "",
         "rightsRatio": "",
         "rightsPrice": ""
       },
-      "currentPrice": 115.0,
+      "currentPrice": 0,
       "percentChange": 0
     },
     {
@@ -43435,6 +43336,42 @@
       "percentChange": 0
     },
     {
+      "id": "screener-below_price-sunsky-logistics",
+      "name": "Sunsky Logistics",
+      "ticker": "",
+      "exchange": "NSE/BSE",
+      "sector": "mainboard",
+      "industry": "",
+      "country": "IN",
+      "status": "listed",
+      "openDate": "",
+      "closeDate": "",
+      "listingDate": "2025-10-08",
+      "description": "Sunsky Logistics - Listed on 2025-10-08",
+      "about": "",
+      "priceBandHigh": 0,
+      "priceBandLow": 0,
+      "lotSize": 0,
+      "issueSize": "",
+      "marketCap": 0,
+      "gmp": 0,
+      "gmpPercent": 0,
+      "subscriptionStatus": "",
+      "currency": "INR",
+      "source": "screener.in",
+      "source_url": "https://www.screener.in/company/544566/",
+      "source_category": "below_price",
+      "fiscalMetrics": {
+        "ipoPrice": "",
+        "currentPrice": null,
+        "exDate": "",
+        "rightsRatio": "",
+        "rightsPrice": ""
+      },
+      "currentPrice": 0,
+      "percentChange": 0
+    },
+    {
       "id": "screener-below_price-chiraharit",
       "name": "Chiraharit",
       "ticker": "",
@@ -44083,6 +44020,42 @@
       "percentChange": 0
     },
     {
+      "id": "screener-below_price-epack-prefabtech",
+      "name": "EPack PrefabTech",
+      "ticker": "",
+      "exchange": "NSE/BSE",
+      "sector": "mainboard",
+      "industry": "",
+      "country": "IN",
+      "status": "listed",
+      "openDate": "",
+      "closeDate": "",
+      "listingDate": "2025-10-01",
+      "description": "EPack PrefabTech - Listed on 2025-10-01",
+      "about": "",
+      "priceBandHigh": 0,
+      "priceBandLow": 0,
+      "lotSize": 0,
+      "issueSize": "",
+      "marketCap": 0,
+      "gmp": 0,
+      "gmpPercent": 0,
+      "subscriptionStatus": "",
+      "currency": "INR",
+      "source": "screener.in",
+      "source_url": "https://www.screener.in/company/EPACKPEB/consolidated/",
+      "source_category": "below_price",
+      "fiscalMetrics": {
+        "ipoPrice": "",
+        "currentPrice": null,
+        "exDate": "",
+        "rightsRatio": "",
+        "rightsPrice": ""
+      },
+      "currentPrice": 0,
+      "percentChange": 0
+    },
+    {
       "id": "screener-below_price-bmw-ventures",
       "name": "BMW Ventures",
       "ticker": "",
@@ -44539,42 +44512,6 @@
       "currency": "INR",
       "source": "screener.in",
       "source_url": "https://www.screener.in/company/544524/",
-      "source_category": "below_price",
-      "fiscalMetrics": {
-        "ipoPrice": "",
-        "currentPrice": null,
-        "exDate": "",
-        "rightsRatio": "",
-        "rightsPrice": ""
-      },
-      "currentPrice": 0,
-      "percentChange": 0
-    },
-    {
-      "id": "screener-below_price-ivalue-infosolut",
-      "name": "Ivalue Infosolut",
-      "ticker": "",
-      "exchange": "NSE/BSE",
-      "sector": "mainboard",
-      "industry": "",
-      "country": "IN",
-      "status": "listed",
-      "openDate": "",
-      "closeDate": "",
-      "listingDate": "2025-09-25",
-      "description": "Ivalue Infosolut - Listed on 2025-09-25",
-      "about": "",
-      "priceBandHigh": 0,
-      "priceBandLow": 0,
-      "lotSize": 0,
-      "issueSize": "",
-      "marketCap": 0,
-      "gmp": 0,
-      "gmpPercent": 0,
-      "subscriptionStatus": "",
-      "currency": "INR",
-      "source": "screener.in",
-      "source_url": "https://www.screener.in/company/IVALUE/consolidated/",
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "",
@@ -50095,42 +50032,6 @@
       "percentChange": 0
     },
     {
-      "id": "screener-below_price-niva-bupa-health",
-      "name": "Niva Bupa Health",
-      "ticker": "",
-      "exchange": "NSE/BSE",
-      "sector": "mainboard",
-      "industry": "",
-      "country": "IN",
-      "status": "listed",
-      "openDate": "",
-      "closeDate": "",
-      "listingDate": "2024-11-14",
-      "description": "Niva Bupa Health - Listed on 2024-11-14",
-      "about": "",
-      "priceBandHigh": 0,
-      "priceBandLow": 0,
-      "lotSize": 0,
-      "issueSize": "",
-      "marketCap": 0,
-      "gmp": 0,
-      "gmpPercent": 0,
-      "subscriptionStatus": "",
-      "currency": "INR",
-      "source": "screener.in",
-      "source_url": "https://www.screener.in/company/NIVABUPA/",
-      "source_category": "below_price",
-      "fiscalMetrics": {
-        "ipoPrice": "",
-        "currentPrice": null,
-        "exDate": "",
-        "rightsRatio": "",
-        "rightsPrice": ""
-      },
-      "currentPrice": 0,
-      "percentChange": 0
-    },
-    {
       "id": "screener-below_price-swiggy",
       "name": "Swiggy",
       "ticker": "",
@@ -50803,42 +50704,6 @@
       "currency": "INR",
       "source": "screener.in",
       "source_url": "https://www.screener.in/company/THESL/",
-      "source_category": "below_price",
-      "fiscalMetrics": {
-        "ipoPrice": "",
-        "currentPrice": null,
-        "exDate": "",
-        "rightsRatio": "",
-        "rightsPrice": ""
-      },
-      "currentPrice": 0,
-      "percentChange": 0
-    },
-    {
-      "id": "screener-below_price-wol-3d-india",
-      "name": "WOL 3D India",
-      "ticker": "",
-      "exchange": "NSE/BSE",
-      "sector": "mainboard",
-      "industry": "",
-      "country": "IN",
-      "status": "listed",
-      "openDate": "",
-      "closeDate": "",
-      "listingDate": "2024-09-30",
-      "description": "WOL 3D India - Listed on 2024-09-30",
-      "about": "",
-      "priceBandHigh": 0,
-      "priceBandLow": 0,
-      "lotSize": 0,
-      "issueSize": "",
-      "marketCap": 0,
-      "gmp": 0,
-      "gmpPercent": 0,
-      "subscriptionStatus": "",
-      "currency": "INR",
-      "source": "screener.in",
-      "source_url": "https://www.screener.in/company/WOL3D/",
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "",
@@ -52615,6 +52480,42 @@
       "percentChange": 0
     },
     {
+      "id": "screener-below_price-aelea-commoditi",
+      "name": "Aelea Commoditi.",
+      "ticker": "",
+      "exchange": "NSE/BSE",
+      "sector": "mainboard",
+      "industry": "",
+      "country": "IN",
+      "status": "listed",
+      "openDate": "",
+      "closeDate": "",
+      "listingDate": "2024-07-22",
+      "description": "Aelea Commoditi. - Listed on 2024-07-22",
+      "about": "",
+      "priceBandHigh": 0,
+      "priceBandLow": 0,
+      "lotSize": 0,
+      "issueSize": "",
+      "marketCap": 0,
+      "gmp": 0,
+      "gmpPercent": 0,
+      "subscriptionStatus": "",
+      "currency": "INR",
+      "source": "screener.in",
+      "source_url": "https://www.screener.in/company/544213/consolidated/",
+      "source_category": "below_price",
+      "fiscalMetrics": {
+        "ipoPrice": "",
+        "currentPrice": null,
+        "exDate": "",
+        "rightsRatio": "",
+        "rightsPrice": ""
+      },
+      "currentPrice": 0,
+      "percentChange": 0
+    },
+    {
       "id": "screener-below_price-three-m-paper",
       "name": "Three M Paper",
       "ticker": "",
@@ -53971,6 +53872,42 @@
       "currency": "INR",
       "source": "screener.in",
       "source_url": "https://www.screener.in/company/FAALCON/consolidated/",
+      "source_category": "below_price",
+      "fiscalMetrics": {
+        "ipoPrice": "",
+        "currentPrice": null,
+        "exDate": "",
+        "rightsRatio": "",
+        "rightsPrice": ""
+      },
+      "currentPrice": 0,
+      "percentChange": 0
+    },
+    {
+      "id": "screener-below_price-ramdevbaba-sol",
+      "name": "Ramdevbaba Sol.",
+      "ticker": "",
+      "exchange": "NSE/BSE",
+      "sector": "mainboard",
+      "industry": "",
+      "country": "IN",
+      "status": "listed",
+      "openDate": "",
+      "closeDate": "",
+      "listingDate": "2024-04-23",
+      "description": "Ramdevbaba Sol. - Listed on 2024-04-23",
+      "about": "",
+      "priceBandHigh": 0,
+      "priceBandLow": 0,
+      "lotSize": 0,
+      "issueSize": "",
+      "marketCap": 0,
+      "gmp": 0,
+      "gmpPercent": 0,
+      "subscriptionStatus": "",
+      "currency": "INR",
+      "source": "screener.in",
+      "source_url": "https://www.screener.in/company/RBS/consolidated/",
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "",
@@ -55747,6 +55684,42 @@
       "percentChange": 0
     },
     {
+      "id": "screener-below_price-hrh-next",
+      "name": "HRH Next",
+      "ticker": "",
+      "exchange": "NSE/BSE",
+      "sector": "mainboard",
+      "industry": "",
+      "country": "IN",
+      "status": "listed",
+      "openDate": "",
+      "closeDate": "",
+      "listingDate": "2024-01-03",
+      "description": "HRH Next - Listed on 2024-01-03",
+      "about": "",
+      "priceBandHigh": 0,
+      "priceBandLow": 0,
+      "lotSize": 0,
+      "issueSize": "",
+      "marketCap": 0,
+      "gmp": 0,
+      "gmpPercent": 0,
+      "subscriptionStatus": "",
+      "currency": "INR",
+      "source": "screener.in",
+      "source_url": "https://www.screener.in/company/HRHNEXT/",
+      "source_category": "below_price",
+      "fiscalMetrics": {
+        "ipoPrice": "",
+        "currentPrice": null,
+        "exDate": "",
+        "rightsRatio": "",
+        "rightsPrice": ""
+      },
+      "currentPrice": 0,
+      "percentChange": 0
+    },
+    {
       "id": "screener-below_price-aik-pipes-poly",
       "name": "Aik Pipes & Poly",
       "ticker": "",
@@ -56203,6 +56176,42 @@
       "currency": "INR",
       "source": "screener.in",
       "source_url": "https://www.screener.in/company/GRAPHISAD/consolidated/",
+      "source_category": "below_price",
+      "fiscalMetrics": {
+        "ipoPrice": "",
+        "currentPrice": null,
+        "exDate": "",
+        "rightsRatio": "",
+        "rightsPrice": ""
+      },
+      "currentPrice": 0,
+      "percentChange": 0
+    },
+    {
+      "id": "screener-below_price-konstelec-engg",
+      "name": "Konstelec Engg.",
+      "ticker": "",
+      "exchange": "NSE/BSE",
+      "sector": "mainboard",
+      "industry": "",
+      "country": "IN",
+      "status": "listed",
+      "openDate": "",
+      "closeDate": "",
+      "listingDate": "2024-01-30",
+      "description": "Konstelec Engg. - Listed on 2024-01-30",
+      "about": "",
+      "priceBandHigh": 0,
+      "priceBandLow": 0,
+      "lotSize": 0,
+      "issueSize": "",
+      "marketCap": 0,
+      "gmp": 0,
+      "gmpPercent": 0,
+      "subscriptionStatus": "",
+      "currency": "INR",
+      "source": "screener.in",
+      "source_url": "https://www.screener.in/company/KONSTELEC/consolidated/",
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "",
@@ -56431,6 +56440,42 @@
       "percentChange": 0
     },
     {
+      "id": "screener-below_price-hrh-next",
+      "name": "HRH Next",
+      "ticker": "",
+      "exchange": "NSE/BSE",
+      "sector": "mainboard",
+      "industry": "",
+      "country": "IN",
+      "status": "listed",
+      "openDate": "",
+      "closeDate": "",
+      "listingDate": "2024-01-03",
+      "description": "HRH Next - Listed on 2024-01-03",
+      "about": "",
+      "priceBandHigh": 0,
+      "priceBandLow": 0,
+      "lotSize": 0,
+      "issueSize": "",
+      "marketCap": 0,
+      "gmp": 0,
+      "gmpPercent": 0,
+      "subscriptionStatus": "",
+      "currency": "INR",
+      "source": "screener.in",
+      "source_url": "https://www.screener.in/company/HRHNEXT/",
+      "source_category": "below_price",
+      "fiscalMetrics": {
+        "ipoPrice": "",
+        "currentPrice": null,
+        "exDate": "",
+        "rightsRatio": "",
+        "rightsPrice": ""
+      },
+      "currentPrice": 0,
+      "percentChange": 0
+    },
+    {
       "id": "screener-below_price-aik-pipes-poly",
       "name": "Aik Pipes & Poly",
       "ticker": "",
@@ -56887,6 +56932,42 @@
       "currency": "INR",
       "source": "screener.in",
       "source_url": "https://www.screener.in/company/GRAPHISAD/consolidated/",
+      "source_category": "below_price",
+      "fiscalMetrics": {
+        "ipoPrice": "",
+        "currentPrice": null,
+        "exDate": "",
+        "rightsRatio": "",
+        "rightsPrice": ""
+      },
+      "currentPrice": 0,
+      "percentChange": 0
+    },
+    {
+      "id": "screener-below_price-konstelec-engg",
+      "name": "Konstelec Engg.",
+      "ticker": "",
+      "exchange": "NSE/BSE",
+      "sector": "mainboard",
+      "industry": "",
+      "country": "IN",
+      "status": "listed",
+      "openDate": "",
+      "closeDate": "",
+      "listingDate": "2024-01-30",
+      "description": "Konstelec Engg. - Listed on 2024-01-30",
+      "about": "",
+      "priceBandHigh": 0,
+      "priceBandLow": 0,
+      "lotSize": 0,
+      "issueSize": "",
+      "marketCap": 0,
+      "gmp": 0,
+      "gmpPercent": 0,
+      "subscriptionStatus": "",
+      "currency": "INR",
+      "source": "screener.in",
+      "source_url": "https://www.screener.in/company/KONSTELEC/consolidated/",
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "",
@@ -57115,6 +57196,42 @@
       "percentChange": 0
     },
     {
+      "id": "screener-below_price-hrh-next",
+      "name": "HRH Next",
+      "ticker": "",
+      "exchange": "NSE/BSE",
+      "sector": "mainboard",
+      "industry": "",
+      "country": "IN",
+      "status": "listed",
+      "openDate": "",
+      "closeDate": "",
+      "listingDate": "2024-01-03",
+      "description": "HRH Next - Listed on 2024-01-03",
+      "about": "",
+      "priceBandHigh": 0,
+      "priceBandLow": 0,
+      "lotSize": 0,
+      "issueSize": "",
+      "marketCap": 0,
+      "gmp": 0,
+      "gmpPercent": 0,
+      "subscriptionStatus": "",
+      "currency": "INR",
+      "source": "screener.in",
+      "source_url": "https://www.screener.in/company/HRHNEXT/",
+      "source_category": "below_price",
+      "fiscalMetrics": {
+        "ipoPrice": "",
+        "currentPrice": null,
+        "exDate": "",
+        "rightsRatio": "",
+        "rightsPrice": ""
+      },
+      "currentPrice": 0,
+      "percentChange": 0
+    },
+    {
       "id": "screener-below_price-aik-pipes-poly",
       "name": "Aik Pipes & Poly",
       "ticker": "",
@@ -57571,6 +57688,42 @@
       "currency": "INR",
       "source": "screener.in",
       "source_url": "https://www.screener.in/company/GRAPHISAD/consolidated/",
+      "source_category": "below_price",
+      "fiscalMetrics": {
+        "ipoPrice": "",
+        "currentPrice": null,
+        "exDate": "",
+        "rightsRatio": "",
+        "rightsPrice": ""
+      },
+      "currentPrice": 0,
+      "percentChange": 0
+    },
+    {
+      "id": "screener-below_price-konstelec-engg",
+      "name": "Konstelec Engg.",
+      "ticker": "",
+      "exchange": "NSE/BSE",
+      "sector": "mainboard",
+      "industry": "",
+      "country": "IN",
+      "status": "listed",
+      "openDate": "",
+      "closeDate": "",
+      "listingDate": "2024-01-30",
+      "description": "Konstelec Engg. - Listed on 2024-01-30",
+      "about": "",
+      "priceBandHigh": 0,
+      "priceBandLow": 0,
+      "lotSize": 0,
+      "issueSize": "",
+      "marketCap": 0,
+      "gmp": 0,
+      "gmpPercent": 0,
+      "subscriptionStatus": "",
+      "currency": "INR",
+      "source": "screener.in",
+      "source_url": "https://www.screener.in/company/KONSTELEC/consolidated/",
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "",
@@ -57799,6 +57952,42 @@
       "percentChange": 0
     },
     {
+      "id": "screener-below_price-hrh-next",
+      "name": "HRH Next",
+      "ticker": "",
+      "exchange": "NSE/BSE",
+      "sector": "mainboard",
+      "industry": "",
+      "country": "IN",
+      "status": "listed",
+      "openDate": "",
+      "closeDate": "",
+      "listingDate": "2024-01-03",
+      "description": "HRH Next - Listed on 2024-01-03",
+      "about": "",
+      "priceBandHigh": 0,
+      "priceBandLow": 0,
+      "lotSize": 0,
+      "issueSize": "",
+      "marketCap": 0,
+      "gmp": 0,
+      "gmpPercent": 0,
+      "subscriptionStatus": "",
+      "currency": "INR",
+      "source": "screener.in",
+      "source_url": "https://www.screener.in/company/HRHNEXT/",
+      "source_category": "below_price",
+      "fiscalMetrics": {
+        "ipoPrice": "",
+        "currentPrice": null,
+        "exDate": "",
+        "rightsRatio": "",
+        "rightsPrice": ""
+      },
+      "currentPrice": 0,
+      "percentChange": 0
+    },
+    {
       "id": "screener-below_price-aik-pipes-poly",
       "name": "Aik Pipes & Poly",
       "ticker": "",
@@ -58255,6 +58444,42 @@
       "currency": "INR",
       "source": "screener.in",
       "source_url": "https://www.screener.in/company/GRAPHISAD/consolidated/",
+      "source_category": "below_price",
+      "fiscalMetrics": {
+        "ipoPrice": "",
+        "currentPrice": null,
+        "exDate": "",
+        "rightsRatio": "",
+        "rightsPrice": ""
+      },
+      "currentPrice": 0,
+      "percentChange": 0
+    },
+    {
+      "id": "screener-below_price-konstelec-engg",
+      "name": "Konstelec Engg.",
+      "ticker": "",
+      "exchange": "NSE/BSE",
+      "sector": "mainboard",
+      "industry": "",
+      "country": "IN",
+      "status": "listed",
+      "openDate": "",
+      "closeDate": "",
+      "listingDate": "2024-01-30",
+      "description": "Konstelec Engg. - Listed on 2024-01-30",
+      "about": "",
+      "priceBandHigh": 0,
+      "priceBandLow": 0,
+      "lotSize": 0,
+      "issueSize": "",
+      "marketCap": 0,
+      "gmp": 0,
+      "gmpPercent": 0,
+      "subscriptionStatus": "",
+      "currency": "INR",
+      "source": "screener.in",
+      "source_url": "https://www.screener.in/company/KONSTELEC/consolidated/",
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "",
@@ -58483,6 +58708,42 @@
       "percentChange": 0
     },
     {
+      "id": "screener-below_price-hrh-next",
+      "name": "HRH Next",
+      "ticker": "",
+      "exchange": "NSE/BSE",
+      "sector": "mainboard",
+      "industry": "",
+      "country": "IN",
+      "status": "listed",
+      "openDate": "",
+      "closeDate": "",
+      "listingDate": "2024-01-03",
+      "description": "HRH Next - Listed on 2024-01-03",
+      "about": "",
+      "priceBandHigh": 0,
+      "priceBandLow": 0,
+      "lotSize": 0,
+      "issueSize": "",
+      "marketCap": 0,
+      "gmp": 0,
+      "gmpPercent": 0,
+      "subscriptionStatus": "",
+      "currency": "INR",
+      "source": "screener.in",
+      "source_url": "https://www.screener.in/company/HRHNEXT/",
+      "source_category": "below_price",
+      "fiscalMetrics": {
+        "ipoPrice": "",
+        "currentPrice": null,
+        "exDate": "",
+        "rightsRatio": "",
+        "rightsPrice": ""
+      },
+      "currentPrice": 0,
+      "percentChange": 0
+    },
+    {
       "id": "screener-below_price-aik-pipes-poly",
       "name": "Aik Pipes & Poly",
       "ticker": "",
@@ -58939,6 +59200,42 @@
       "currency": "INR",
       "source": "screener.in",
       "source_url": "https://www.screener.in/company/GRAPHISAD/consolidated/",
+      "source_category": "below_price",
+      "fiscalMetrics": {
+        "ipoPrice": "",
+        "currentPrice": null,
+        "exDate": "",
+        "rightsRatio": "",
+        "rightsPrice": ""
+      },
+      "currentPrice": 0,
+      "percentChange": 0
+    },
+    {
+      "id": "screener-below_price-konstelec-engg",
+      "name": "Konstelec Engg.",
+      "ticker": "",
+      "exchange": "NSE/BSE",
+      "sector": "mainboard",
+      "industry": "",
+      "country": "IN",
+      "status": "listed",
+      "openDate": "",
+      "closeDate": "",
+      "listingDate": "2024-01-30",
+      "description": "Konstelec Engg. - Listed on 2024-01-30",
+      "about": "",
+      "priceBandHigh": 0,
+      "priceBandLow": 0,
+      "lotSize": 0,
+      "issueSize": "",
+      "marketCap": 0,
+      "gmp": 0,
+      "gmpPercent": 0,
+      "subscriptionStatus": "",
+      "currency": "INR",
+      "source": "screener.in",
+      "source_url": "https://www.screener.in/company/KONSTELEC/consolidated/",
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "",
@@ -59167,6 +59464,42 @@
       "percentChange": 0
     },
     {
+      "id": "screener-below_price-hrh-next",
+      "name": "HRH Next",
+      "ticker": "",
+      "exchange": "NSE/BSE",
+      "sector": "mainboard",
+      "industry": "",
+      "country": "IN",
+      "status": "listed",
+      "openDate": "",
+      "closeDate": "",
+      "listingDate": "2024-01-03",
+      "description": "HRH Next - Listed on 2024-01-03",
+      "about": "",
+      "priceBandHigh": 0,
+      "priceBandLow": 0,
+      "lotSize": 0,
+      "issueSize": "",
+      "marketCap": 0,
+      "gmp": 0,
+      "gmpPercent": 0,
+      "subscriptionStatus": "",
+      "currency": "INR",
+      "source": "screener.in",
+      "source_url": "https://www.screener.in/company/HRHNEXT/",
+      "source_category": "below_price",
+      "fiscalMetrics": {
+        "ipoPrice": "",
+        "currentPrice": null,
+        "exDate": "",
+        "rightsRatio": "",
+        "rightsPrice": ""
+      },
+      "currentPrice": 0,
+      "percentChange": 0
+    },
+    {
       "id": "screener-below_price-aik-pipes-poly",
       "name": "Aik Pipes & Poly",
       "ticker": "",
@@ -59623,6 +59956,42 @@
       "currency": "INR",
       "source": "screener.in",
       "source_url": "https://www.screener.in/company/GRAPHISAD/consolidated/",
+      "source_category": "below_price",
+      "fiscalMetrics": {
+        "ipoPrice": "",
+        "currentPrice": null,
+        "exDate": "",
+        "rightsRatio": "",
+        "rightsPrice": ""
+      },
+      "currentPrice": 0,
+      "percentChange": 0
+    },
+    {
+      "id": "screener-below_price-konstelec-engg",
+      "name": "Konstelec Engg.",
+      "ticker": "",
+      "exchange": "NSE/BSE",
+      "sector": "mainboard",
+      "industry": "",
+      "country": "IN",
+      "status": "listed",
+      "openDate": "",
+      "closeDate": "",
+      "listingDate": "2024-01-30",
+      "description": "Konstelec Engg. - Listed on 2024-01-30",
+      "about": "",
+      "priceBandHigh": 0,
+      "priceBandLow": 0,
+      "lotSize": 0,
+      "issueSize": "",
+      "marketCap": 0,
+      "gmp": 0,
+      "gmpPercent": 0,
+      "subscriptionStatus": "",
+      "currency": "INR",
+      "source": "screener.in",
+      "source_url": "https://www.screener.in/company/KONSTELEC/consolidated/",
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "",
@@ -59851,6 +60220,42 @@
       "percentChange": 0
     },
     {
+      "id": "screener-below_price-hrh-next",
+      "name": "HRH Next",
+      "ticker": "",
+      "exchange": "NSE/BSE",
+      "sector": "mainboard",
+      "industry": "",
+      "country": "IN",
+      "status": "listed",
+      "openDate": "",
+      "closeDate": "",
+      "listingDate": "2024-01-03",
+      "description": "HRH Next - Listed on 2024-01-03",
+      "about": "",
+      "priceBandHigh": 0,
+      "priceBandLow": 0,
+      "lotSize": 0,
+      "issueSize": "",
+      "marketCap": 0,
+      "gmp": 0,
+      "gmpPercent": 0,
+      "subscriptionStatus": "",
+      "currency": "INR",
+      "source": "screener.in",
+      "source_url": "https://www.screener.in/company/HRHNEXT/",
+      "source_category": "below_price",
+      "fiscalMetrics": {
+        "ipoPrice": "",
+        "currentPrice": null,
+        "exDate": "",
+        "rightsRatio": "",
+        "rightsPrice": ""
+      },
+      "currentPrice": 0,
+      "percentChange": 0
+    },
+    {
       "id": "screener-below_price-aik-pipes-poly",
       "name": "Aik Pipes & Poly",
       "ticker": "",
@@ -60307,6 +60712,42 @@
       "currency": "INR",
       "source": "screener.in",
       "source_url": "https://www.screener.in/company/GRAPHISAD/consolidated/",
+      "source_category": "below_price",
+      "fiscalMetrics": {
+        "ipoPrice": "",
+        "currentPrice": null,
+        "exDate": "",
+        "rightsRatio": "",
+        "rightsPrice": ""
+      },
+      "currentPrice": 0,
+      "percentChange": 0
+    },
+    {
+      "id": "screener-below_price-konstelec-engg",
+      "name": "Konstelec Engg.",
+      "ticker": "",
+      "exchange": "NSE/BSE",
+      "sector": "mainboard",
+      "industry": "",
+      "country": "IN",
+      "status": "listed",
+      "openDate": "",
+      "closeDate": "",
+      "listingDate": "2024-01-30",
+      "description": "Konstelec Engg. - Listed on 2024-01-30",
+      "about": "",
+      "priceBandHigh": 0,
+      "priceBandLow": 0,
+      "lotSize": 0,
+      "issueSize": "",
+      "marketCap": 0,
+      "gmp": 0,
+      "gmpPercent": 0,
+      "subscriptionStatus": "",
+      "currency": "INR",
+      "source": "screener.in",
+      "source_url": "https://www.screener.in/company/KONSTELEC/consolidated/",
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "",
@@ -60535,6 +60976,42 @@
       "percentChange": 0
     },
     {
+      "id": "screener-below_price-hrh-next",
+      "name": "HRH Next",
+      "ticker": "",
+      "exchange": "NSE/BSE",
+      "sector": "mainboard",
+      "industry": "",
+      "country": "IN",
+      "status": "listed",
+      "openDate": "",
+      "closeDate": "",
+      "listingDate": "2024-01-03",
+      "description": "HRH Next - Listed on 2024-01-03",
+      "about": "",
+      "priceBandHigh": 0,
+      "priceBandLow": 0,
+      "lotSize": 0,
+      "issueSize": "",
+      "marketCap": 0,
+      "gmp": 0,
+      "gmpPercent": 0,
+      "subscriptionStatus": "",
+      "currency": "INR",
+      "source": "screener.in",
+      "source_url": "https://www.screener.in/company/HRHNEXT/",
+      "source_category": "below_price",
+      "fiscalMetrics": {
+        "ipoPrice": "",
+        "currentPrice": null,
+        "exDate": "",
+        "rightsRatio": "",
+        "rightsPrice": ""
+      },
+      "currentPrice": 0,
+      "percentChange": 0
+    },
+    {
       "id": "screener-below_price-aik-pipes-poly",
       "name": "Aik Pipes & Poly",
       "ticker": "",
@@ -60991,6 +61468,42 @@
       "currency": "INR",
       "source": "screener.in",
       "source_url": "https://www.screener.in/company/GRAPHISAD/consolidated/",
+      "source_category": "below_price",
+      "fiscalMetrics": {
+        "ipoPrice": "",
+        "currentPrice": null,
+        "exDate": "",
+        "rightsRatio": "",
+        "rightsPrice": ""
+      },
+      "currentPrice": 0,
+      "percentChange": 0
+    },
+    {
+      "id": "screener-below_price-konstelec-engg",
+      "name": "Konstelec Engg.",
+      "ticker": "",
+      "exchange": "NSE/BSE",
+      "sector": "mainboard",
+      "industry": "",
+      "country": "IN",
+      "status": "listed",
+      "openDate": "",
+      "closeDate": "",
+      "listingDate": "2024-01-30",
+      "description": "Konstelec Engg. - Listed on 2024-01-30",
+      "about": "",
+      "priceBandHigh": 0,
+      "priceBandLow": 0,
+      "lotSize": 0,
+      "issueSize": "",
+      "marketCap": 0,
+      "gmp": 0,
+      "gmpPercent": 0,
+      "subscriptionStatus": "",
+      "currency": "INR",
+      "source": "screener.in",
+      "source_url": "https://www.screener.in/company/KONSTELEC/consolidated/",
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "",
@@ -61219,6 +61732,42 @@
       "percentChange": 0
     },
     {
+      "id": "screener-below_price-hrh-next",
+      "name": "HRH Next",
+      "ticker": "",
+      "exchange": "NSE/BSE",
+      "sector": "mainboard",
+      "industry": "",
+      "country": "IN",
+      "status": "listed",
+      "openDate": "",
+      "closeDate": "",
+      "listingDate": "2024-01-03",
+      "description": "HRH Next - Listed on 2024-01-03",
+      "about": "",
+      "priceBandHigh": 0,
+      "priceBandLow": 0,
+      "lotSize": 0,
+      "issueSize": "",
+      "marketCap": 0,
+      "gmp": 0,
+      "gmpPercent": 0,
+      "subscriptionStatus": "",
+      "currency": "INR",
+      "source": "screener.in",
+      "source_url": "https://www.screener.in/company/HRHNEXT/",
+      "source_category": "below_price",
+      "fiscalMetrics": {
+        "ipoPrice": "",
+        "currentPrice": null,
+        "exDate": "",
+        "rightsRatio": "",
+        "rightsPrice": ""
+      },
+      "currentPrice": 0,
+      "percentChange": 0
+    },
+    {
       "id": "screener-below_price-aik-pipes-poly",
       "name": "Aik Pipes & Poly",
       "ticker": "",
@@ -61675,6 +62224,42 @@
       "currency": "INR",
       "source": "screener.in",
       "source_url": "https://www.screener.in/company/GRAPHISAD/consolidated/",
+      "source_category": "below_price",
+      "fiscalMetrics": {
+        "ipoPrice": "",
+        "currentPrice": null,
+        "exDate": "",
+        "rightsRatio": "",
+        "rightsPrice": ""
+      },
+      "currentPrice": 0,
+      "percentChange": 0
+    },
+    {
+      "id": "screener-below_price-konstelec-engg",
+      "name": "Konstelec Engg.",
+      "ticker": "",
+      "exchange": "NSE/BSE",
+      "sector": "mainboard",
+      "industry": "",
+      "country": "IN",
+      "status": "listed",
+      "openDate": "",
+      "closeDate": "",
+      "listingDate": "2024-01-30",
+      "description": "Konstelec Engg. - Listed on 2024-01-30",
+      "about": "",
+      "priceBandHigh": 0,
+      "priceBandLow": 0,
+      "lotSize": 0,
+      "issueSize": "",
+      "marketCap": 0,
+      "gmp": 0,
+      "gmpPercent": 0,
+      "subscriptionStatus": "",
+      "currency": "INR",
+      "source": "screener.in",
+      "source_url": "https://www.screener.in/company/KONSTELEC/consolidated/",
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "",
@@ -61903,6 +62488,42 @@
       "percentChange": 0
     },
     {
+      "id": "screener-below_price-hrh-next",
+      "name": "HRH Next",
+      "ticker": "",
+      "exchange": "NSE/BSE",
+      "sector": "mainboard",
+      "industry": "",
+      "country": "IN",
+      "status": "listed",
+      "openDate": "",
+      "closeDate": "",
+      "listingDate": "2024-01-03",
+      "description": "HRH Next - Listed on 2024-01-03",
+      "about": "",
+      "priceBandHigh": 0,
+      "priceBandLow": 0,
+      "lotSize": 0,
+      "issueSize": "",
+      "marketCap": 0,
+      "gmp": 0,
+      "gmpPercent": 0,
+      "subscriptionStatus": "",
+      "currency": "INR",
+      "source": "screener.in",
+      "source_url": "https://www.screener.in/company/HRHNEXT/",
+      "source_category": "below_price",
+      "fiscalMetrics": {
+        "ipoPrice": "",
+        "currentPrice": null,
+        "exDate": "",
+        "rightsRatio": "",
+        "rightsPrice": ""
+      },
+      "currentPrice": 0,
+      "percentChange": 0
+    },
+    {
       "id": "screener-below_price-aik-pipes-poly",
       "name": "Aik Pipes & Poly",
       "ticker": "",
@@ -62359,6 +62980,42 @@
       "currency": "INR",
       "source": "screener.in",
       "source_url": "https://www.screener.in/company/GRAPHISAD/consolidated/",
+      "source_category": "below_price",
+      "fiscalMetrics": {
+        "ipoPrice": "",
+        "currentPrice": null,
+        "exDate": "",
+        "rightsRatio": "",
+        "rightsPrice": ""
+      },
+      "currentPrice": 0,
+      "percentChange": 0
+    },
+    {
+      "id": "screener-below_price-konstelec-engg",
+      "name": "Konstelec Engg.",
+      "ticker": "",
+      "exchange": "NSE/BSE",
+      "sector": "mainboard",
+      "industry": "",
+      "country": "IN",
+      "status": "listed",
+      "openDate": "",
+      "closeDate": "",
+      "listingDate": "2024-01-30",
+      "description": "Konstelec Engg. - Listed on 2024-01-30",
+      "about": "",
+      "priceBandHigh": 0,
+      "priceBandLow": 0,
+      "lotSize": 0,
+      "issueSize": "",
+      "marketCap": 0,
+      "gmp": 0,
+      "gmpPercent": 0,
+      "subscriptionStatus": "",
+      "currency": "INR",
+      "source": "screener.in",
+      "source_url": "https://www.screener.in/company/KONSTELEC/consolidated/",
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "",
@@ -62587,6 +63244,42 @@
       "percentChange": 0
     },
     {
+      "id": "screener-below_price-hrh-next",
+      "name": "HRH Next",
+      "ticker": "",
+      "exchange": "NSE/BSE",
+      "sector": "mainboard",
+      "industry": "",
+      "country": "IN",
+      "status": "listed",
+      "openDate": "",
+      "closeDate": "",
+      "listingDate": "2024-01-03",
+      "description": "HRH Next - Listed on 2024-01-03",
+      "about": "",
+      "priceBandHigh": 0,
+      "priceBandLow": 0,
+      "lotSize": 0,
+      "issueSize": "",
+      "marketCap": 0,
+      "gmp": 0,
+      "gmpPercent": 0,
+      "subscriptionStatus": "",
+      "currency": "INR",
+      "source": "screener.in",
+      "source_url": "https://www.screener.in/company/HRHNEXT/",
+      "source_category": "below_price",
+      "fiscalMetrics": {
+        "ipoPrice": "",
+        "currentPrice": null,
+        "exDate": "",
+        "rightsRatio": "",
+        "rightsPrice": ""
+      },
+      "currentPrice": 0,
+      "percentChange": 0
+    },
+    {
       "id": "screener-below_price-aik-pipes-poly",
       "name": "Aik Pipes & Poly",
       "ticker": "",
@@ -63043,6 +63736,42 @@
       "currency": "INR",
       "source": "screener.in",
       "source_url": "https://www.screener.in/company/GRAPHISAD/consolidated/",
+      "source_category": "below_price",
+      "fiscalMetrics": {
+        "ipoPrice": "",
+        "currentPrice": null,
+        "exDate": "",
+        "rightsRatio": "",
+        "rightsPrice": ""
+      },
+      "currentPrice": 0,
+      "percentChange": 0
+    },
+    {
+      "id": "screener-below_price-konstelec-engg",
+      "name": "Konstelec Engg.",
+      "ticker": "",
+      "exchange": "NSE/BSE",
+      "sector": "mainboard",
+      "industry": "",
+      "country": "IN",
+      "status": "listed",
+      "openDate": "",
+      "closeDate": "",
+      "listingDate": "2024-01-30",
+      "description": "Konstelec Engg. - Listed on 2024-01-30",
+      "about": "",
+      "priceBandHigh": 0,
+      "priceBandLow": 0,
+      "lotSize": 0,
+      "issueSize": "",
+      "marketCap": 0,
+      "gmp": 0,
+      "gmpPercent": 0,
+      "subscriptionStatus": "",
+      "currency": "INR",
+      "source": "screener.in",
+      "source_url": "https://www.screener.in/company/KONSTELEC/consolidated/",
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "",
@@ -63271,6 +64000,42 @@
       "percentChange": 0
     },
     {
+      "id": "screener-below_price-hrh-next",
+      "name": "HRH Next",
+      "ticker": "",
+      "exchange": "NSE/BSE",
+      "sector": "mainboard",
+      "industry": "",
+      "country": "IN",
+      "status": "listed",
+      "openDate": "",
+      "closeDate": "",
+      "listingDate": "2024-01-03",
+      "description": "HRH Next - Listed on 2024-01-03",
+      "about": "",
+      "priceBandHigh": 0,
+      "priceBandLow": 0,
+      "lotSize": 0,
+      "issueSize": "",
+      "marketCap": 0,
+      "gmp": 0,
+      "gmpPercent": 0,
+      "subscriptionStatus": "",
+      "currency": "INR",
+      "source": "screener.in",
+      "source_url": "https://www.screener.in/company/HRHNEXT/",
+      "source_category": "below_price",
+      "fiscalMetrics": {
+        "ipoPrice": "",
+        "currentPrice": null,
+        "exDate": "",
+        "rightsRatio": "",
+        "rightsPrice": ""
+      },
+      "currentPrice": 0,
+      "percentChange": 0
+    },
+    {
       "id": "screener-below_price-aik-pipes-poly",
       "name": "Aik Pipes & Poly",
       "ticker": "",
@@ -63727,6 +64492,42 @@
       "currency": "INR",
       "source": "screener.in",
       "source_url": "https://www.screener.in/company/GRAPHISAD/consolidated/",
+      "source_category": "below_price",
+      "fiscalMetrics": {
+        "ipoPrice": "",
+        "currentPrice": null,
+        "exDate": "",
+        "rightsRatio": "",
+        "rightsPrice": ""
+      },
+      "currentPrice": 0,
+      "percentChange": 0
+    },
+    {
+      "id": "screener-below_price-konstelec-engg",
+      "name": "Konstelec Engg.",
+      "ticker": "",
+      "exchange": "NSE/BSE",
+      "sector": "mainboard",
+      "industry": "",
+      "country": "IN",
+      "status": "listed",
+      "openDate": "",
+      "closeDate": "",
+      "listingDate": "2024-01-30",
+      "description": "Konstelec Engg. - Listed on 2024-01-30",
+      "about": "",
+      "priceBandHigh": 0,
+      "priceBandLow": 0,
+      "lotSize": 0,
+      "issueSize": "",
+      "marketCap": 0,
+      "gmp": 0,
+      "gmpPercent": 0,
+      "subscriptionStatus": "",
+      "currency": "INR",
+      "source": "screener.in",
+      "source_url": "https://www.screener.in/company/KONSTELEC/consolidated/",
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "",
@@ -63955,6 +64756,42 @@
       "percentChange": 0
     },
     {
+      "id": "screener-below_price-hrh-next",
+      "name": "HRH Next",
+      "ticker": "",
+      "exchange": "NSE/BSE",
+      "sector": "mainboard",
+      "industry": "",
+      "country": "IN",
+      "status": "listed",
+      "openDate": "",
+      "closeDate": "",
+      "listingDate": "2024-01-03",
+      "description": "HRH Next - Listed on 2024-01-03",
+      "about": "",
+      "priceBandHigh": 0,
+      "priceBandLow": 0,
+      "lotSize": 0,
+      "issueSize": "",
+      "marketCap": 0,
+      "gmp": 0,
+      "gmpPercent": 0,
+      "subscriptionStatus": "",
+      "currency": "INR",
+      "source": "screener.in",
+      "source_url": "https://www.screener.in/company/HRHNEXT/",
+      "source_category": "below_price",
+      "fiscalMetrics": {
+        "ipoPrice": "",
+        "currentPrice": null,
+        "exDate": "",
+        "rightsRatio": "",
+        "rightsPrice": ""
+      },
+      "currentPrice": 0,
+      "percentChange": 0
+    },
+    {
       "id": "screener-below_price-aik-pipes-poly",
       "name": "Aik Pipes & Poly",
       "ticker": "",
@@ -64411,6 +65248,42 @@
       "currency": "INR",
       "source": "screener.in",
       "source_url": "https://www.screener.in/company/GRAPHISAD/consolidated/",
+      "source_category": "below_price",
+      "fiscalMetrics": {
+        "ipoPrice": "",
+        "currentPrice": null,
+        "exDate": "",
+        "rightsRatio": "",
+        "rightsPrice": ""
+      },
+      "currentPrice": 0,
+      "percentChange": 0
+    },
+    {
+      "id": "screener-below_price-konstelec-engg",
+      "name": "Konstelec Engg.",
+      "ticker": "",
+      "exchange": "NSE/BSE",
+      "sector": "mainboard",
+      "industry": "",
+      "country": "IN",
+      "status": "listed",
+      "openDate": "",
+      "closeDate": "",
+      "listingDate": "2024-01-30",
+      "description": "Konstelec Engg. - Listed on 2024-01-30",
+      "about": "",
+      "priceBandHigh": 0,
+      "priceBandLow": 0,
+      "lotSize": 0,
+      "issueSize": "",
+      "marketCap": 0,
+      "gmp": 0,
+      "gmpPercent": 0,
+      "subscriptionStatus": "",
+      "currency": "INR",
+      "source": "screener.in",
+      "source_url": "https://www.screener.in/company/KONSTELEC/consolidated/",
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "",
@@ -64639,6 +65512,42 @@
       "percentChange": 0
     },
     {
+      "id": "screener-below_price-hrh-next",
+      "name": "HRH Next",
+      "ticker": "",
+      "exchange": "NSE/BSE",
+      "sector": "mainboard",
+      "industry": "",
+      "country": "IN",
+      "status": "listed",
+      "openDate": "",
+      "closeDate": "",
+      "listingDate": "2024-01-03",
+      "description": "HRH Next - Listed on 2024-01-03",
+      "about": "",
+      "priceBandHigh": 0,
+      "priceBandLow": 0,
+      "lotSize": 0,
+      "issueSize": "",
+      "marketCap": 0,
+      "gmp": 0,
+      "gmpPercent": 0,
+      "subscriptionStatus": "",
+      "currency": "INR",
+      "source": "screener.in",
+      "source_url": "https://www.screener.in/company/HRHNEXT/",
+      "source_category": "below_price",
+      "fiscalMetrics": {
+        "ipoPrice": "",
+        "currentPrice": null,
+        "exDate": "",
+        "rightsRatio": "",
+        "rightsPrice": ""
+      },
+      "currentPrice": 0,
+      "percentChange": 0
+    },
+    {
       "id": "screener-below_price-aik-pipes-poly",
       "name": "Aik Pipes & Poly",
       "ticker": "",
@@ -65095,6 +66004,42 @@
       "currency": "INR",
       "source": "screener.in",
       "source_url": "https://www.screener.in/company/GRAPHISAD/consolidated/",
+      "source_category": "below_price",
+      "fiscalMetrics": {
+        "ipoPrice": "",
+        "currentPrice": null,
+        "exDate": "",
+        "rightsRatio": "",
+        "rightsPrice": ""
+      },
+      "currentPrice": 0,
+      "percentChange": 0
+    },
+    {
+      "id": "screener-below_price-konstelec-engg",
+      "name": "Konstelec Engg.",
+      "ticker": "",
+      "exchange": "NSE/BSE",
+      "sector": "mainboard",
+      "industry": "",
+      "country": "IN",
+      "status": "listed",
+      "openDate": "",
+      "closeDate": "",
+      "listingDate": "2024-01-30",
+      "description": "Konstelec Engg. - Listed on 2024-01-30",
+      "about": "",
+      "priceBandHigh": 0,
+      "priceBandLow": 0,
+      "lotSize": 0,
+      "issueSize": "",
+      "marketCap": 0,
+      "gmp": 0,
+      "gmpPercent": 0,
+      "subscriptionStatus": "",
+      "currency": "INR",
+      "source": "screener.in",
+      "source_url": "https://www.screener.in/company/KONSTELEC/consolidated/",
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "",
@@ -65323,6 +66268,42 @@
       "percentChange": 0
     },
     {
+      "id": "screener-below_price-hrh-next",
+      "name": "HRH Next",
+      "ticker": "",
+      "exchange": "NSE/BSE",
+      "sector": "mainboard",
+      "industry": "",
+      "country": "IN",
+      "status": "listed",
+      "openDate": "",
+      "closeDate": "",
+      "listingDate": "2024-01-03",
+      "description": "HRH Next - Listed on 2024-01-03",
+      "about": "",
+      "priceBandHigh": 0,
+      "priceBandLow": 0,
+      "lotSize": 0,
+      "issueSize": "",
+      "marketCap": 0,
+      "gmp": 0,
+      "gmpPercent": 0,
+      "subscriptionStatus": "",
+      "currency": "INR",
+      "source": "screener.in",
+      "source_url": "https://www.screener.in/company/HRHNEXT/",
+      "source_category": "below_price",
+      "fiscalMetrics": {
+        "ipoPrice": "",
+        "currentPrice": null,
+        "exDate": "",
+        "rightsRatio": "",
+        "rightsPrice": ""
+      },
+      "currentPrice": 0,
+      "percentChange": 0
+    },
+    {
       "id": "screener-below_price-aik-pipes-poly",
       "name": "Aik Pipes & Poly",
       "ticker": "",
@@ -65779,6 +66760,42 @@
       "currency": "INR",
       "source": "screener.in",
       "source_url": "https://www.screener.in/company/GRAPHISAD/consolidated/",
+      "source_category": "below_price",
+      "fiscalMetrics": {
+        "ipoPrice": "",
+        "currentPrice": null,
+        "exDate": "",
+        "rightsRatio": "",
+        "rightsPrice": ""
+      },
+      "currentPrice": 0,
+      "percentChange": 0
+    },
+    {
+      "id": "screener-below_price-konstelec-engg",
+      "name": "Konstelec Engg.",
+      "ticker": "",
+      "exchange": "NSE/BSE",
+      "sector": "mainboard",
+      "industry": "",
+      "country": "IN",
+      "status": "listed",
+      "openDate": "",
+      "closeDate": "",
+      "listingDate": "2024-01-30",
+      "description": "Konstelec Engg. - Listed on 2024-01-30",
+      "about": "",
+      "priceBandHigh": 0,
+      "priceBandLow": 0,
+      "lotSize": 0,
+      "issueSize": "",
+      "marketCap": 0,
+      "gmp": 0,
+      "gmpPercent": 0,
+      "subscriptionStatus": "",
+      "currency": "INR",
+      "source": "screener.in",
+      "source_url": "https://www.screener.in/company/KONSTELEC/consolidated/",
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "",
@@ -66007,6 +67024,42 @@
       "percentChange": 0
     },
     {
+      "id": "screener-below_price-hrh-next",
+      "name": "HRH Next",
+      "ticker": "",
+      "exchange": "NSE/BSE",
+      "sector": "mainboard",
+      "industry": "",
+      "country": "IN",
+      "status": "listed",
+      "openDate": "",
+      "closeDate": "",
+      "listingDate": "2024-01-03",
+      "description": "HRH Next - Listed on 2024-01-03",
+      "about": "",
+      "priceBandHigh": 0,
+      "priceBandLow": 0,
+      "lotSize": 0,
+      "issueSize": "",
+      "marketCap": 0,
+      "gmp": 0,
+      "gmpPercent": 0,
+      "subscriptionStatus": "",
+      "currency": "INR",
+      "source": "screener.in",
+      "source_url": "https://www.screener.in/company/HRHNEXT/",
+      "source_category": "below_price",
+      "fiscalMetrics": {
+        "ipoPrice": "",
+        "currentPrice": null,
+        "exDate": "",
+        "rightsRatio": "",
+        "rightsPrice": ""
+      },
+      "currentPrice": 0,
+      "percentChange": 0
+    },
+    {
       "id": "screener-below_price-aik-pipes-poly",
       "name": "Aik Pipes & Poly",
       "ticker": "",
@@ -66463,6 +67516,42 @@
       "currency": "INR",
       "source": "screener.in",
       "source_url": "https://www.screener.in/company/GRAPHISAD/consolidated/",
+      "source_category": "below_price",
+      "fiscalMetrics": {
+        "ipoPrice": "",
+        "currentPrice": null,
+        "exDate": "",
+        "rightsRatio": "",
+        "rightsPrice": ""
+      },
+      "currentPrice": 0,
+      "percentChange": 0
+    },
+    {
+      "id": "screener-below_price-konstelec-engg",
+      "name": "Konstelec Engg.",
+      "ticker": "",
+      "exchange": "NSE/BSE",
+      "sector": "mainboard",
+      "industry": "",
+      "country": "IN",
+      "status": "listed",
+      "openDate": "",
+      "closeDate": "",
+      "listingDate": "2024-01-30",
+      "description": "Konstelec Engg. - Listed on 2024-01-30",
+      "about": "",
+      "priceBandHigh": 0,
+      "priceBandLow": 0,
+      "lotSize": 0,
+      "issueSize": "",
+      "marketCap": 0,
+      "gmp": 0,
+      "gmpPercent": 0,
+      "subscriptionStatus": "",
+      "currency": "INR",
+      "source": "screener.in",
+      "source_url": "https://www.screener.in/company/KONSTELEC/consolidated/",
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "",
@@ -66691,6 +67780,42 @@
       "percentChange": 0
     },
     {
+      "id": "screener-below_price-hrh-next",
+      "name": "HRH Next",
+      "ticker": "",
+      "exchange": "NSE/BSE",
+      "sector": "mainboard",
+      "industry": "",
+      "country": "IN",
+      "status": "listed",
+      "openDate": "",
+      "closeDate": "",
+      "listingDate": "2024-01-03",
+      "description": "HRH Next - Listed on 2024-01-03",
+      "about": "",
+      "priceBandHigh": 0,
+      "priceBandLow": 0,
+      "lotSize": 0,
+      "issueSize": "",
+      "marketCap": 0,
+      "gmp": 0,
+      "gmpPercent": 0,
+      "subscriptionStatus": "",
+      "currency": "INR",
+      "source": "screener.in",
+      "source_url": "https://www.screener.in/company/HRHNEXT/",
+      "source_category": "below_price",
+      "fiscalMetrics": {
+        "ipoPrice": "",
+        "currentPrice": null,
+        "exDate": "",
+        "rightsRatio": "",
+        "rightsPrice": ""
+      },
+      "currentPrice": 0,
+      "percentChange": 0
+    },
+    {
       "id": "screener-below_price-aik-pipes-poly",
       "name": "Aik Pipes & Poly",
       "ticker": "",
@@ -67147,6 +68272,42 @@
       "currency": "INR",
       "source": "screener.in",
       "source_url": "https://www.screener.in/company/GRAPHISAD/consolidated/",
+      "source_category": "below_price",
+      "fiscalMetrics": {
+        "ipoPrice": "",
+        "currentPrice": null,
+        "exDate": "",
+        "rightsRatio": "",
+        "rightsPrice": ""
+      },
+      "currentPrice": 0,
+      "percentChange": 0
+    },
+    {
+      "id": "screener-below_price-konstelec-engg",
+      "name": "Konstelec Engg.",
+      "ticker": "",
+      "exchange": "NSE/BSE",
+      "sector": "mainboard",
+      "industry": "",
+      "country": "IN",
+      "status": "listed",
+      "openDate": "",
+      "closeDate": "",
+      "listingDate": "2024-01-30",
+      "description": "Konstelec Engg. - Listed on 2024-01-30",
+      "about": "",
+      "priceBandHigh": 0,
+      "priceBandLow": 0,
+      "lotSize": 0,
+      "issueSize": "",
+      "marketCap": 0,
+      "gmp": 0,
+      "gmpPercent": 0,
+      "subscriptionStatus": "",
+      "currency": "INR",
+      "source": "screener.in",
+      "source_url": "https://www.screener.in/company/KONSTELEC/consolidated/",
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "",
@@ -67375,6 +68536,42 @@
       "percentChange": 0
     },
     {
+      "id": "screener-below_price-hrh-next",
+      "name": "HRH Next",
+      "ticker": "",
+      "exchange": "NSE/BSE",
+      "sector": "mainboard",
+      "industry": "",
+      "country": "IN",
+      "status": "listed",
+      "openDate": "",
+      "closeDate": "",
+      "listingDate": "2024-01-03",
+      "description": "HRH Next - Listed on 2024-01-03",
+      "about": "",
+      "priceBandHigh": 0,
+      "priceBandLow": 0,
+      "lotSize": 0,
+      "issueSize": "",
+      "marketCap": 0,
+      "gmp": 0,
+      "gmpPercent": 0,
+      "subscriptionStatus": "",
+      "currency": "INR",
+      "source": "screener.in",
+      "source_url": "https://www.screener.in/company/HRHNEXT/",
+      "source_category": "below_price",
+      "fiscalMetrics": {
+        "ipoPrice": "",
+        "currentPrice": null,
+        "exDate": "",
+        "rightsRatio": "",
+        "rightsPrice": ""
+      },
+      "currentPrice": 0,
+      "percentChange": 0
+    },
+    {
       "id": "screener-below_price-aik-pipes-poly",
       "name": "Aik Pipes & Poly",
       "ticker": "",
@@ -67831,6 +69028,42 @@
       "currency": "INR",
       "source": "screener.in",
       "source_url": "https://www.screener.in/company/GRAPHISAD/consolidated/",
+      "source_category": "below_price",
+      "fiscalMetrics": {
+        "ipoPrice": "",
+        "currentPrice": null,
+        "exDate": "",
+        "rightsRatio": "",
+        "rightsPrice": ""
+      },
+      "currentPrice": 0,
+      "percentChange": 0
+    },
+    {
+      "id": "screener-below_price-konstelec-engg",
+      "name": "Konstelec Engg.",
+      "ticker": "",
+      "exchange": "NSE/BSE",
+      "sector": "mainboard",
+      "industry": "",
+      "country": "IN",
+      "status": "listed",
+      "openDate": "",
+      "closeDate": "",
+      "listingDate": "2024-01-30",
+      "description": "Konstelec Engg. - Listed on 2024-01-30",
+      "about": "",
+      "priceBandHigh": 0,
+      "priceBandLow": 0,
+      "lotSize": 0,
+      "issueSize": "",
+      "marketCap": 0,
+      "gmp": 0,
+      "gmpPercent": 0,
+      "subscriptionStatus": "",
+      "currency": "INR",
+      "source": "screener.in",
+      "source_url": "https://www.screener.in/company/KONSTELEC/consolidated/",
       "source_category": "below_price",
       "fiscalMetrics": {
         "ipoPrice": "",
@@ -68059,6 +69292,42 @@
       "percentChange": 0
     },
     {
+      "id": "screener-below_price-hrh-next",
+      "name": "HRH Next",
+      "ticker": "",
+      "exchange": "NSE/BSE",
+      "sector": "mainboard",
+      "industry": "",
+      "country": "IN",
+      "status": "listed",
+      "openDate": "",
+      "closeDate": "",
+      "listingDate": "2024-01-03",
+      "description": "HRH Next - Listed on 2024-01-03",
+      "about": "",
+      "priceBandHigh": 0,
+      "priceBandLow": 0,
+      "lotSize": 0,
+      "issueSize": "",
+      "marketCap": 0,
+      "gmp": 0,
+      "gmpPercent": 0,
+      "subscriptionStatus": "",
+      "currency": "INR",
+      "source": "screener.in",
+      "source_url": "https://www.screener.in/company/HRHNEXT/",
+      "source_category": "below_price",
+      "fiscalMetrics": {
+        "ipoPrice": "",
+        "currentPrice": null,
+        "exDate": "",
+        "rightsRatio": "",
+        "rightsPrice": ""
+      },
+      "currentPrice": 0,
+      "percentChange": 0
+    },
+    {
       "id": "screener-below_price-aik-pipes-poly",
       "name": "Aik Pipes & Poly",
       "ticker": "",
@@ -68524,6 +69793,78 @@
         "rightsPrice": ""
       },
       "currentPrice": 0,
+      "percentChange": 0
+    },
+    {
+      "id": "screener-rights-womancart",
+      "name": "Womancart",
+      "ticker": "",
+      "exchange": "NSE/BSE",
+      "sector": "mainboard",
+      "industry": "",
+      "country": "IN",
+      "status": "rights",
+      "openDate": "",
+      "closeDate": "",
+      "listingDate": "",
+      "description": "Womancart - Listed on N/A",
+      "about": "",
+      "priceBandHigh": 0,
+      "priceBandLow": 0,
+      "lotSize": 0,
+      "issueSize": "",
+      "marketCap": 0,
+      "gmp": 0,
+      "gmpPercent": 0,
+      "subscriptionStatus": "",
+      "currency": "INR",
+      "source": "screener.in",
+      "source_url": "https://www.screener.in/company/WOMANCART/consolidated/",
+      "source_category": "rights",
+      "fiscalMetrics": {
+        "ipoPrice": "",
+        "currentPrice": "116.65",
+        "exDate": "2026-12-09",
+        "rightsRatio": "97:1000",
+        "rightsPrice": "150.00"
+      },
+      "currentPrice": 116.65,
+      "percentChange": 0
+    },
+    {
+      "id": "screener-rights-omega-ag-seeds",
+      "name": "Omega Ag Seeds",
+      "ticker": "",
+      "exchange": "NSE/BSE",
+      "sector": "mainboard",
+      "industry": "",
+      "country": "IN",
+      "status": "rights",
+      "openDate": "",
+      "closeDate": "",
+      "listingDate": "",
+      "description": "Omega Ag Seeds - Listed on N/A",
+      "about": "",
+      "priceBandHigh": 0,
+      "priceBandLow": 0,
+      "lotSize": 0,
+      "issueSize": "",
+      "marketCap": 0,
+      "gmp": 0,
+      "gmpPercent": 0,
+      "subscriptionStatus": "",
+      "currency": "INR",
+      "source": "screener.in",
+      "source_url": "https://www.screener.in/company/519479/",
+      "source_category": "rights",
+      "fiscalMetrics": {
+        "ipoPrice": "",
+        "currentPrice": "7.92",
+        "exDate": "2026-12-11",
+        "rightsRatio": "1:1",
+        "rightsPrice": "10.00"
+      },
+      "currentPrice": 7.92,
       "percentChange": 0
     }
   ]

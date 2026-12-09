@@ -1,33 +1,5 @@
 [
   {
-    "name": "Travelstack Tech",
-    "status": "upcoming",
-    "source_category": "upcoming",
-    "listingDate": "₹166–175",
-    "marketCap": 0
-  },
-  {
-    "name": "Tmc Transformers India",
-    "status": "upcoming",
-    "source_category": "upcoming",
-    "listingDate": "₹611–642",
-    "marketCap": 0
-  },
-  {
-    "name": "Shree Balajee Tapes & Packaging",
-    "status": "upcoming",
-    "source_category": "upcoming",
-    "listingDate": "₹114",
-    "marketCap": 0
-  },
-  {
-    "name": "Integris Medtech",
-    "status": "upcoming",
-    "source_category": "upcoming",
-    "listingDate": "₹450–473",
-    "marketCap": 0
-  },
-  {
     "name": "Shreyas",
     "status": "upcoming",
     "source_category": "upcoming",
@@ -84,17 +56,17 @@
     "marketCap": 0
   },
   {
-    "name": "Veritas Finance",
-    "status": "upcoming",
-    "source_category": "upcoming",
-    "listingDate": "₹333–351",
-    "marketCap": 0
-  },
-  {
     "name": "Aditya Creative Ornaments",
     "status": "upcoming",
     "source_category": "upcoming",
     "listingDate": "₹101–106",
+    "marketCap": 0
+  },
+  {
+    "name": "Veritas Finance",
+    "status": "upcoming",
+    "source_category": "upcoming",
+    "listingDate": "₹333–351",
     "marketCap": 0
   },
   {
@@ -131,6 +103,41 @@
     "source_category": "upcoming",
     "listingDate": "-",
     "marketCap": 0
+  },
+  {
+    "name": "Govindah Nutrition",
+    "status": "upcoming",
+    "source_category": "upcoming",
+    "listingDate": "-",
+    "marketCap": 0
+  },
+  {
+    "name": "Shreyas",
+    "status": "listed",
+    "source_category": "recent",
+    "listingDate": "2026-12-14",
+    "marketCap": 144.0
+  },
+  {
+    "name": "Gujarat Victory Forgings",
+    "status": "listed",
+    "source_category": "recent",
+    "listingDate": "2026-12-14",
+    "marketCap": 1124.0
+  },
+  {
+    "name": "Yogiraj Powertech",
+    "status": "listed",
+    "source_category": "recent",
+    "listingDate": "2026-12-14",
+    "marketCap": 179.0
+  },
+  {
+    "name": "Cloud Interiors",
+    "status": "listed",
+    "source_category": "recent",
+    "listingDate": "2026-12-14",
+    "marketCap": 120.0
   },
   {
     "name": "Integris Medtech",
@@ -192,14 +199,14 @@
     "name": "A J Packaging",
     "status": "listed",
     "source_category": "recent",
-    "listingDate": "2026-12-08",
+    "listingDate": "yesterday",
     "marketCap": 189.0
   },
   {
     "name": "Matangi Rubber",
     "status": "listed",
     "source_category": "recent",
-    "listingDate": "2026-12-08",
+    "listingDate": "yesterday",
     "marketCap": 492.0
   },
   {
@@ -7105,32 +7112,11 @@
     "marketCap": 0
   },
   {
-    "name": "Owais Metal",
+    "name": "Swara Baby Produts",
     "status": "listed",
-    "source_category": "recent",
-    "listingDate": "2024-03-04",
-    "marketCap": 0
-  },
-  {
-    "name": "Sadhav Shipping",
-    "status": "listed",
-    "source_category": "recent",
-    "listingDate": "2024-03-01",
-    "marketCap": 0
-  },
-  {
-    "name": "GPT Healthcare",
-    "status": "listed",
-    "source_category": "recent",
-    "listingDate": "2024-02-29",
-    "marketCap": 0
-  },
-  {
-    "name": "Juniper Hotels",
-    "status": "listed",
-    "source_category": "recent",
-    "listingDate": "2024-02-28",
-    "marketCap": 0
+    "source_category": "below_price",
+    "listingDate": "2026-12-09",
+    "marketCap": 3212.0
   },
   {
     "name": "Airpro Technology India",
@@ -7140,25 +7126,11 @@
     "marketCap": 124.0
   },
   {
-    "name": "Foodlink F&B",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2026-12-03",
-    "marketCap": 1191.0
-  },
-  {
     "name": "Shree Siddhivinayak Greentech",
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2026-12-02",
     "marketCap": 268.0
-  },
-  {
-    "name": "Mahanadi Coalfld",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2026-11-27",
-    "marketCap": 90010.0
   },
   {
     "name": "Crystal Crop",
@@ -7187,6 +7159,13 @@
     "source_category": "below_price",
     "listingDate": "2026-11-06",
     "marketCap": 200.0
+  },
+  {
+    "name": "Bombay Coated",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2026-11-05",
+    "marketCap": 515.0
   },
   {
     "name": "M. K. Sons Fine",
@@ -7413,6 +7392,13 @@
     "marketCap": 120.0
   },
   {
+    "name": "Pooja Logistics",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2026-09-30",
+    "marketCap": 164.0
+  },
+  {
     "name": "Elevate Campuses",
     "status": "listed",
     "source_category": "below_price",
@@ -7474,13 +7460,6 @@
     "source_category": "below_price",
     "listingDate": "2026-09-21",
     "marketCap": 65.0
-  },
-  {
-    "name": "Injecto Polymers",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2026-09-21",
-    "marketCap": 208.0
   },
   {
     "name": "Panchatv Bharat",
@@ -7798,13 +7777,6 @@
     "marketCap": 3004.0
   },
   {
-    "name": "Kratikal Tech",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2026-07-07",
-    "marketCap": 150.0
-  },
-  {
     "name": "Seemax Resources",
     "status": "listed",
     "source_category": "below_price",
@@ -7978,6 +7950,13 @@
     "source_category": "below_price",
     "listingDate": "2026-04-17",
     "marketCap": 599.0
+  },
+  {
+    "name": "Emiac Technologies",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2026-04-13",
+    "marketCap": 120.0
   },
   {
     "name": "Safety Controls",
@@ -8169,6 +8148,13 @@
     "marketCap": 173.0
   },
   {
+    "name": "Ashwini Contain.",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2025-12-19",
+    "marketCap": 213.0
+  },
+  {
     "name": "Exim Routes",
     "status": "listed",
     "source_category": "below_price",
@@ -8218,13 +8204,6 @@
     "marketCap": 150.0
   },
   {
-    "name": "Prodocs Solution",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2025-12-15",
-    "marketCap": 97.0
-  },
-  {
     "name": "Methodhub Software",
     "status": "listed",
     "source_category": "below_price",
@@ -8264,14 +8243,14 @@
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2025-12-09",
-    "marketCap": 168.0
+    "marketCap": 0
   },
   {
     "name": "Helloji Holidays",
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2025-12-09",
-    "marketCap": 40.0
+    "marketCap": 0
   },
   {
     "name": "Ravelcare",
@@ -8456,6 +8435,13 @@
     "marketCap": 0
   },
   {
+    "name": "Sunsky Logistics",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2025-10-08",
+    "marketCap": 0
+  },
+  {
     "name": "Chiraharit",
     "status": "listed",
     "source_category": "below_price",
@@ -8582,6 +8568,13 @@
     "marketCap": 0
   },
   {
+    "name": "EPack PrefabTech",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2025-10-01",
+    "marketCap": 0
+  },
+  {
     "name": "BMW Ventures",
     "status": "listed",
     "source_category": "below_price",
@@ -8667,13 +8660,6 @@
   },
   {
     "name": "JD Cables",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2025-09-25",
-    "marketCap": 0
-  },
-  {
-    "name": "Ivalue Infosolut",
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2025-09-25",
@@ -9751,13 +9737,6 @@
     "marketCap": 0
   },
   {
-    "name": "Niva Bupa Health",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-11-14",
-    "marketCap": 0
-  },
-  {
     "name": "Swiggy",
     "status": "listed",
     "source_category": "below_price",
@@ -9888,13 +9867,6 @@
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2024-10-03",
-    "marketCap": 0
-  },
-  {
-    "name": "WOL 3D India",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-09-30",
     "marketCap": 0
   },
   {
@@ -10241,6 +10213,13 @@
     "marketCap": 0
   },
   {
+    "name": "Aelea Commoditi.",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-07-22",
+    "marketCap": 0
+  },
+  {
     "name": "Three M Paper",
     "status": "listed",
     "source_category": "below_price",
@@ -10504,6 +10483,13 @@
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2024-04-26",
+    "marketCap": 0
+  },
+  {
+    "name": "Ramdevbaba Sol.",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-04-23",
     "marketCap": 0
   },
   {
@@ -10850,6 +10836,13 @@
     "marketCap": 0
   },
   {
+    "name": "HRH Next",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-03",
+    "marketCap": 0
+  },
+  {
     "name": "Aik Pipes & Poly",
     "status": "listed",
     "source_category": "below_price",
@@ -10938,6 +10931,13 @@
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2023-12-13",
+    "marketCap": 0
+  },
+  {
+    "name": "Konstelec Engg.",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-30",
     "marketCap": 0
   },
   {
@@ -10983,6 +10983,13 @@
     "marketCap": 0
   },
   {
+    "name": "HRH Next",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-03",
+    "marketCap": 0
+  },
+  {
     "name": "Aik Pipes & Poly",
     "status": "listed",
     "source_category": "below_price",
@@ -11071,6 +11078,13 @@
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2023-12-13",
+    "marketCap": 0
+  },
+  {
+    "name": "Konstelec Engg.",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-30",
     "marketCap": 0
   },
   {
@@ -11116,6 +11130,13 @@
     "marketCap": 0
   },
   {
+    "name": "HRH Next",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-03",
+    "marketCap": 0
+  },
+  {
     "name": "Aik Pipes & Poly",
     "status": "listed",
     "source_category": "below_price",
@@ -11204,6 +11225,13 @@
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2023-12-13",
+    "marketCap": 0
+  },
+  {
+    "name": "Konstelec Engg.",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-30",
     "marketCap": 0
   },
   {
@@ -11249,6 +11277,13 @@
     "marketCap": 0
   },
   {
+    "name": "HRH Next",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-03",
+    "marketCap": 0
+  },
+  {
     "name": "Aik Pipes & Poly",
     "status": "listed",
     "source_category": "below_price",
@@ -11337,6 +11372,13 @@
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2023-12-13",
+    "marketCap": 0
+  },
+  {
+    "name": "Konstelec Engg.",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-30",
     "marketCap": 0
   },
   {
@@ -11382,6 +11424,13 @@
     "marketCap": 0
   },
   {
+    "name": "HRH Next",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-03",
+    "marketCap": 0
+  },
+  {
     "name": "Aik Pipes & Poly",
     "status": "listed",
     "source_category": "below_price",
@@ -11470,6 +11519,13 @@
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2023-12-13",
+    "marketCap": 0
+  },
+  {
+    "name": "Konstelec Engg.",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-30",
     "marketCap": 0
   },
   {
@@ -11515,6 +11571,13 @@
     "marketCap": 0
   },
   {
+    "name": "HRH Next",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-03",
+    "marketCap": 0
+  },
+  {
     "name": "Aik Pipes & Poly",
     "status": "listed",
     "source_category": "below_price",
@@ -11603,6 +11666,13 @@
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2023-12-13",
+    "marketCap": 0
+  },
+  {
+    "name": "Konstelec Engg.",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-30",
     "marketCap": 0
   },
   {
@@ -11648,6 +11718,13 @@
     "marketCap": 0
   },
   {
+    "name": "HRH Next",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-03",
+    "marketCap": 0
+  },
+  {
     "name": "Aik Pipes & Poly",
     "status": "listed",
     "source_category": "below_price",
@@ -11736,6 +11813,13 @@
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2023-12-13",
+    "marketCap": 0
+  },
+  {
+    "name": "Konstelec Engg.",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-30",
     "marketCap": 0
   },
   {
@@ -11781,6 +11865,13 @@
     "marketCap": 0
   },
   {
+    "name": "HRH Next",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-03",
+    "marketCap": 0
+  },
+  {
     "name": "Aik Pipes & Poly",
     "status": "listed",
     "source_category": "below_price",
@@ -11869,6 +11960,13 @@
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2023-12-13",
+    "marketCap": 0
+  },
+  {
+    "name": "Konstelec Engg.",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-30",
     "marketCap": 0
   },
   {
@@ -11914,6 +12012,13 @@
     "marketCap": 0
   },
   {
+    "name": "HRH Next",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-03",
+    "marketCap": 0
+  },
+  {
     "name": "Aik Pipes & Poly",
     "status": "listed",
     "source_category": "below_price",
@@ -12002,6 +12107,13 @@
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2023-12-13",
+    "marketCap": 0
+  },
+  {
+    "name": "Konstelec Engg.",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-30",
     "marketCap": 0
   },
   {
@@ -12047,6 +12159,13 @@
     "marketCap": 0
   },
   {
+    "name": "HRH Next",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-03",
+    "marketCap": 0
+  },
+  {
     "name": "Aik Pipes & Poly",
     "status": "listed",
     "source_category": "below_price",
@@ -12135,6 +12254,13 @@
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2023-12-13",
+    "marketCap": 0
+  },
+  {
+    "name": "Konstelec Engg.",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-30",
     "marketCap": 0
   },
   {
@@ -12180,6 +12306,13 @@
     "marketCap": 0
   },
   {
+    "name": "HRH Next",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-03",
+    "marketCap": 0
+  },
+  {
     "name": "Aik Pipes & Poly",
     "status": "listed",
     "source_category": "below_price",
@@ -12268,6 +12401,13 @@
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2023-12-13",
+    "marketCap": 0
+  },
+  {
+    "name": "Konstelec Engg.",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-30",
     "marketCap": 0
   },
   {
@@ -12313,6 +12453,13 @@
     "marketCap": 0
   },
   {
+    "name": "HRH Next",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-03",
+    "marketCap": 0
+  },
+  {
     "name": "Aik Pipes & Poly",
     "status": "listed",
     "source_category": "below_price",
@@ -12401,6 +12548,13 @@
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2023-12-13",
+    "marketCap": 0
+  },
+  {
+    "name": "Konstelec Engg.",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-30",
     "marketCap": 0
   },
   {
@@ -12446,6 +12600,13 @@
     "marketCap": 0
   },
   {
+    "name": "HRH Next",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-03",
+    "marketCap": 0
+  },
+  {
     "name": "Aik Pipes & Poly",
     "status": "listed",
     "source_category": "below_price",
@@ -12534,6 +12695,13 @@
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2023-12-13",
+    "marketCap": 0
+  },
+  {
+    "name": "Konstelec Engg.",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-30",
     "marketCap": 0
   },
   {
@@ -12579,6 +12747,13 @@
     "marketCap": 0
   },
   {
+    "name": "HRH Next",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-03",
+    "marketCap": 0
+  },
+  {
     "name": "Aik Pipes & Poly",
     "status": "listed",
     "source_category": "below_price",
@@ -12667,6 +12842,13 @@
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2023-12-13",
+    "marketCap": 0
+  },
+  {
+    "name": "Konstelec Engg.",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-30",
     "marketCap": 0
   },
   {
@@ -12712,6 +12894,13 @@
     "marketCap": 0
   },
   {
+    "name": "HRH Next",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-03",
+    "marketCap": 0
+  },
+  {
     "name": "Aik Pipes & Poly",
     "status": "listed",
     "source_category": "below_price",
@@ -12800,6 +12989,13 @@
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2023-12-13",
+    "marketCap": 0
+  },
+  {
+    "name": "Konstelec Engg.",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-30",
     "marketCap": 0
   },
   {
@@ -12845,6 +13041,13 @@
     "marketCap": 0
   },
   {
+    "name": "HRH Next",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-03",
+    "marketCap": 0
+  },
+  {
     "name": "Aik Pipes & Poly",
     "status": "listed",
     "source_category": "below_price",
@@ -12933,6 +13136,13 @@
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2023-12-13",
+    "marketCap": 0
+  },
+  {
+    "name": "Konstelec Engg.",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-30",
     "marketCap": 0
   },
   {
@@ -12978,6 +13188,13 @@
     "marketCap": 0
   },
   {
+    "name": "HRH Next",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-03",
+    "marketCap": 0
+  },
+  {
     "name": "Aik Pipes & Poly",
     "status": "listed",
     "source_category": "below_price",
@@ -13066,6 +13283,13 @@
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2023-12-13",
+    "marketCap": 0
+  },
+  {
+    "name": "Konstelec Engg.",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-30",
     "marketCap": 0
   },
   {
@@ -13111,6 +13335,13 @@
     "marketCap": 0
   },
   {
+    "name": "HRH Next",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-03",
+    "marketCap": 0
+  },
+  {
     "name": "Aik Pipes & Poly",
     "status": "listed",
     "source_category": "below_price",
@@ -13199,6 +13430,13 @@
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2023-12-13",
+    "marketCap": 0
+  },
+  {
+    "name": "Konstelec Engg.",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-30",
     "marketCap": 0
   },
   {
@@ -13244,6 +13482,13 @@
     "marketCap": 0
   },
   {
+    "name": "HRH Next",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-03",
+    "marketCap": 0
+  },
+  {
     "name": "Aik Pipes & Poly",
     "status": "listed",
     "source_category": "below_price",
@@ -13332,6 +13577,20 @@
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2023-12-13",
+    "marketCap": 0
+  },
+  {
+    "name": "Womancart",
+    "status": "rights",
+    "source_category": "rights",
+    "listingDate": "",
+    "marketCap": 0
+  },
+  {
+    "name": "Omega Ag Seeds",
+    "status": "rights",
+    "source_category": "rights",
+    "listingDate": "",
     "marketCap": 0
   }
 ]
