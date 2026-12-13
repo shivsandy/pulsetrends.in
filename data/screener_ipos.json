@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T17:57:26.208313+00:00",
+  "last_updated": "2026-12-13T17:18:01.673116+00:00",
   "source": "screener.in",
   "count": 1638,
   "ipos": [
@@ -456,11 +456,11 @@
       "subscriptionStatus": "",
       "currency": "INR",
       "source": "screener.in",
-      "source_url": "https://www.screener.in/company/id/1286349/",
+      "source_url": "https://www.screener.in/company/id/1286349/consolidated/",
       "source_category": "upcoming",
       "fiscalMetrics": {
         "pe": null,
-        "roce": null
+        "roce": "0.0"
       },
       "currentPrice": 0,
       "percentChange": 0
@@ -489,11 +489,11 @@
       "subscriptionStatus": "",
       "currency": "INR",
       "source": "screener.in",
-      "source_url": "https://www.screener.in/company/id/1286350/",
+      "source_url": "https://www.screener.in/company/id/1286350/consolidated/",
       "source_category": "upcoming",
       "fiscalMetrics": {
         "pe": null,
-        "roce": null
+        "roce": "0.0"
       },
       "currentPrice": 0,
       "percentChange": 0
@@ -526,7 +526,7 @@
       "source_category": "upcoming",
       "fiscalMetrics": {
         "pe": null,
-        "roce": "68.8"
+        "roce": "0.0"
       },
       "currentPrice": 0,
       "percentChange": 0
@@ -902,8 +902,8 @@
       "status": "listed",
       "openDate": "",
       "closeDate": "",
-      "listingDate": "yesterday",
-      "description": "Integris Medtech - Listed on yesterday",
+      "listingDate": "2026-12-11",
+      "description": "Integris Medtech - Listed on 2026-12-11",
       "about": "",
       "priceBandHigh": 473.0,
       "priceBandLow": 473.0,
@@ -938,8 +938,8 @@
       "status": "listed",
       "openDate": "",
       "closeDate": "",
-      "listingDate": "yesterday",
-      "description": "Travelstack Tech - Listed on yesterday",
+      "listingDate": "2026-12-11",
+      "description": "Travelstack Tech - Listed on 2026-12-11",
       "about": "",
       "priceBandHigh": 175.0,
       "priceBandLow": 175.0,
@@ -974,8 +974,8 @@
       "status": "listed",
       "openDate": "",
       "closeDate": "",
-      "listingDate": "yesterday",
-      "description": "Tmc Transformers India - Listed on yesterday",
+      "listingDate": "2026-12-11",
+      "description": "Tmc Transformers India - Listed on 2026-12-11",
       "about": "",
       "priceBandHigh": 642.0,
       "priceBandLow": 642.0,
@@ -1010,8 +1010,8 @@
       "status": "listed",
       "openDate": "",
       "closeDate": "",
-      "listingDate": "yesterday",
-      "description": "Shree Balajee Tapes & Packaging - Listed on yesterday",
+      "listingDate": "2026-12-11",
+      "description": "Shree Balajee Tapes & Packaging - Listed on 2026-12-11",
       "about": "",
       "priceBandHigh": 114.0,
       "priceBandLow": 114.0,
@@ -36542,8 +36542,8 @@
       "status": "listed",
       "openDate": "",
       "closeDate": "",
-      "listingDate": "yesterday",
-      "description": "Travelstack Tech - Listed on yesterday",
+      "listingDate": "2026-12-11",
+      "description": "Travelstack Tech - Listed on 2026-12-11",
       "about": "",
       "priceBandHigh": 175.0,
       "priceBandLow": 175.0,
