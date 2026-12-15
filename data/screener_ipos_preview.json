@@ -1,26 +1,5 @@
 [
   {
-    "name": "Oravel Stays",
-    "status": "upcoming",
-    "source_category": "upcoming",
-    "listingDate": "₹12–13",
-    "marketCap": 0
-  },
-  {
-    "name": "Atomberg Tech",
-    "status": "upcoming",
-    "source_category": "upcoming",
-    "listingDate": "₹120–127",
-    "marketCap": 0
-  },
-  {
-    "name": "Govindah Nutrition",
-    "status": "upcoming",
-    "source_category": "upcoming",
-    "listingDate": "₹169–178",
-    "marketCap": 0
-  },
-  {
     "name": "SOBO Films",
     "status": "upcoming",
     "source_category": "upcoming",
@@ -49,28 +28,35 @@
     "marketCap": 0
   },
   {
-    "name": "Meta Tech Ventures",
-    "status": "upcoming",
-    "source_category": "upcoming",
-    "listingDate": "-",
-    "marketCap": 0
-  },
-  {
     "name": "Svatantra Micro",
     "status": "upcoming",
     "source_category": "upcoming",
-    "listingDate": "-",
+    "listingDate": "₹104–110",
     "marketCap": 0
   },
   {
     "name": "Sillverton Inds.",
     "status": "upcoming",
     "source_category": "upcoming",
-    "listingDate": "-",
+    "listingDate": "₹68–72",
     "marketCap": 0
   },
   {
     "name": "APPL Containers",
+    "status": "upcoming",
+    "source_category": "upcoming",
+    "listingDate": "₹774–819",
+    "marketCap": 0
+  },
+  {
+    "name": "Carlsberg India",
+    "status": "upcoming",
+    "source_category": "upcoming",
+    "listingDate": "₹404–425",
+    "marketCap": 0
+  },
+  {
+    "name": "Meta Tech Ventures",
     "status": "upcoming",
     "source_category": "upcoming",
     "listingDate": "-",
@@ -91,13 +77,6 @@
     "marketCap": 0
   },
   {
-    "name": "Carlsberg India",
-    "status": "upcoming",
-    "source_category": "upcoming",
-    "listingDate": "-",
-    "marketCap": 0
-  },
-  {
     "name": "Harit Industries",
     "status": "upcoming",
     "source_category": "upcoming",
@@ -106,6 +85,13 @@
   },
   {
     "name": "Apar Advertisers",
+    "status": "upcoming",
+    "source_category": "upcoming",
+    "listingDate": "-",
+    "marketCap": 0
+  },
+  {
+    "name": "Anjali LabTech",
     "status": "upcoming",
     "source_category": "upcoming",
     "listingDate": "-",
@@ -143,14 +129,14 @@
     "name": "Social Worth",
     "status": "listed",
     "source_category": "recent",
-    "listingDate": "2026-12-17",
+    "listingDate": "2026-12-16",
     "marketCap": 6800.0
   },
   {
     "name": "Lalbaba Engineering",
     "status": "listed",
     "source_category": "recent",
-    "listingDate": "2026-12-17",
+    "listingDate": "2026-12-16",
     "marketCap": 5001.0
   },
   {
@@ -168,6 +154,13 @@
     "marketCap": 191.0
   },
   {
+    "name": "SOBO Films",
+    "status": "listed",
+    "source_category": "recent",
+    "listingDate": "2026-12-15",
+    "marketCap": 93.0
+  },
+  {
     "name": "Veritas Finance",
     "status": "listed",
     "source_category": "recent",
@@ -178,49 +171,49 @@
     "name": "Mehta Hitech",
     "status": "listed",
     "source_category": "recent",
-    "listingDate": "2026-12-14",
+    "listingDate": "yesterday",
     "marketCap": 577.0
   },
   {
     "name": "Milestone Gears",
     "status": "listed",
     "source_category": "recent",
-    "listingDate": "2026-12-14",
+    "listingDate": "yesterday",
     "marketCap": 2798.0
   },
   {
     "name": "Mother Agri Food",
     "status": "listed",
     "source_category": "recent",
-    "listingDate": "2026-12-14",
+    "listingDate": "yesterday",
     "marketCap": 88.0
   },
   {
     "name": "Shreyas",
     "status": "listed",
     "source_category": "recent",
-    "listingDate": "yesterday",
+    "listingDate": "2026-12-14",
     "marketCap": 144.0
   },
   {
     "name": "Gujarat Victory Forgings",
     "status": "listed",
     "source_category": "recent",
-    "listingDate": "yesterday",
+    "listingDate": "2026-12-14",
     "marketCap": 1124.0
   },
   {
     "name": "Yogiraj Powertech",
     "status": "listed",
     "source_category": "recent",
-    "listingDate": "yesterday",
+    "listingDate": "2026-12-14",
     "marketCap": 179.0
   },
   {
     "name": "Cloud Interiors",
     "status": "listed",
     "source_category": "recent",
-    "listingDate": "yesterday",
+    "listingDate": "2026-12-14",
     "marketCap": 120.0
   },
   {
@@ -1061,21 +1054,21 @@
     "status": "listed",
     "source_category": "recent",
     "listingDate": "2026-09-16",
-    "marketCap": 4001.0
+    "marketCap": 0
   },
   {
     "name": "Kanohar Elect.",
     "status": "listed",
     "source_category": "recent",
     "listingDate": "2026-09-16",
-    "marketCap": 5005.0
+    "marketCap": 0
   },
   {
     "name": "Glass Wall Syst.",
     "status": "listed",
     "source_category": "recent",
     "listingDate": "2026-09-16",
-    "marketCap": 1600.0
+    "marketCap": 0
   },
   {
     "name": "Pranav Construc.",
@@ -7112,31 +7105,24 @@
     "marketCap": 0
   },
   {
-    "name": "Gopal Snacks",
-    "status": "listed",
-    "source_category": "recent",
-    "listingDate": "2024-03-14",
-    "marketCap": 0
-  },
-  {
     "name": "Gujarat Victory Forgings",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "yesterday",
+    "listingDate": "2026-12-14",
     "marketCap": 1124.0
   },
   {
     "name": "Yogiraj Powertech",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "yesterday",
+    "listingDate": "2026-12-14",
     "marketCap": 179.0
   },
   {
     "name": "Cloud Interiors",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "yesterday",
+    "listingDate": "2026-12-14",
     "marketCap": 120.0
   },
   {
@@ -7882,6 +7868,13 @@
     "marketCap": 583.0
   },
   {
+    "name": "Riyaasat Life",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2026-07-01",
+    "marketCap": 114.0
+  },
+  {
     "name": "Jivial Industrie",
     "status": "listed",
     "source_category": "below_price",
@@ -8020,13 +8013,6 @@
     "source_category": "below_price",
     "listingDate": "2026-04-17",
     "marketCap": 599.0
-  },
-  {
-    "name": "Emiac Technologies",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2026-04-13",
-    "marketCap": 120.0
   },
   {
     "name": "Safety Controls",
@@ -8271,21 +8257,21 @@
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2025-12-15",
-    "marketCap": 86.0
+    "marketCap": 0
   },
   {
     "name": "Wakefit Innovati",
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2025-12-15",
-    "marketCap": 6373.0
+    "marketCap": 0
   },
   {
     "name": "K. V. Toys India",
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2025-12-15",
-    "marketCap": 150.0
+    "marketCap": 0
   },
   {
     "name": "Methodhub Software",
@@ -8393,24 +8379,10 @@
     "marketCap": 0
   },
   {
-    "name": "Gallard Steel",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2025-11-26",
-    "marketCap": 0
-  },
-  {
     "name": "Capillary Tech.",
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2025-11-21",
-    "marketCap": 0
-  },
-  {
-    "name": "Curis Lifescien.",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2025-11-14",
     "marketCap": 0
   },
   {
@@ -8603,6 +8575,13 @@
     "marketCap": 0
   },
   {
+    "name": "Manas Polymers",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2025-10-06",
+    "marketCap": 0
+  },
+  {
     "name": "M P K Steels",
     "status": "listed",
     "source_category": "below_price",
@@ -8646,6 +8625,13 @@
   },
   {
     "name": "Solvex Edibles",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2025-10-01",
+    "marketCap": 0
+  },
+  {
+    "name": "EPack PrefabTech",
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2025-10-01",
@@ -8838,13 +8824,6 @@
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2025-09-04",
-    "marketCap": 0
-  },
-  {
-    "name": "Current Infra.",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2025-09-03",
     "marketCap": 0
   },
   {
@@ -9646,13 +9625,6 @@
     "marketCap": 0
   },
   {
-    "name": "Anya Polytech &",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2025-01-02",
-    "marketCap": 0
-  },
-  {
     "name": "Ventive Hospital",
     "status": "listed",
     "source_category": "below_price",
@@ -9772,6 +9744,13 @@
     "marketCap": 0
   },
   {
+    "name": "C2C Advanced",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-12-03",
+    "marketCap": 0
+  },
+  {
     "name": "Lamosaic India",
     "status": "listed",
     "source_category": "below_price",
@@ -9804,13 +9783,6 @@
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2024-11-18",
-    "marketCap": 0
-  },
-  {
-    "name": "Niva Bupa Health",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-11-14",
     "marketCap": 0
   },
   {
@@ -10318,6 +10290,13 @@
     "marketCap": 0
   },
   {
+    "name": "Bansal Wire Inds",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-07-10",
+    "marketCap": 0
+  },
+  {
     "name": "Nephro Care",
     "status": "listed",
     "source_category": "below_price",
@@ -10354,13 +10333,6 @@
   },
   {
     "name": "Stanley Lifesty.",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-06-28",
-    "marketCap": 0
-  },
-  {
-    "name": "Medicamen Organ.",
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2024-06-28",
@@ -10997,14 +10969,14 @@
     "marketCap": 0
   },
   {
-    "name": "Suraj Estate",
+    "name": "Benchmark Comp.",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-26",
+    "listingDate": "2023-12-21",
     "marketCap": 0
   },
   {
-    "name": "Siyaram Recycli.",
+    "name": "Shree OSFM",
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2023-12-21",
@@ -11025,14 +10997,14 @@
     "marketCap": 0
   },
   {
-    "name": "Suraj Estate",
+    "name": "Benchmark Comp.",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-26",
+    "listingDate": "2023-12-21",
     "marketCap": 0
   },
   {
-    "name": "Siyaram Recycli.",
+    "name": "Shree OSFM",
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2023-12-21",
@@ -11053,14 +11025,14 @@
     "marketCap": 0
   },
   {
-    "name": "Suraj Estate",
+    "name": "Benchmark Comp.",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-26",
+    "listingDate": "2023-12-21",
     "marketCap": 0
   },
   {
-    "name": "Siyaram Recycli.",
+    "name": "Shree OSFM",
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2023-12-21",
@@ -11081,14 +11053,14 @@
     "marketCap": 0
   },
   {
-    "name": "Suraj Estate",
+    "name": "Benchmark Comp.",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-26",
+    "listingDate": "2023-12-21",
     "marketCap": 0
   },
   {
-    "name": "Siyaram Recycli.",
+    "name": "Shree OSFM",
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2023-12-21",
@@ -11109,14 +11081,14 @@
     "marketCap": 0
   },
   {
-    "name": "Suraj Estate",
+    "name": "Benchmark Comp.",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-26",
+    "listingDate": "2023-12-21",
     "marketCap": 0
   },
   {
-    "name": "Siyaram Recycli.",
+    "name": "Shree OSFM",
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2023-12-21",
@@ -11137,14 +11109,14 @@
     "marketCap": 0
   },
   {
-    "name": "Suraj Estate",
+    "name": "Benchmark Comp.",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-26",
+    "listingDate": "2023-12-21",
     "marketCap": 0
   },
   {
-    "name": "Siyaram Recycli.",
+    "name": "Shree OSFM",
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2023-12-21",
@@ -11165,14 +11137,14 @@
     "marketCap": 0
   },
   {
-    "name": "Suraj Estate",
+    "name": "Benchmark Comp.",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-26",
+    "listingDate": "2023-12-21",
     "marketCap": 0
   },
   {
-    "name": "Siyaram Recycli.",
+    "name": "Shree OSFM",
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2023-12-21",
@@ -11193,20 +11165,6 @@
     "marketCap": 0
   },
   {
-    "name": "Suraj Estate",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
-    "marketCap": 0
-  },
-  {
-    "name": "Siyaram Recycli.",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-21",
-    "marketCap": 0
-  },
-  {
     "name": "Benchmark Comp.",
     "status": "listed",
     "source_category": "below_price",
@@ -11221,20 +11179,6 @@
     "marketCap": 0
   },
   {
-    "name": "Suraj Estate",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
-    "marketCap": 0
-  },
-  {
-    "name": "Siyaram Recycli.",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-21",
-    "marketCap": 0
-  },
-  {
     "name": "Benchmark Comp.",
     "status": "listed",
     "source_category": "below_price",
@@ -11243,216 +11187,6 @@
   },
   {
     "name": "Shree OSFM",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-21",
-    "marketCap": 0
-  },
-  {
-    "name": "Suraj Estate",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
-    "marketCap": 0
-  },
-  {
-    "name": "Siyaram Recycli.",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-21",
-    "marketCap": 0
-  },
-  {
-    "name": "Benchmark Comp.",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-21",
-    "marketCap": 0
-  },
-  {
-    "name": "Shree OSFM",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-21",
-    "marketCap": 0
-  },
-  {
-    "name": "Suraj Estate",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
-    "marketCap": 0
-  },
-  {
-    "name": "Siyaram Recycli.",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-21",
-    "marketCap": 0
-  },
-  {
-    "name": "Benchmark Comp.",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-21",
-    "marketCap": 0
-  },
-  {
-    "name": "Shree OSFM",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-21",
-    "marketCap": 0
-  },
-  {
-    "name": "Suraj Estate",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
-    "marketCap": 0
-  },
-  {
-    "name": "Siyaram Recycli.",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-21",
-    "marketCap": 0
-  },
-  {
-    "name": "Benchmark Comp.",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-21",
-    "marketCap": 0
-  },
-  {
-    "name": "Shree OSFM",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-21",
-    "marketCap": 0
-  },
-  {
-    "name": "Suraj Estate",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
-    "marketCap": 0
-  },
-  {
-    "name": "Siyaram Recycli.",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-21",
-    "marketCap": 0
-  },
-  {
-    "name": "Benchmark Comp.",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-21",
-    "marketCap": 0
-  },
-  {
-    "name": "Shree OSFM",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-21",
-    "marketCap": 0
-  },
-  {
-    "name": "Suraj Estate",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
-    "marketCap": 0
-  },
-  {
-    "name": "Siyaram Recycli.",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-21",
-    "marketCap": 0
-  },
-  {
-    "name": "Benchmark Comp.",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-21",
-    "marketCap": 0
-  },
-  {
-    "name": "Shree OSFM",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-21",
-    "marketCap": 0
-  },
-  {
-    "name": "Suraj Estate",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
-    "marketCap": 0
-  },
-  {
-    "name": "Siyaram Recycli.",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-21",
-    "marketCap": 0
-  },
-  {
-    "name": "Benchmark Comp.",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-21",
-    "marketCap": 0
-  },
-  {
-    "name": "Shree OSFM",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-21",
-    "marketCap": 0
-  },
-  {
-    "name": "Suraj Estate",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
-    "marketCap": 0
-  },
-  {
-    "name": "Siyaram Recycli.",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-21",
-    "marketCap": 0
-  },
-  {
-    "name": "Benchmark Comp.",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-21",
-    "marketCap": 0
-  },
-  {
-    "name": "Shree OSFM",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-21",
-    "marketCap": 0
-  },
-  {
-    "name": "Suraj Estate",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
-    "marketCap": 0
-  },
-  {
-    "name": "Siyaram Recycli.",
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2023-12-21",
