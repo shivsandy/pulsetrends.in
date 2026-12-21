@@ -73,7 +73,14 @@
     "name": "Supreet Chemical",
     "status": "upcoming",
     "source_category": "upcoming",
-    "listingDate": "rs. 134 to rs. 142 per equity shares",
+    "listingDate": "₹134–142",
+    "marketCap": 0
+  },
+  {
+    "name": "Sagar Defence Engineering",
+    "status": "upcoming",
+    "source_category": "upcoming",
+    "listingDate": "₹93–98",
     "marketCap": 0
   },
   {
@@ -91,18 +98,46 @@
     "marketCap": 0
   },
   {
-    "name": "Sagar Defence Engineering",
+    "name": "Transline Tech.",
     "status": "upcoming",
     "source_category": "upcoming",
     "listingDate": "-",
     "marketCap": 0
   },
   {
-    "name": "Transline Tech.",
-    "status": "upcoming",
-    "source_category": "upcoming",
-    "listingDate": "-",
-    "marketCap": 0
+    "name": "APPL Containers",
+    "status": "listed",
+    "source_category": "recent",
+    "listingDate": "2026-12-24",
+    "marketCap": 1227.0
+  },
+  {
+    "name": "Hotel Polo Towers",
+    "status": "listed",
+    "source_category": "recent",
+    "listingDate": "2026-12-24",
+    "marketCap": 1801.0
+  },
+  {
+    "name": "Ujin Pharma",
+    "status": "listed",
+    "source_category": "recent",
+    "listingDate": "2026-12-24",
+    "marketCap": 1172.0
+  },
+  {
+    "name": "Carlsberg India",
+    "status": "listed",
+    "source_category": "recent",
+    "listingDate": "2026-12-24",
+    "marketCap": 24485.0
+  },
+  {
+    "name": "Harit Industries",
+    "status": "listed",
+    "source_category": "recent",
+    "listingDate": "2026-12-24",
+    "marketCap": 248.0
   },
   {
     "name": "Svatantra Micro",
@@ -956,21 +991,21 @@
     "status": "listed",
     "source_category": "recent",
     "listingDate": "2026-09-22",
-    "marketCap": 117.0
+    "marketCap": 0
   },
   {
     "name": "Vama Wovenfab",
     "status": "listed",
     "source_category": "recent",
     "listingDate": "2026-09-22",
-    "marketCap": 177.0
+    "marketCap": 0
   },
   {
     "name": "Shakti Polytarp",
     "status": "listed",
     "source_category": "recent",
     "listingDate": "2026-09-22",
-    "marketCap": 101.0
+    "marketCap": 0
   },
   {
     "name": "Century Business",
@@ -7070,41 +7105,6 @@
     "marketCap": 0
   },
   {
-    "name": "Enser",
-    "status": "listed",
-    "source_category": "recent",
-    "listingDate": "2024-03-22",
-    "marketCap": 0
-  },
-  {
-    "name": "Enfuse Solutions",
-    "status": "listed",
-    "source_category": "recent",
-    "listingDate": "2024-03-22",
-    "marketCap": 0
-  },
-  {
-    "name": "KP Green Engg.",
-    "status": "listed",
-    "source_category": "recent",
-    "listingDate": "2024-03-22",
-    "marketCap": 0
-  },
-  {
-    "name": "Krystal Integrat",
-    "status": "listed",
-    "source_category": "recent",
-    "listingDate": "2024-03-21",
-    "marketCap": 0
-  },
-  {
-    "name": "AVP Infracon",
-    "status": "listed",
-    "source_category": "recent",
-    "listingDate": "2024-03-20",
-    "marketCap": 0
-  },
-  {
     "name": "Govindah Nutrition",
     "status": "listed",
     "source_category": "below_price",
@@ -7131,6 +7131,13 @@
     "source_category": "below_price",
     "listingDate": "2026-12-16",
     "marketCap": 5508.0
+  },
+  {
+    "name": "Mehta Hitech",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2026-12-15",
+    "marketCap": 577.0
   },
   {
     "name": "Yogiraj Powertech",
@@ -7222,6 +7229,13 @@
     "source_category": "below_price",
     "listingDate": "2026-11-09",
     "marketCap": 189.0
+  },
+  {
+    "name": "Vectras Enprocon",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2026-11-06",
+    "marketCap": 200.0
   },
   {
     "name": "Ajwa Projects",
@@ -7516,6 +7530,13 @@
     "source_category": "below_price",
     "listingDate": "2026-09-21",
     "marketCap": 65.0
+  },
+  {
+    "name": "Injecto Polymers",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2026-09-21",
+    "marketCap": 208.0
   },
   {
     "name": "Panchatv Bharat",
@@ -7945,6 +7966,13 @@
     "marketCap": 110.0
   },
   {
+    "name": "CMR Green Tech.",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2026-06-10",
+    "marketCap": 4206.0
+  },
+  {
     "name": "SMR Jewels",
     "status": "listed",
     "source_category": "below_price",
@@ -7978,6 +8006,13 @@
     "source_category": "below_price",
     "listingDate": "2026-06-01",
     "marketCap": 102.0
+  },
+  {
+    "name": "Q-Line Biotech",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2026-05-29",
+    "marketCap": 800.0
   },
   {
     "name": "NFP Sampoorna",
@@ -8386,6 +8421,13 @@
     "marketCap": 0
   },
   {
+    "name": "Gallard Steel",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2025-11-26",
+    "marketCap": 0
+  },
+  {
     "name": "Capillary Tech.",
     "status": "listed",
     "source_category": "below_price",
@@ -8506,6 +8548,13 @@
   },
   {
     "name": "Valplast Technol",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2025-10-08",
+    "marketCap": 0
+  },
+  {
+    "name": "Sunsky Logistics",
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2025-10-08",
@@ -8716,13 +8765,6 @@
   },
   {
     "name": "JD Cables",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2025-09-25",
-    "marketCap": 0
-  },
-  {
-    "name": "Ivalue Infosolut",
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2025-09-25",
@@ -8968,13 +9010,6 @@
   },
   {
     "name": "Jyoti Global",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2025-08-11",
-    "marketCap": 0
-  },
-  {
-    "name": "Aaradhya Dis.",
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2025-08-11",
@@ -9422,6 +9457,13 @@
     "marketCap": 0
   },
   {
+    "name": "Desco Infra.",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2025-04-01",
+    "marketCap": 0
+  },
+  {
     "name": "Active Infra.",
     "status": "listed",
     "source_category": "below_price",
@@ -9447,13 +9489,6 @@
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2025-03-18",
-    "marketCap": 0
-  },
-  {
-    "name": "NAPS Global",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2025-03-11",
     "marketCap": 0
   },
   {
@@ -9748,6 +9783,13 @@
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2024-12-12",
+    "marketCap": 0
+  },
+  {
+    "name": "Nisus Finance",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-12-11",
     "marketCap": 0
   },
   {
@@ -10150,6 +10192,13 @@
     "marketCap": 0
   },
   {
+    "name": "Orient Tech.",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-08-28",
+    "marketCap": 0
+  },
+  {
     "name": "QVC Exports",
     "status": "listed",
     "source_category": "below_price",
@@ -10172,13 +10221,6 @@
   },
   {
     "name": "Saraswati Saree",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-08-20",
-    "marketCap": 0
-  },
-  {
-    "name": "Positron Energy",
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2024-08-20",
@@ -10329,13 +10371,6 @@
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2024-07-11",
-    "marketCap": 0
-  },
-  {
-    "name": "Bansal Wire Inds",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-07-10",
     "marketCap": 0
   },
   {
@@ -10990,108 +11025,38 @@
     "marketCap": 0
   },
   {
-    "name": "Credo Brands",
+    "name": "HRH Next",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-03",
+    "marketCap": 0
+  },
+  {
+    "name": "Aik Pipes & Poly",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-02",
+    "marketCap": 0
+  },
+  {
+    "name": "Sameera Agro",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-01",
+    "marketCap": 0
+  },
+  {
+    "name": "Indifra Ltd",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-29",
+    "marketCap": 0
+  },
+  {
+    "name": "Shanti Spintex",
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2023-12-27",
-    "marketCap": 0
-  },
-  {
-    "name": "Electro Force",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-27",
-    "marketCap": 0
-  },
-  {
-    "name": "Muthoot Microfin",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
-    "marketCap": 0
-  },
-  {
-    "name": "Sahara Maritime",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
-    "marketCap": 0
-  },
-  {
-    "name": "Suraj Estate",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
-    "marketCap": 0
-  },
-  {
-    "name": "Credo Brands",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-27",
-    "marketCap": 0
-  },
-  {
-    "name": "Electro Force",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-27",
-    "marketCap": 0
-  },
-  {
-    "name": "Muthoot Microfin",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
-    "marketCap": 0
-  },
-  {
-    "name": "Sahara Maritime",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
-    "marketCap": 0
-  },
-  {
-    "name": "Suraj Estate",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
-    "marketCap": 0
-  },
-  {
-    "name": "Credo Brands",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-27",
-    "marketCap": 0
-  },
-  {
-    "name": "Electro Force",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-27",
-    "marketCap": 0
-  },
-  {
-    "name": "Muthoot Microfin",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
-    "marketCap": 0
-  },
-  {
-    "name": "Sahara Maritime",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
-    "marketCap": 0
-  },
-  {
-    "name": "Suraj Estate",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
     "marketCap": 0
   },
   {
@@ -11130,108 +11095,38 @@
     "marketCap": 0
   },
   {
-    "name": "Credo Brands",
+    "name": "HRH Next",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-03",
+    "marketCap": 0
+  },
+  {
+    "name": "Aik Pipes & Poly",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-02",
+    "marketCap": 0
+  },
+  {
+    "name": "Sameera Agro",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-01",
+    "marketCap": 0
+  },
+  {
+    "name": "Indifra Ltd",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-29",
+    "marketCap": 0
+  },
+  {
+    "name": "Shanti Spintex",
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2023-12-27",
-    "marketCap": 0
-  },
-  {
-    "name": "Electro Force",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-27",
-    "marketCap": 0
-  },
-  {
-    "name": "Muthoot Microfin",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
-    "marketCap": 0
-  },
-  {
-    "name": "Sahara Maritime",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
-    "marketCap": 0
-  },
-  {
-    "name": "Suraj Estate",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
-    "marketCap": 0
-  },
-  {
-    "name": "Credo Brands",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-27",
-    "marketCap": 0
-  },
-  {
-    "name": "Electro Force",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-27",
-    "marketCap": 0
-  },
-  {
-    "name": "Muthoot Microfin",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
-    "marketCap": 0
-  },
-  {
-    "name": "Sahara Maritime",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
-    "marketCap": 0
-  },
-  {
-    "name": "Suraj Estate",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
-    "marketCap": 0
-  },
-  {
-    "name": "Credo Brands",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-27",
-    "marketCap": 0
-  },
-  {
-    "name": "Electro Force",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-27",
-    "marketCap": 0
-  },
-  {
-    "name": "Muthoot Microfin",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
-    "marketCap": 0
-  },
-  {
-    "name": "Sahara Maritime",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
-    "marketCap": 0
-  },
-  {
-    "name": "Suraj Estate",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
     "marketCap": 0
   },
   {
@@ -11270,108 +11165,38 @@
     "marketCap": 0
   },
   {
-    "name": "Credo Brands",
+    "name": "HRH Next",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-03",
+    "marketCap": 0
+  },
+  {
+    "name": "Aik Pipes & Poly",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-02",
+    "marketCap": 0
+  },
+  {
+    "name": "Sameera Agro",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-01",
+    "marketCap": 0
+  },
+  {
+    "name": "Indifra Ltd",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-29",
+    "marketCap": 0
+  },
+  {
+    "name": "Shanti Spintex",
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2023-12-27",
-    "marketCap": 0
-  },
-  {
-    "name": "Electro Force",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-27",
-    "marketCap": 0
-  },
-  {
-    "name": "Muthoot Microfin",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
-    "marketCap": 0
-  },
-  {
-    "name": "Sahara Maritime",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
-    "marketCap": 0
-  },
-  {
-    "name": "Suraj Estate",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
-    "marketCap": 0
-  },
-  {
-    "name": "Credo Brands",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-27",
-    "marketCap": 0
-  },
-  {
-    "name": "Electro Force",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-27",
-    "marketCap": 0
-  },
-  {
-    "name": "Muthoot Microfin",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
-    "marketCap": 0
-  },
-  {
-    "name": "Sahara Maritime",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
-    "marketCap": 0
-  },
-  {
-    "name": "Suraj Estate",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
-    "marketCap": 0
-  },
-  {
-    "name": "Credo Brands",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-27",
-    "marketCap": 0
-  },
-  {
-    "name": "Electro Force",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-27",
-    "marketCap": 0
-  },
-  {
-    "name": "Muthoot Microfin",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
-    "marketCap": 0
-  },
-  {
-    "name": "Sahara Maritime",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
-    "marketCap": 0
-  },
-  {
-    "name": "Suraj Estate",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
     "marketCap": 0
   },
   {
@@ -11410,6 +11235,41 @@
     "marketCap": 0
   },
   {
+    "name": "HRH Next",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-03",
+    "marketCap": 0
+  },
+  {
+    "name": "Aik Pipes & Poly",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-02",
+    "marketCap": 0
+  },
+  {
+    "name": "Sameera Agro",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-01",
+    "marketCap": 0
+  },
+  {
+    "name": "Indifra Ltd",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-29",
+    "marketCap": 0
+  },
+  {
+    "name": "Shanti Spintex",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
     "name": "Credo Brands",
     "status": "listed",
     "source_category": "below_price",
@@ -11445,6 +11305,41 @@
     "marketCap": 0
   },
   {
+    "name": "HRH Next",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-03",
+    "marketCap": 0
+  },
+  {
+    "name": "Aik Pipes & Poly",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-02",
+    "marketCap": 0
+  },
+  {
+    "name": "Sameera Agro",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-01",
+    "marketCap": 0
+  },
+  {
+    "name": "Indifra Ltd",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-29",
+    "marketCap": 0
+  },
+  {
+    "name": "Shanti Spintex",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
     "name": "Credo Brands",
     "status": "listed",
     "source_category": "below_price",
@@ -11480,6 +11375,41 @@
     "marketCap": 0
   },
   {
+    "name": "HRH Next",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-03",
+    "marketCap": 0
+  },
+  {
+    "name": "Aik Pipes & Poly",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-02",
+    "marketCap": 0
+  },
+  {
+    "name": "Sameera Agro",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-01",
+    "marketCap": 0
+  },
+  {
+    "name": "Indifra Ltd",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-29",
+    "marketCap": 0
+  },
+  {
+    "name": "Shanti Spintex",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
     "name": "Credo Brands",
     "status": "listed",
     "source_category": "below_price",
@@ -11515,6 +11445,41 @@
     "marketCap": 0
   },
   {
+    "name": "HRH Next",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-03",
+    "marketCap": 0
+  },
+  {
+    "name": "Aik Pipes & Poly",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-02",
+    "marketCap": 0
+  },
+  {
+    "name": "Sameera Agro",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-01",
+    "marketCap": 0
+  },
+  {
+    "name": "Indifra Ltd",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-29",
+    "marketCap": 0
+  },
+  {
+    "name": "Shanti Spintex",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
     "name": "Credo Brands",
     "status": "listed",
     "source_category": "below_price",
@@ -11547,6 +11512,671 @@
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2023-12-26",
+    "marketCap": 0
+  },
+  {
+    "name": "HRH Next",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-03",
+    "marketCap": 0
+  },
+  {
+    "name": "Aik Pipes & Poly",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-02",
+    "marketCap": 0
+  },
+  {
+    "name": "Sameera Agro",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-01",
+    "marketCap": 0
+  },
+  {
+    "name": "Indifra Ltd",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-29",
+    "marketCap": 0
+  },
+  {
+    "name": "Shanti Spintex",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Credo Brands",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Electro Force",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Muthoot Microfin",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-26",
+    "marketCap": 0
+  },
+  {
+    "name": "Sahara Maritime",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-26",
+    "marketCap": 0
+  },
+  {
+    "name": "Suraj Estate",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-26",
+    "marketCap": 0
+  },
+  {
+    "name": "HRH Next",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-03",
+    "marketCap": 0
+  },
+  {
+    "name": "Aik Pipes & Poly",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-02",
+    "marketCap": 0
+  },
+  {
+    "name": "Sameera Agro",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-01",
+    "marketCap": 0
+  },
+  {
+    "name": "Indifra Ltd",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-29",
+    "marketCap": 0
+  },
+  {
+    "name": "Shanti Spintex",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Credo Brands",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Electro Force",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Muthoot Microfin",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-26",
+    "marketCap": 0
+  },
+  {
+    "name": "Sahara Maritime",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-26",
+    "marketCap": 0
+  },
+  {
+    "name": "Suraj Estate",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-26",
+    "marketCap": 0
+  },
+  {
+    "name": "HRH Next",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-03",
+    "marketCap": 0
+  },
+  {
+    "name": "Aik Pipes & Poly",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-02",
+    "marketCap": 0
+  },
+  {
+    "name": "Sameera Agro",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-01",
+    "marketCap": 0
+  },
+  {
+    "name": "Indifra Ltd",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-29",
+    "marketCap": 0
+  },
+  {
+    "name": "Shanti Spintex",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Credo Brands",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Electro Force",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Muthoot Microfin",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-26",
+    "marketCap": 0
+  },
+  {
+    "name": "Sahara Maritime",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-26",
+    "marketCap": 0
+  },
+  {
+    "name": "Suraj Estate",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-26",
+    "marketCap": 0
+  },
+  {
+    "name": "HRH Next",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-03",
+    "marketCap": 0
+  },
+  {
+    "name": "Aik Pipes & Poly",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-02",
+    "marketCap": 0
+  },
+  {
+    "name": "Sameera Agro",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-01",
+    "marketCap": 0
+  },
+  {
+    "name": "Indifra Ltd",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-29",
+    "marketCap": 0
+  },
+  {
+    "name": "Shanti Spintex",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Credo Brands",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Electro Force",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Muthoot Microfin",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-26",
+    "marketCap": 0
+  },
+  {
+    "name": "Sahara Maritime",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-26",
+    "marketCap": 0
+  },
+  {
+    "name": "Suraj Estate",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-26",
+    "marketCap": 0
+  },
+  {
+    "name": "HRH Next",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-03",
+    "marketCap": 0
+  },
+  {
+    "name": "Aik Pipes & Poly",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-02",
+    "marketCap": 0
+  },
+  {
+    "name": "Sameera Agro",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-01",
+    "marketCap": 0
+  },
+  {
+    "name": "Indifra Ltd",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-29",
+    "marketCap": 0
+  },
+  {
+    "name": "Shanti Spintex",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Credo Brands",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Electro Force",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Muthoot Microfin",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-26",
+    "marketCap": 0
+  },
+  {
+    "name": "Sahara Maritime",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-26",
+    "marketCap": 0
+  },
+  {
+    "name": "Suraj Estate",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-26",
+    "marketCap": 0
+  },
+  {
+    "name": "HRH Next",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-03",
+    "marketCap": 0
+  },
+  {
+    "name": "Aik Pipes & Poly",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-02",
+    "marketCap": 0
+  },
+  {
+    "name": "Sameera Agro",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-01",
+    "marketCap": 0
+  },
+  {
+    "name": "Indifra Ltd",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-29",
+    "marketCap": 0
+  },
+  {
+    "name": "Shanti Spintex",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Credo Brands",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Electro Force",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Muthoot Microfin",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-26",
+    "marketCap": 0
+  },
+  {
+    "name": "Sahara Maritime",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-26",
+    "marketCap": 0
+  },
+  {
+    "name": "Suraj Estate",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-26",
+    "marketCap": 0
+  },
+  {
+    "name": "HRH Next",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-03",
+    "marketCap": 0
+  },
+  {
+    "name": "Aik Pipes & Poly",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-02",
+    "marketCap": 0
+  },
+  {
+    "name": "Sameera Agro",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-01",
+    "marketCap": 0
+  },
+  {
+    "name": "Indifra Ltd",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-29",
+    "marketCap": 0
+  },
+  {
+    "name": "Shanti Spintex",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Credo Brands",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Electro Force",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Muthoot Microfin",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-26",
+    "marketCap": 0
+  },
+  {
+    "name": "Sahara Maritime",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-26",
+    "marketCap": 0
+  },
+  {
+    "name": "Suraj Estate",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-26",
+    "marketCap": 0
+  },
+  {
+    "name": "HRH Next",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-03",
+    "marketCap": 0
+  },
+  {
+    "name": "Aik Pipes & Poly",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-02",
+    "marketCap": 0
+  },
+  {
+    "name": "Sameera Agro",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-01",
+    "marketCap": 0
+  },
+  {
+    "name": "Indifra Ltd",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-29",
+    "marketCap": 0
+  },
+  {
+    "name": "Shanti Spintex",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Credo Brands",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Electro Force",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Muthoot Microfin",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-26",
+    "marketCap": 0
+  },
+  {
+    "name": "Sahara Maritime",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-26",
+    "marketCap": 0
+  },
+  {
+    "name": "Suraj Estate",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-26",
+    "marketCap": 0
+  },
+  {
+    "name": "HRH Next",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-03",
+    "marketCap": 0
+  },
+  {
+    "name": "Aik Pipes & Poly",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-02",
+    "marketCap": 0
+  },
+  {
+    "name": "Sameera Agro",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-01",
+    "marketCap": 0
+  },
+  {
+    "name": "Indifra Ltd",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-29",
+    "marketCap": 0
+  },
+  {
+    "name": "Shanti Spintex",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Credo Brands",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Electro Force",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-27",
+    "marketCap": 0
+  },
+  {
+    "name": "Muthoot Microfin",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-26",
+    "marketCap": 0
+  },
+  {
+    "name": "Sahara Maritime",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-26",
+    "marketCap": 0
+  },
+  {
+    "name": "Suraj Estate",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-26",
+    "marketCap": 0
+  },
+  {
+    "name": "HRH Next",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-03",
+    "marketCap": 0
+  },
+  {
+    "name": "Aik Pipes & Poly",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-02",
+    "marketCap": 0
+  },
+  {
+    "name": "Sameera Agro",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-01",
+    "marketCap": 0
+  },
+  {
+    "name": "Indifra Ltd",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-29",
+    "marketCap": 0
+  },
+  {
+    "name": "Shanti Spintex",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2023-12-27",
     "marketCap": 0
   },
   {
