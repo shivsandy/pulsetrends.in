@@ -1,33 +1,5 @@
 [
   {
-    "name": "Supreet Chemical",
-    "status": "upcoming",
-    "source_category": "upcoming",
-    "listingDate": "₹134–142",
-    "marketCap": 0
-  },
-  {
-    "name": "Krishna Buildspace",
-    "status": "upcoming",
-    "source_category": "upcoming",
-    "listingDate": "₹129–136",
-    "marketCap": 0
-  },
-  {
-    "name": "Maharaja Polyfab",
-    "status": "upcoming",
-    "source_category": "upcoming",
-    "listingDate": "-",
-    "marketCap": 0
-  },
-  {
-    "name": "Sagar Defence Engineering",
-    "status": "upcoming",
-    "source_category": "upcoming",
-    "listingDate": "₹93–98",
-    "marketCap": 0
-  },
-  {
     "name": "Transline Tech.",
     "status": "upcoming",
     "source_category": "upcoming",
@@ -129,49 +101,49 @@
     "name": "APPL Containers",
     "status": "listed",
     "source_category": "recent",
-    "listingDate": "2026-12-24",
-    "marketCap": 1227.0
+    "listingDate": "yesterday",
+    "marketCap": 1225.0
   },
   {
     "name": "Hotel Polo Towers",
     "status": "listed",
     "source_category": "recent",
-    "listingDate": "2026-12-24",
+    "listingDate": "yesterday",
     "marketCap": 1801.0
   },
   {
     "name": "Ujin Pharma",
     "status": "listed",
     "source_category": "recent",
-    "listingDate": "2026-12-24",
+    "listingDate": "yesterday",
     "marketCap": 1172.0
   },
   {
     "name": "Carlsberg India",
     "status": "listed",
     "source_category": "recent",
-    "listingDate": "2026-12-24",
+    "listingDate": "yesterday",
     "marketCap": 24485.0
   },
   {
     "name": "Harit Industries",
     "status": "listed",
     "source_category": "recent",
-    "listingDate": "2026-12-24",
+    "listingDate": "yesterday",
     "marketCap": 248.0
   },
   {
     "name": "Svatantra Micro",
     "status": "listed",
     "source_category": "recent",
-    "listingDate": "yesterday",
+    "listingDate": "2026-12-23",
     "marketCap": 10200.0
   },
   {
     "name": "Sillverton Inds.",
     "status": "listed",
     "source_category": "recent",
-    "listingDate": "yesterday",
+    "listingDate": "2026-12-23",
     "marketCap": 2023.0
   },
   {
@@ -7066,14 +7038,14 @@
     "name": "Hotel Polo Towers",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2026-12-24",
+    "listingDate": "yesterday",
     "marketCap": 1801.0
   },
   {
     "name": "Harit Industries",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2026-12-24",
+    "listingDate": "yesterday",
     "marketCap": 248.0
   },
   {
@@ -7229,6 +7201,13 @@
     "source_category": "below_price",
     "listingDate": "2026-10-30",
     "marketCap": 192.0
+  },
+  {
+    "name": "Shellz India",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2026-10-23",
+    "marketCap": 216.0
   },
   {
     "name": "Ravita Engineering",
@@ -7439,13 +7418,6 @@
     "source_category": "below_price",
     "listingDate": "2026-09-30",
     "marketCap": 120.0
-  },
-  {
-    "name": "Swastika Infra",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2026-09-30",
-    "marketCap": 631.0
   },
   {
     "name": "Pooja Logistics",
@@ -8118,6 +8090,13 @@
     "source_category": "below_price",
     "listingDate": "2026-02-25",
     "marketCap": 254.0
+  },
+  {
+    "name": "Fractal Industries",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2026-02-24",
+    "marketCap": 170.0
   },
   {
     "name": "Marushika Tech.",
@@ -9171,6 +9150,13 @@
   },
   {
     "name": "Smarten Power",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2025-07-14",
+    "marketCap": 0
+  },
+  {
+    "name": "Travel Food",
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2025-07-14",
@@ -11018,24 +11004,17 @@
     "marketCap": 0
   },
   {
-    "name": "Muthoot Microfin",
+    "name": "Nova Agritech",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-26",
+    "listingDate": "2024-01-31",
     "marketCap": 0
   },
   {
-    "name": "Sahara Maritime",
+    "name": "Euphoria Infotec",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-26",
-    "marketCap": 0
-  },
-  {
-    "name": "Suraj Estate",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
+    "listingDate": "2024-01-30",
     "marketCap": 0
   },
   {
@@ -11144,24 +11123,17 @@
     "marketCap": 0
   },
   {
-    "name": "Muthoot Microfin",
+    "name": "Nova Agritech",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-26",
+    "listingDate": "2024-01-31",
     "marketCap": 0
   },
   {
-    "name": "Sahara Maritime",
+    "name": "Euphoria Infotec",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-26",
-    "marketCap": 0
-  },
-  {
-    "name": "Suraj Estate",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
+    "listingDate": "2024-01-30",
     "marketCap": 0
   },
   {
@@ -11270,24 +11242,17 @@
     "marketCap": 0
   },
   {
-    "name": "Muthoot Microfin",
+    "name": "Nova Agritech",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-26",
+    "listingDate": "2024-01-31",
     "marketCap": 0
   },
   {
-    "name": "Sahara Maritime",
+    "name": "Euphoria Infotec",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-26",
-    "marketCap": 0
-  },
-  {
-    "name": "Suraj Estate",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
+    "listingDate": "2024-01-30",
     "marketCap": 0
   },
   {
@@ -11396,24 +11361,17 @@
     "marketCap": 0
   },
   {
-    "name": "Muthoot Microfin",
+    "name": "Nova Agritech",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-26",
+    "listingDate": "2024-01-31",
     "marketCap": 0
   },
   {
-    "name": "Sahara Maritime",
+    "name": "Euphoria Infotec",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-26",
-    "marketCap": 0
-  },
-  {
-    "name": "Suraj Estate",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
+    "listingDate": "2024-01-30",
     "marketCap": 0
   },
   {
@@ -11522,24 +11480,17 @@
     "marketCap": 0
   },
   {
-    "name": "Muthoot Microfin",
+    "name": "Nova Agritech",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-26",
+    "listingDate": "2024-01-31",
     "marketCap": 0
   },
   {
-    "name": "Sahara Maritime",
+    "name": "Euphoria Infotec",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-26",
-    "marketCap": 0
-  },
-  {
-    "name": "Suraj Estate",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
+    "listingDate": "2024-01-30",
     "marketCap": 0
   },
   {
@@ -11648,24 +11599,17 @@
     "marketCap": 0
   },
   {
-    "name": "Muthoot Microfin",
+    "name": "Nova Agritech",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-26",
+    "listingDate": "2024-01-31",
     "marketCap": 0
   },
   {
-    "name": "Sahara Maritime",
+    "name": "Euphoria Infotec",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-26",
-    "marketCap": 0
-  },
-  {
-    "name": "Suraj Estate",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
+    "listingDate": "2024-01-30",
     "marketCap": 0
   },
   {
@@ -11774,24 +11718,17 @@
     "marketCap": 0
   },
   {
-    "name": "Muthoot Microfin",
+    "name": "Nova Agritech",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-26",
+    "listingDate": "2024-01-31",
     "marketCap": 0
   },
   {
-    "name": "Sahara Maritime",
+    "name": "Euphoria Infotec",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-26",
-    "marketCap": 0
-  },
-  {
-    "name": "Suraj Estate",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
+    "listingDate": "2024-01-30",
     "marketCap": 0
   },
   {
@@ -11900,24 +11837,17 @@
     "marketCap": 0
   },
   {
-    "name": "Muthoot Microfin",
+    "name": "Nova Agritech",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-26",
+    "listingDate": "2024-01-31",
     "marketCap": 0
   },
   {
-    "name": "Sahara Maritime",
+    "name": "Euphoria Infotec",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-26",
-    "marketCap": 0
-  },
-  {
-    "name": "Suraj Estate",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
+    "listingDate": "2024-01-30",
     "marketCap": 0
   },
   {
@@ -12026,24 +11956,17 @@
     "marketCap": 0
   },
   {
-    "name": "Muthoot Microfin",
+    "name": "Nova Agritech",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-26",
+    "listingDate": "2024-01-31",
     "marketCap": 0
   },
   {
-    "name": "Sahara Maritime",
+    "name": "Euphoria Infotec",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-26",
-    "marketCap": 0
-  },
-  {
-    "name": "Suraj Estate",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
+    "listingDate": "2024-01-30",
     "marketCap": 0
   },
   {
@@ -12152,24 +12075,17 @@
     "marketCap": 0
   },
   {
-    "name": "Muthoot Microfin",
+    "name": "Nova Agritech",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-26",
+    "listingDate": "2024-01-31",
     "marketCap": 0
   },
   {
-    "name": "Sahara Maritime",
+    "name": "Euphoria Infotec",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-26",
-    "marketCap": 0
-  },
-  {
-    "name": "Suraj Estate",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
+    "listingDate": "2024-01-30",
     "marketCap": 0
   },
   {
@@ -12278,24 +12194,17 @@
     "marketCap": 0
   },
   {
-    "name": "Muthoot Microfin",
+    "name": "Nova Agritech",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-26",
+    "listingDate": "2024-01-31",
     "marketCap": 0
   },
   {
-    "name": "Sahara Maritime",
+    "name": "Euphoria Infotec",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-26",
-    "marketCap": 0
-  },
-  {
-    "name": "Suraj Estate",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
+    "listingDate": "2024-01-30",
     "marketCap": 0
   },
   {
@@ -12404,24 +12313,17 @@
     "marketCap": 0
   },
   {
-    "name": "Muthoot Microfin",
+    "name": "Nova Agritech",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-26",
+    "listingDate": "2024-01-31",
     "marketCap": 0
   },
   {
-    "name": "Sahara Maritime",
+    "name": "Euphoria Infotec",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-26",
-    "marketCap": 0
-  },
-  {
-    "name": "Suraj Estate",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
+    "listingDate": "2024-01-30",
     "marketCap": 0
   },
   {
@@ -12530,24 +12432,17 @@
     "marketCap": 0
   },
   {
-    "name": "Muthoot Microfin",
+    "name": "Nova Agritech",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-26",
+    "listingDate": "2024-01-31",
     "marketCap": 0
   },
   {
-    "name": "Sahara Maritime",
+    "name": "Euphoria Infotec",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-26",
-    "marketCap": 0
-  },
-  {
-    "name": "Suraj Estate",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
+    "listingDate": "2024-01-30",
     "marketCap": 0
   },
   {
@@ -12656,24 +12551,17 @@
     "marketCap": 0
   },
   {
-    "name": "Muthoot Microfin",
+    "name": "Nova Agritech",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-26",
+    "listingDate": "2024-01-31",
     "marketCap": 0
   },
   {
-    "name": "Sahara Maritime",
+    "name": "Euphoria Infotec",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-26",
-    "marketCap": 0
-  },
-  {
-    "name": "Suraj Estate",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
+    "listingDate": "2024-01-30",
     "marketCap": 0
   },
   {
@@ -12782,24 +12670,17 @@
     "marketCap": 0
   },
   {
-    "name": "Muthoot Microfin",
+    "name": "Nova Agritech",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-26",
+    "listingDate": "2024-01-31",
     "marketCap": 0
   },
   {
-    "name": "Sahara Maritime",
+    "name": "Euphoria Infotec",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-26",
-    "marketCap": 0
-  },
-  {
-    "name": "Suraj Estate",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
+    "listingDate": "2024-01-30",
     "marketCap": 0
   },
   {
@@ -12908,24 +12789,17 @@
     "marketCap": 0
   },
   {
-    "name": "Muthoot Microfin",
+    "name": "Nova Agritech",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-26",
+    "listingDate": "2024-01-31",
     "marketCap": 0
   },
   {
-    "name": "Sahara Maritime",
+    "name": "Euphoria Infotec",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-26",
-    "marketCap": 0
-  },
-  {
-    "name": "Suraj Estate",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
+    "listingDate": "2024-01-30",
     "marketCap": 0
   },
   {
@@ -13034,24 +12908,17 @@
     "marketCap": 0
   },
   {
-    "name": "Muthoot Microfin",
+    "name": "Nova Agritech",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-26",
+    "listingDate": "2024-01-31",
     "marketCap": 0
   },
   {
-    "name": "Sahara Maritime",
+    "name": "Euphoria Infotec",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2023-12-26",
-    "marketCap": 0
-  },
-  {
-    "name": "Suraj Estate",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
+    "listingDate": "2024-01-30",
     "marketCap": 0
   },
   {
@@ -13160,28 +13027,7 @@
     "marketCap": 0
   },
   {
-    "name": "Muthoot Microfin",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
-    "marketCap": 0
-  },
-  {
-    "name": "Sahara Maritime",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
-    "marketCap": 0
-  },
-  {
-    "name": "Suraj Estate",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2023-12-26",
-    "marketCap": 0
-  },
-  {
-    "name": "Kairosoft AI",
+    "name": "Avio Smart Market",
     "status": "rights",
     "source_category": "rights",
     "listingDate": "",
