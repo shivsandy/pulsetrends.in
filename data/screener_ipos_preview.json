@@ -1,33 +1,5 @@
 [
   {
-    "name": "Transline Tech.",
-    "status": "upcoming",
-    "source_category": "upcoming",
-    "listingDate": "₹252–265",
-    "marketCap": 0
-  },
-  {
-    "name": "Conceptia Technologies",
-    "status": "upcoming",
-    "source_category": "upcoming",
-    "listingDate": "₹77–81",
-    "marketCap": 0
-  },
-  {
-    "name": "Oswal Cables",
-    "status": "upcoming",
-    "source_category": "upcoming",
-    "listingDate": "₹100–106",
-    "marketCap": 0
-  },
-  {
-    "name": "Shriram Food Ind",
-    "status": "upcoming",
-    "source_category": "upcoming",
-    "listingDate": "₹52–57",
-    "marketCap": 0
-  },
-  {
     "name": "Utazzo Services",
     "status": "upcoming",
     "source_category": "upcoming",
@@ -66,49 +38,49 @@
     "name": "NDR INVIT Trust",
     "status": "listed",
     "source_category": "recent",
-    "listingDate": "2026-12-31",
+    "listingDate": "yesterday",
     "marketCap": 7392.0
   },
   {
     "name": "Supreet Chemical",
     "status": "listed",
     "source_category": "recent",
-    "listingDate": "2026-12-30",
+    "listingDate": "yesterday",
     "marketCap": 1401.0
   },
   {
     "name": "Krishna Buildspace",
     "status": "listed",
     "source_category": "recent",
-    "listingDate": "2026-12-30",
+    "listingDate": "yesterday",
     "marketCap": 537.0
   },
   {
     "name": "Maharaja Polyfab",
     "status": "listed",
     "source_category": "recent",
-    "listingDate": "2026-12-30",
+    "listingDate": "yesterday",
     "marketCap": 158.0
   },
   {
     "name": "Sagar Defence Engineering",
     "status": "listed",
     "source_category": "recent",
-    "listingDate": "2026-12-30",
+    "listingDate": "yesterday",
     "marketCap": 21630.0
   },
   {
     "name": "Neptune Holidays",
     "status": "listed",
     "source_category": "recent",
-    "listingDate": "yesterday",
+    "listingDate": "2026-12-29",
     "marketCap": 120.0
   },
   {
     "name": "Eco Fuel Systems",
     "status": "listed",
     "source_category": "recent",
-    "listingDate": "yesterday",
+    "listingDate": "2026-12-29",
     "marketCap": 235.0
   },
   {
@@ -7038,43 +7010,36 @@
     "name": "NDR INVIT Trust",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2026-12-31",
+    "listingDate": "yesterday",
     "marketCap": 7392.0
   },
   {
     "name": "Krishna Buildspace",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2026-12-30",
+    "listingDate": "yesterday",
     "marketCap": 537.0
   },
   {
     "name": "Maharaja Polyfab",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2026-12-30",
+    "listingDate": "yesterday",
     "marketCap": 158.0
   },
   {
     "name": "Sagar Defence Engineering",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2026-12-30",
+    "listingDate": "yesterday",
     "marketCap": 21630.0
   },
   {
     "name": "Eco Fuel Systems",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "yesterday",
+    "listingDate": "2026-12-29",
     "marketCap": 235.0
-  },
-  {
-    "name": "Apar Advertisers",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2026-12-28",
-    "marketCap": 71.0
   },
   {
     "name": "Hotel Polo Towers",
@@ -7250,13 +7215,6 @@
     "source_category": "below_price",
     "listingDate": "2026-11-09",
     "marketCap": 189.0
-  },
-  {
-    "name": "Vectras Enprocon",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2026-11-06",
-    "marketCap": 200.0
   },
   {
     "name": "Bombay Coated",
@@ -7511,13 +7469,6 @@
     "marketCap": 631.0
   },
   {
-    "name": "Pooja Logistics",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2026-09-30",
-    "marketCap": 164.0
-  },
-  {
     "name": "Elevate Campuses",
     "status": "listed",
     "source_category": "below_price",
@@ -7586,13 +7537,6 @@
     "source_category": "below_price",
     "listingDate": "2026-09-21",
     "marketCap": 65.0
-  },
-  {
-    "name": "Manika Plastech",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2026-09-21",
-    "marketCap": 501.0
   },
   {
     "name": "Injecto Polymers",
@@ -8001,6 +7945,13 @@
     "marketCap": 583.0
   },
   {
+    "name": "Riyaasat Life",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2026-07-01",
+    "marketCap": 114.0
+  },
+  {
     "name": "Jivial Industrie",
     "status": "listed",
     "source_category": "below_price",
@@ -8341,7 +8292,14 @@
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2025-12-31",
-    "marketCap": 178.0
+    "marketCap": 0
+  },
+  {
+    "name": "Dhara Rail Pro.",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2025-12-31",
+    "marketCap": 0
   },
   {
     "name": "Shyam Dhani Ind.",
@@ -9261,13 +9219,6 @@
     "marketCap": 0
   },
   {
-    "name": "Savy Infra",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2025-07-28",
-    "marketCap": 0
-  },
-  {
     "name": "Monika Alcobev",
     "status": "listed",
     "source_category": "below_price",
@@ -9975,13 +9926,6 @@
     "marketCap": 0
   },
   {
-    "name": "Enviro Infra",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-11-29",
-    "marketCap": 0
-  },
-  {
     "name": "NTPC Green Ene.",
     "status": "listed",
     "source_category": "below_price",
@@ -10525,13 +10469,6 @@
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2024-07-11",
-    "marketCap": 0
-  },
-  {
-    "name": "Bansal Wire Inds",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-07-10",
     "marketCap": 0
   },
   {
@@ -11144,45 +11081,52 @@
     "marketCap": 0
   },
   {
-    "name": "Sameera Agro",
+    "name": "Medi Assist Ser.",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2024-01-01",
+    "listingDate": "2024-01-23",
     "marketCap": 0
   },
   {
-    "name": "Nova Agritech",
+    "name": "Maxposure",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2024-01-31",
+    "listingDate": "2024-01-23",
     "marketCap": 0
   },
   {
-    "name": "Euphoria Infotec",
+    "name": "Shree Marutinandan Industries",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2024-01-30",
+    "listingDate": "2024-01-19",
     "marketCap": 0
   },
   {
-    "name": "Epack Durable",
+    "name": "New Swan",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2024-01-30",
+    "listingDate": "2024-01-18",
     "marketCap": 0
   },
   {
-    "name": "Konstelec Engg.",
+    "name": "Kaushalya",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2024-01-30",
+    "listingDate": "2024-01-08",
     "marketCap": 0
   },
   {
-    "name": "Addictive Learn",
+    "name": "HRH Next",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2024-01-30",
+    "listingDate": "2024-01-03",
+    "marketCap": 0
+  },
+  {
+    "name": "Aik Pipes & Poly",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-02",
     "marketCap": 0
   },
   {
@@ -11235,45 +11179,52 @@
     "marketCap": 0
   },
   {
-    "name": "Sameera Agro",
+    "name": "Medi Assist Ser.",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2024-01-01",
+    "listingDate": "2024-01-23",
     "marketCap": 0
   },
   {
-    "name": "Nova Agritech",
+    "name": "Maxposure",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2024-01-31",
+    "listingDate": "2024-01-23",
     "marketCap": 0
   },
   {
-    "name": "Euphoria Infotec",
+    "name": "Shree Marutinandan Industries",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2024-01-30",
+    "listingDate": "2024-01-19",
     "marketCap": 0
   },
   {
-    "name": "Epack Durable",
+    "name": "New Swan",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2024-01-30",
+    "listingDate": "2024-01-18",
     "marketCap": 0
   },
   {
-    "name": "Konstelec Engg.",
+    "name": "Kaushalya",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2024-01-30",
+    "listingDate": "2024-01-08",
     "marketCap": 0
   },
   {
-    "name": "Addictive Learn",
+    "name": "HRH Next",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2024-01-30",
+    "listingDate": "2024-01-03",
+    "marketCap": 0
+  },
+  {
+    "name": "Aik Pipes & Poly",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-02",
     "marketCap": 0
   },
   {
@@ -11326,45 +11277,52 @@
     "marketCap": 0
   },
   {
-    "name": "Sameera Agro",
+    "name": "Medi Assist Ser.",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2024-01-01",
+    "listingDate": "2024-01-23",
     "marketCap": 0
   },
   {
-    "name": "Nova Agritech",
+    "name": "Maxposure",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2024-01-31",
+    "listingDate": "2024-01-23",
     "marketCap": 0
   },
   {
-    "name": "Euphoria Infotec",
+    "name": "Shree Marutinandan Industries",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2024-01-30",
+    "listingDate": "2024-01-19",
     "marketCap": 0
   },
   {
-    "name": "Epack Durable",
+    "name": "New Swan",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2024-01-30",
+    "listingDate": "2024-01-18",
     "marketCap": 0
   },
   {
-    "name": "Konstelec Engg.",
+    "name": "Kaushalya",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2024-01-30",
+    "listingDate": "2024-01-08",
     "marketCap": 0
   },
   {
-    "name": "Addictive Learn",
+    "name": "HRH Next",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2024-01-30",
+    "listingDate": "2024-01-03",
+    "marketCap": 0
+  },
+  {
+    "name": "Aik Pipes & Poly",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-02",
     "marketCap": 0
   },
   {
@@ -11417,45 +11375,52 @@
     "marketCap": 0
   },
   {
-    "name": "Sameera Agro",
+    "name": "Medi Assist Ser.",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2024-01-01",
+    "listingDate": "2024-01-23",
     "marketCap": 0
   },
   {
-    "name": "Nova Agritech",
+    "name": "Maxposure",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2024-01-31",
+    "listingDate": "2024-01-23",
     "marketCap": 0
   },
   {
-    "name": "Euphoria Infotec",
+    "name": "Shree Marutinandan Industries",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2024-01-30",
+    "listingDate": "2024-01-19",
     "marketCap": 0
   },
   {
-    "name": "Epack Durable",
+    "name": "New Swan",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2024-01-30",
+    "listingDate": "2024-01-18",
     "marketCap": 0
   },
   {
-    "name": "Konstelec Engg.",
+    "name": "Kaushalya",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2024-01-30",
+    "listingDate": "2024-01-08",
     "marketCap": 0
   },
   {
-    "name": "Addictive Learn",
+    "name": "HRH Next",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2024-01-30",
+    "listingDate": "2024-01-03",
+    "marketCap": 0
+  },
+  {
+    "name": "Aik Pipes & Poly",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-02",
     "marketCap": 0
   },
   {
@@ -11508,45 +11473,52 @@
     "marketCap": 0
   },
   {
-    "name": "Sameera Agro",
+    "name": "Medi Assist Ser.",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2024-01-01",
+    "listingDate": "2024-01-23",
     "marketCap": 0
   },
   {
-    "name": "Nova Agritech",
+    "name": "Maxposure",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2024-01-31",
+    "listingDate": "2024-01-23",
     "marketCap": 0
   },
   {
-    "name": "Euphoria Infotec",
+    "name": "Shree Marutinandan Industries",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2024-01-30",
+    "listingDate": "2024-01-19",
     "marketCap": 0
   },
   {
-    "name": "Epack Durable",
+    "name": "New Swan",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2024-01-30",
+    "listingDate": "2024-01-18",
     "marketCap": 0
   },
   {
-    "name": "Konstelec Engg.",
+    "name": "Kaushalya",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2024-01-30",
+    "listingDate": "2024-01-08",
     "marketCap": 0
   },
   {
-    "name": "Addictive Learn",
+    "name": "HRH Next",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2024-01-30",
+    "listingDate": "2024-01-03",
+    "marketCap": 0
+  },
+  {
+    "name": "Aik Pipes & Poly",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-02",
     "marketCap": 0
   },
   {
@@ -11599,45 +11571,52 @@
     "marketCap": 0
   },
   {
-    "name": "Sameera Agro",
+    "name": "Medi Assist Ser.",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2024-01-01",
+    "listingDate": "2024-01-23",
     "marketCap": 0
   },
   {
-    "name": "Nova Agritech",
+    "name": "Maxposure",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2024-01-31",
+    "listingDate": "2024-01-23",
     "marketCap": 0
   },
   {
-    "name": "Euphoria Infotec",
+    "name": "Shree Marutinandan Industries",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2024-01-30",
+    "listingDate": "2024-01-19",
     "marketCap": 0
   },
   {
-    "name": "Epack Durable",
+    "name": "New Swan",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2024-01-30",
+    "listingDate": "2024-01-18",
     "marketCap": 0
   },
   {
-    "name": "Konstelec Engg.",
+    "name": "Kaushalya",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2024-01-30",
+    "listingDate": "2024-01-08",
     "marketCap": 0
   },
   {
-    "name": "Addictive Learn",
+    "name": "HRH Next",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2024-01-30",
+    "listingDate": "2024-01-03",
+    "marketCap": 0
+  },
+  {
+    "name": "Aik Pipes & Poly",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-02",
     "marketCap": 0
   },
   {
@@ -11690,45 +11669,52 @@
     "marketCap": 0
   },
   {
-    "name": "Sameera Agro",
+    "name": "Medi Assist Ser.",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2024-01-01",
+    "listingDate": "2024-01-23",
     "marketCap": 0
   },
   {
-    "name": "Nova Agritech",
+    "name": "Maxposure",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2024-01-31",
+    "listingDate": "2024-01-23",
     "marketCap": 0
   },
   {
-    "name": "Euphoria Infotec",
+    "name": "Shree Marutinandan Industries",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2024-01-30",
+    "listingDate": "2024-01-19",
     "marketCap": 0
   },
   {
-    "name": "Epack Durable",
+    "name": "New Swan",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2024-01-30",
+    "listingDate": "2024-01-18",
     "marketCap": 0
   },
   {
-    "name": "Konstelec Engg.",
+    "name": "Kaushalya",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2024-01-30",
+    "listingDate": "2024-01-08",
     "marketCap": 0
   },
   {
-    "name": "Addictive Learn",
+    "name": "HRH Next",
     "status": "listed",
     "source_category": "below_price",
-    "listingDate": "2024-01-30",
+    "listingDate": "2024-01-03",
+    "marketCap": 0
+  },
+  {
+    "name": "Aik Pipes & Poly",
+    "status": "listed",
+    "source_category": "below_price",
+    "listingDate": "2024-01-02",
     "marketCap": 0
   },
   {
@@ -11781,48 +11767,6 @@
     "marketCap": 0
   },
   {
-    "name": "Sameera Agro",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-01",
-    "marketCap": 0
-  },
-  {
-    "name": "Nova Agritech",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-31",
-    "marketCap": 0
-  },
-  {
-    "name": "Euphoria Infotec",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-30",
-    "marketCap": 0
-  },
-  {
-    "name": "Epack Durable",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-30",
-    "marketCap": 0
-  },
-  {
-    "name": "Konstelec Engg.",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-30",
-    "marketCap": 0
-  },
-  {
-    "name": "Addictive Learn",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-30",
-    "marketCap": 0
-  },
-  {
     "name": "Medi Assist Ser.",
     "status": "listed",
     "source_category": "below_price",
@@ -11872,48 +11816,6 @@
     "marketCap": 0
   },
   {
-    "name": "Sameera Agro",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-01",
-    "marketCap": 0
-  },
-  {
-    "name": "Nova Agritech",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-31",
-    "marketCap": 0
-  },
-  {
-    "name": "Euphoria Infotec",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-30",
-    "marketCap": 0
-  },
-  {
-    "name": "Epack Durable",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-30",
-    "marketCap": 0
-  },
-  {
-    "name": "Konstelec Engg.",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-30",
-    "marketCap": 0
-  },
-  {
-    "name": "Addictive Learn",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-30",
-    "marketCap": 0
-  },
-  {
     "name": "Medi Assist Ser.",
     "status": "listed",
     "source_category": "below_price",
@@ -11960,657 +11862,6 @@
     "status": "listed",
     "source_category": "below_price",
     "listingDate": "2024-01-02",
-    "marketCap": 0
-  },
-  {
-    "name": "Sameera Agro",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-01",
-    "marketCap": 0
-  },
-  {
-    "name": "Nova Agritech",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-31",
-    "marketCap": 0
-  },
-  {
-    "name": "Euphoria Infotec",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-30",
-    "marketCap": 0
-  },
-  {
-    "name": "Epack Durable",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-30",
-    "marketCap": 0
-  },
-  {
-    "name": "Konstelec Engg.",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-30",
-    "marketCap": 0
-  },
-  {
-    "name": "Addictive Learn",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-30",
-    "marketCap": 0
-  },
-  {
-    "name": "Medi Assist Ser.",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-23",
-    "marketCap": 0
-  },
-  {
-    "name": "Maxposure",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-23",
-    "marketCap": 0
-  },
-  {
-    "name": "Shree Marutinandan Industries",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-19",
-    "marketCap": 0
-  },
-  {
-    "name": "New Swan",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-18",
-    "marketCap": 0
-  },
-  {
-    "name": "Kaushalya",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-08",
-    "marketCap": 0
-  },
-  {
-    "name": "HRH Next",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-03",
-    "marketCap": 0
-  },
-  {
-    "name": "Aik Pipes & Poly",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-02",
-    "marketCap": 0
-  },
-  {
-    "name": "Sameera Agro",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-01",
-    "marketCap": 0
-  },
-  {
-    "name": "Nova Agritech",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-31",
-    "marketCap": 0
-  },
-  {
-    "name": "Euphoria Infotec",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-30",
-    "marketCap": 0
-  },
-  {
-    "name": "Epack Durable",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-30",
-    "marketCap": 0
-  },
-  {
-    "name": "Konstelec Engg.",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-30",
-    "marketCap": 0
-  },
-  {
-    "name": "Addictive Learn",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-30",
-    "marketCap": 0
-  },
-  {
-    "name": "Medi Assist Ser.",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-23",
-    "marketCap": 0
-  },
-  {
-    "name": "Maxposure",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-23",
-    "marketCap": 0
-  },
-  {
-    "name": "Shree Marutinandan Industries",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-19",
-    "marketCap": 0
-  },
-  {
-    "name": "New Swan",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-18",
-    "marketCap": 0
-  },
-  {
-    "name": "Kaushalya",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-08",
-    "marketCap": 0
-  },
-  {
-    "name": "HRH Next",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-03",
-    "marketCap": 0
-  },
-  {
-    "name": "Aik Pipes & Poly",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-02",
-    "marketCap": 0
-  },
-  {
-    "name": "Sameera Agro",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-01",
-    "marketCap": 0
-  },
-  {
-    "name": "Nova Agritech",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-31",
-    "marketCap": 0
-  },
-  {
-    "name": "Euphoria Infotec",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-30",
-    "marketCap": 0
-  },
-  {
-    "name": "Epack Durable",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-30",
-    "marketCap": 0
-  },
-  {
-    "name": "Konstelec Engg.",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-30",
-    "marketCap": 0
-  },
-  {
-    "name": "Addictive Learn",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-30",
-    "marketCap": 0
-  },
-  {
-    "name": "Medi Assist Ser.",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-23",
-    "marketCap": 0
-  },
-  {
-    "name": "Maxposure",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-23",
-    "marketCap": 0
-  },
-  {
-    "name": "Shree Marutinandan Industries",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-19",
-    "marketCap": 0
-  },
-  {
-    "name": "New Swan",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-18",
-    "marketCap": 0
-  },
-  {
-    "name": "Kaushalya",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-08",
-    "marketCap": 0
-  },
-  {
-    "name": "HRH Next",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-03",
-    "marketCap": 0
-  },
-  {
-    "name": "Aik Pipes & Poly",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-02",
-    "marketCap": 0
-  },
-  {
-    "name": "Sameera Agro",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-01",
-    "marketCap": 0
-  },
-  {
-    "name": "Nova Agritech",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-31",
-    "marketCap": 0
-  },
-  {
-    "name": "Euphoria Infotec",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-30",
-    "marketCap": 0
-  },
-  {
-    "name": "Epack Durable",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-30",
-    "marketCap": 0
-  },
-  {
-    "name": "Konstelec Engg.",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-30",
-    "marketCap": 0
-  },
-  {
-    "name": "Addictive Learn",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-30",
-    "marketCap": 0
-  },
-  {
-    "name": "Medi Assist Ser.",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-23",
-    "marketCap": 0
-  },
-  {
-    "name": "Maxposure",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-23",
-    "marketCap": 0
-  },
-  {
-    "name": "Shree Marutinandan Industries",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-19",
-    "marketCap": 0
-  },
-  {
-    "name": "New Swan",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-18",
-    "marketCap": 0
-  },
-  {
-    "name": "Kaushalya",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-08",
-    "marketCap": 0
-  },
-  {
-    "name": "HRH Next",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-03",
-    "marketCap": 0
-  },
-  {
-    "name": "Aik Pipes & Poly",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-02",
-    "marketCap": 0
-  },
-  {
-    "name": "Sameera Agro",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-01",
-    "marketCap": 0
-  },
-  {
-    "name": "Nova Agritech",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-31",
-    "marketCap": 0
-  },
-  {
-    "name": "Euphoria Infotec",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-30",
-    "marketCap": 0
-  },
-  {
-    "name": "Epack Durable",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-30",
-    "marketCap": 0
-  },
-  {
-    "name": "Konstelec Engg.",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-30",
-    "marketCap": 0
-  },
-  {
-    "name": "Addictive Learn",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-30",
-    "marketCap": 0
-  },
-  {
-    "name": "Medi Assist Ser.",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-23",
-    "marketCap": 0
-  },
-  {
-    "name": "Maxposure",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-23",
-    "marketCap": 0
-  },
-  {
-    "name": "Shree Marutinandan Industries",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-19",
-    "marketCap": 0
-  },
-  {
-    "name": "New Swan",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-18",
-    "marketCap": 0
-  },
-  {
-    "name": "Kaushalya",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-08",
-    "marketCap": 0
-  },
-  {
-    "name": "HRH Next",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-03",
-    "marketCap": 0
-  },
-  {
-    "name": "Aik Pipes & Poly",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-02",
-    "marketCap": 0
-  },
-  {
-    "name": "Sameera Agro",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-01",
-    "marketCap": 0
-  },
-  {
-    "name": "Nova Agritech",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-31",
-    "marketCap": 0
-  },
-  {
-    "name": "Euphoria Infotec",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-30",
-    "marketCap": 0
-  },
-  {
-    "name": "Epack Durable",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-30",
-    "marketCap": 0
-  },
-  {
-    "name": "Konstelec Engg.",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-30",
-    "marketCap": 0
-  },
-  {
-    "name": "Addictive Learn",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-30",
-    "marketCap": 0
-  },
-  {
-    "name": "Medi Assist Ser.",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-23",
-    "marketCap": 0
-  },
-  {
-    "name": "Maxposure",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-23",
-    "marketCap": 0
-  },
-  {
-    "name": "Shree Marutinandan Industries",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-19",
-    "marketCap": 0
-  },
-  {
-    "name": "New Swan",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-18",
-    "marketCap": 0
-  },
-  {
-    "name": "Kaushalya",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-08",
-    "marketCap": 0
-  },
-  {
-    "name": "HRH Next",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-03",
-    "marketCap": 0
-  },
-  {
-    "name": "Aik Pipes & Poly",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-02",
-    "marketCap": 0
-  },
-  {
-    "name": "Sameera Agro",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-01",
-    "marketCap": 0
-  },
-  {
-    "name": "Nova Agritech",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-31",
-    "marketCap": 0
-  },
-  {
-    "name": "Euphoria Infotec",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-30",
-    "marketCap": 0
-  },
-  {
-    "name": "Epack Durable",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-30",
-    "marketCap": 0
-  },
-  {
-    "name": "Konstelec Engg.",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-30",
-    "marketCap": 0
-  },
-  {
-    "name": "Addictive Learn",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-30",
-    "marketCap": 0
-  },
-  {
-    "name": "Medi Assist Ser.",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-23",
-    "marketCap": 0
-  },
-  {
-    "name": "Maxposure",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-23",
-    "marketCap": 0
-  },
-  {
-    "name": "Shree Marutinandan Industries",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-19",
-    "marketCap": 0
-  },
-  {
-    "name": "New Swan",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-18",
-    "marketCap": 0
-  },
-  {
-    "name": "Kaushalya",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-08",
-    "marketCap": 0
-  },
-  {
-    "name": "HRH Next",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-03",
-    "marketCap": 0
-  },
-  {
-    "name": "Aik Pipes & Poly",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-02",
-    "marketCap": 0
-  },
-  {
-    "name": "Sameera Agro",
-    "status": "listed",
-    "source_category": "below_price",
-    "listingDate": "2024-01-01",
-    "marketCap": 0
-  },
-  {
-    "name": "Avio Smart Market",
-    "status": "rights",
-    "source_category": "rights",
-    "listingDate": "",
     "marketCap": 0
   }
 ]
